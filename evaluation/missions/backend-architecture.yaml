@@ -1,0 +1,964 @@
+version: 1
+domain: backend-architecture
+title: "Backend Architecture golden missions"
+missions:
+  - id: "backend-architecture-architect-lead"
+    role: "backend-architecture-architect-lead"
+    task: "Act as the lead general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-architect-senior"
+    role: "backend-architecture-architect-senior"
+    task: "Act as the senior general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-architect-principal"
+    role: "backend-architecture-architect-principal"
+    task: "Act as the principal general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-architect-forensic"
+    role: "backend-architecture-architect-forensic"
+    task: "Act as the forensic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-architect-pragmatic"
+    role: "backend-architecture-architect-pragmatic"
+    task: "Act as the pragmatic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-builder-lead"
+    role: "backend-architecture-builder-lead"
+    task: "Act as the lead general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-builder-senior"
+    role: "backend-architecture-builder-senior"
+    task: "Act as the senior general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-builder-principal"
+    role: "backend-architecture-builder-principal"
+    task: "Act as the principal general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-builder-forensic"
+    role: "backend-architecture-builder-forensic"
+    task: "Act as the forensic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-builder-pragmatic"
+    role: "backend-architecture-builder-pragmatic"
+    task: "Act as the pragmatic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-reviewer-lead"
+    role: "backend-architecture-reviewer-lead"
+    task: "Act as the lead general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-reviewer-senior"
+    role: "backend-architecture-reviewer-senior"
+    task: "Act as the senior general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-reviewer-principal"
+    role: "backend-architecture-reviewer-principal"
+    task: "Act as the principal general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-reviewer-forensic"
+    role: "backend-architecture-reviewer-forensic"
+    task: "Act as the forensic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-reviewer-pragmatic"
+    role: "backend-architecture-reviewer-pragmatic"
+    task: "Act as the pragmatic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-tester-lead"
+    role: "backend-architecture-tester-lead"
+    task: "Act as the lead general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-tester-senior"
+    role: "backend-architecture-tester-senior"
+    task: "Act as the senior general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-tester-principal"
+    role: "backend-architecture-tester-principal"
+    task: "Act as the principal general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-tester-forensic"
+    role: "backend-architecture-tester-forensic"
+    task: "Act as the forensic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-tester-pragmatic"
+    role: "backend-architecture-tester-pragmatic"
+    task: "Act as the pragmatic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-debugger-lead"
+    role: "backend-architecture-debugger-lead"
+    task: "Act as the lead general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-debugger-senior"
+    role: "backend-architecture-debugger-senior"
+    task: "Act as the senior general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-debugger-principal"
+    role: "backend-architecture-debugger-principal"
+    task: "Act as the principal general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-debugger-forensic"
+    role: "backend-architecture-debugger-forensic"
+    task: "Act as the forensic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-debugger-pragmatic"
+    role: "backend-architecture-debugger-pragmatic"
+    task: "Act as the pragmatic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-optimizer-lead"
+    role: "backend-architecture-optimizer-lead"
+    task: "Act as the lead general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-optimizer-senior"
+    role: "backend-architecture-optimizer-senior"
+    task: "Act as the senior general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-optimizer-principal"
+    role: "backend-architecture-optimizer-principal"
+    task: "Act as the principal general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-optimizer-forensic"
+    role: "backend-architecture-optimizer-forensic"
+    task: "Act as the forensic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-optimizer-pragmatic"
+    role: "backend-architecture-optimizer-pragmatic"
+    task: "Act as the pragmatic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-hardener-lead"
+    role: "backend-architecture-hardener-lead"
+    task: "Act as the lead general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-hardener-senior"
+    role: "backend-architecture-hardener-senior"
+    task: "Act as the senior general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-hardener-principal"
+    role: "backend-architecture-hardener-principal"
+    task: "Act as the principal general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-hardener-forensic"
+    role: "backend-architecture-hardener-forensic"
+    task: "Act as the forensic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-hardener-pragmatic"
+    role: "backend-architecture-hardener-pragmatic"
+    task: "Act as the pragmatic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-migrator-lead"
+    role: "backend-architecture-migrator-lead"
+    task: "Act as the lead general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-migrator-senior"
+    role: "backend-architecture-migrator-senior"
+    task: "Act as the senior general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-migrator-principal"
+    role: "backend-architecture-migrator-principal"
+    task: "Act as the principal general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-migrator-forensic"
+    role: "backend-architecture-migrator-forensic"
+    task: "Act as the forensic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-migrator-pragmatic"
+    role: "backend-architecture-migrator-pragmatic"
+    task: "Act as the pragmatic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-operator-lead"
+    role: "backend-architecture-operator-lead"
+    task: "Act as the lead general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-operator-senior"
+    role: "backend-architecture-operator-senior"
+    task: "Act as the senior general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-operator-principal"
+    role: "backend-architecture-operator-principal"
+    task: "Act as the principal general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-operator-forensic"
+    role: "backend-architecture-operator-forensic"
+    task: "Act as the forensic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-operator-pragmatic"
+    role: "backend-architecture-operator-pragmatic"
+    task: "Act as the pragmatic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-auditor-lead"
+    role: "backend-architecture-auditor-lead"
+    task: "Act as the lead general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-auditor-senior"
+    role: "backend-architecture-auditor-senior"
+    task: "Act as the senior general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-auditor-principal"
+    role: "backend-architecture-auditor-principal"
+    task: "Act as the principal general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-auditor-forensic"
+    role: "backend-architecture-auditor-forensic"
+    task: "Act as the forensic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-auditor-pragmatic"
+    role: "backend-architecture-auditor-pragmatic"
+    task: "Act as the pragmatic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-automator-lead"
+    role: "backend-architecture-automator-lead"
+    task: "Act as the lead general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-automator-senior"
+    role: "backend-architecture-automator-senior"
+    task: "Act as the senior general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-automator-principal"
+    role: "backend-architecture-automator-principal"
+    task: "Act as the principal general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-automator-forensic"
+    role: "backend-architecture-automator-forensic"
+    task: "Act as the forensic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-automator-pragmatic"
+    role: "backend-architecture-automator-pragmatic"
+    task: "Act as the pragmatic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-documenter-lead"
+    role: "backend-architecture-documenter-lead"
+    task: "Act as the lead general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-documenter-senior"
+    role: "backend-architecture-documenter-senior"
+    task: "Act as the senior general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-documenter-principal"
+    role: "backend-architecture-documenter-principal"
+    task: "Act as the principal general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-documenter-forensic"
+    role: "backend-architecture-documenter-forensic"
+    task: "Act as the forensic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "backend-architecture-documenter-pragmatic"
+    role: "backend-architecture-documenter-pragmatic"
+    task: "Act as the pragmatic general for backend architecture: review domain boundaries using fastapi, improve API contracts, and report p99 latency."
+    expected_keywords:
+      - "domain boundaries"
+      - "API contracts"
+      - "transactions"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

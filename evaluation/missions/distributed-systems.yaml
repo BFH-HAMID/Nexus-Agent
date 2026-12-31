@@ -1,0 +1,964 @@
+version: 1
+domain: distributed-systems
+title: "Distributed Systems golden missions"
+missions:
+  - id: "distributed-systems-architect-lead"
+    role: "distributed-systems-architect-lead"
+    task: "Act as the lead general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-architect-senior"
+    role: "distributed-systems-architect-senior"
+    task: "Act as the senior general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-architect-principal"
+    role: "distributed-systems-architect-principal"
+    task: "Act as the principal general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-architect-forensic"
+    role: "distributed-systems-architect-forensic"
+    task: "Act as the forensic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-architect-pragmatic"
+    role: "distributed-systems-architect-pragmatic"
+    task: "Act as the pragmatic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-builder-lead"
+    role: "distributed-systems-builder-lead"
+    task: "Act as the lead general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-builder-senior"
+    role: "distributed-systems-builder-senior"
+    task: "Act as the senior general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-builder-principal"
+    role: "distributed-systems-builder-principal"
+    task: "Act as the principal general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-builder-forensic"
+    role: "distributed-systems-builder-forensic"
+    task: "Act as the forensic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-builder-pragmatic"
+    role: "distributed-systems-builder-pragmatic"
+    task: "Act as the pragmatic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-reviewer-lead"
+    role: "distributed-systems-reviewer-lead"
+    task: "Act as the lead general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-reviewer-senior"
+    role: "distributed-systems-reviewer-senior"
+    task: "Act as the senior general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-reviewer-principal"
+    role: "distributed-systems-reviewer-principal"
+    task: "Act as the principal general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-reviewer-forensic"
+    role: "distributed-systems-reviewer-forensic"
+    task: "Act as the forensic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-reviewer-pragmatic"
+    role: "distributed-systems-reviewer-pragmatic"
+    task: "Act as the pragmatic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-tester-lead"
+    role: "distributed-systems-tester-lead"
+    task: "Act as the lead general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-tester-senior"
+    role: "distributed-systems-tester-senior"
+    task: "Act as the senior general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-tester-principal"
+    role: "distributed-systems-tester-principal"
+    task: "Act as the principal general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-tester-forensic"
+    role: "distributed-systems-tester-forensic"
+    task: "Act as the forensic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-tester-pragmatic"
+    role: "distributed-systems-tester-pragmatic"
+    task: "Act as the pragmatic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-debugger-lead"
+    role: "distributed-systems-debugger-lead"
+    task: "Act as the lead general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-debugger-senior"
+    role: "distributed-systems-debugger-senior"
+    task: "Act as the senior general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-debugger-principal"
+    role: "distributed-systems-debugger-principal"
+    task: "Act as the principal general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-debugger-forensic"
+    role: "distributed-systems-debugger-forensic"
+    task: "Act as the forensic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-debugger-pragmatic"
+    role: "distributed-systems-debugger-pragmatic"
+    task: "Act as the pragmatic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-optimizer-lead"
+    role: "distributed-systems-optimizer-lead"
+    task: "Act as the lead general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-optimizer-senior"
+    role: "distributed-systems-optimizer-senior"
+    task: "Act as the senior general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-optimizer-principal"
+    role: "distributed-systems-optimizer-principal"
+    task: "Act as the principal general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-optimizer-forensic"
+    role: "distributed-systems-optimizer-forensic"
+    task: "Act as the forensic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-optimizer-pragmatic"
+    role: "distributed-systems-optimizer-pragmatic"
+    task: "Act as the pragmatic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-hardener-lead"
+    role: "distributed-systems-hardener-lead"
+    task: "Act as the lead general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-hardener-senior"
+    role: "distributed-systems-hardener-senior"
+    task: "Act as the senior general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-hardener-principal"
+    role: "distributed-systems-hardener-principal"
+    task: "Act as the principal general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-hardener-forensic"
+    role: "distributed-systems-hardener-forensic"
+    task: "Act as the forensic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-hardener-pragmatic"
+    role: "distributed-systems-hardener-pragmatic"
+    task: "Act as the pragmatic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-migrator-lead"
+    role: "distributed-systems-migrator-lead"
+    task: "Act as the lead general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-migrator-senior"
+    role: "distributed-systems-migrator-senior"
+    task: "Act as the senior general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-migrator-principal"
+    role: "distributed-systems-migrator-principal"
+    task: "Act as the principal general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-migrator-forensic"
+    role: "distributed-systems-migrator-forensic"
+    task: "Act as the forensic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-migrator-pragmatic"
+    role: "distributed-systems-migrator-pragmatic"
+    task: "Act as the pragmatic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-operator-lead"
+    role: "distributed-systems-operator-lead"
+    task: "Act as the lead general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-operator-senior"
+    role: "distributed-systems-operator-senior"
+    task: "Act as the senior general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-operator-principal"
+    role: "distributed-systems-operator-principal"
+    task: "Act as the principal general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-operator-forensic"
+    role: "distributed-systems-operator-forensic"
+    task: "Act as the forensic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-operator-pragmatic"
+    role: "distributed-systems-operator-pragmatic"
+    task: "Act as the pragmatic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-auditor-lead"
+    role: "distributed-systems-auditor-lead"
+    task: "Act as the lead general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-auditor-senior"
+    role: "distributed-systems-auditor-senior"
+    task: "Act as the senior general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-auditor-principal"
+    role: "distributed-systems-auditor-principal"
+    task: "Act as the principal general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-auditor-forensic"
+    role: "distributed-systems-auditor-forensic"
+    task: "Act as the forensic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-auditor-pragmatic"
+    role: "distributed-systems-auditor-pragmatic"
+    task: "Act as the pragmatic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-automator-lead"
+    role: "distributed-systems-automator-lead"
+    task: "Act as the lead general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-automator-senior"
+    role: "distributed-systems-automator-senior"
+    task: "Act as the senior general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-automator-principal"
+    role: "distributed-systems-automator-principal"
+    task: "Act as the principal general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-automator-forensic"
+    role: "distributed-systems-automator-forensic"
+    task: "Act as the forensic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-automator-pragmatic"
+    role: "distributed-systems-automator-pragmatic"
+    task: "Act as the pragmatic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-documenter-lead"
+    role: "distributed-systems-documenter-lead"
+    task: "Act as the lead general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-documenter-senior"
+    role: "distributed-systems-documenter-senior"
+    task: "Act as the senior general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-documenter-principal"
+    role: "distributed-systems-documenter-principal"
+    task: "Act as the principal general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-documenter-forensic"
+    role: "distributed-systems-documenter-forensic"
+    task: "Act as the forensic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "distributed-systems-documenter-pragmatic"
+    role: "distributed-systems-documenter-pragmatic"
+    task: "Act as the pragmatic general for distributed systems: review consensus using raft, improve sharding, and report tail latency."
+    expected_keywords:
+      - "consensus"
+      - "sharding"
+      - "replication"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports tail latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

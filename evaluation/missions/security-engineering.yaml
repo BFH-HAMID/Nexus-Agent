@@ -1,0 +1,964 @@
+version: 1
+domain: security-engineering
+title: "Security Engineering golden missions"
+missions:
+  - id: "security-engineering-architect-lead"
+    role: "security-engineering-architect-lead"
+    task: "Act as the lead general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-architect-senior"
+    role: "security-engineering-architect-senior"
+    task: "Act as the senior general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-architect-principal"
+    role: "security-engineering-architect-principal"
+    task: "Act as the principal general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-architect-forensic"
+    role: "security-engineering-architect-forensic"
+    task: "Act as the forensic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-architect-pragmatic"
+    role: "security-engineering-architect-pragmatic"
+    task: "Act as the pragmatic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-builder-lead"
+    role: "security-engineering-builder-lead"
+    task: "Act as the lead general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-builder-senior"
+    role: "security-engineering-builder-senior"
+    task: "Act as the senior general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-builder-principal"
+    role: "security-engineering-builder-principal"
+    task: "Act as the principal general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-builder-forensic"
+    role: "security-engineering-builder-forensic"
+    task: "Act as the forensic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-builder-pragmatic"
+    role: "security-engineering-builder-pragmatic"
+    task: "Act as the pragmatic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-reviewer-lead"
+    role: "security-engineering-reviewer-lead"
+    task: "Act as the lead general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-reviewer-senior"
+    role: "security-engineering-reviewer-senior"
+    task: "Act as the senior general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-reviewer-principal"
+    role: "security-engineering-reviewer-principal"
+    task: "Act as the principal general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-reviewer-forensic"
+    role: "security-engineering-reviewer-forensic"
+    task: "Act as the forensic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-reviewer-pragmatic"
+    role: "security-engineering-reviewer-pragmatic"
+    task: "Act as the pragmatic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-tester-lead"
+    role: "security-engineering-tester-lead"
+    task: "Act as the lead general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-tester-senior"
+    role: "security-engineering-tester-senior"
+    task: "Act as the senior general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-tester-principal"
+    role: "security-engineering-tester-principal"
+    task: "Act as the principal general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-tester-forensic"
+    role: "security-engineering-tester-forensic"
+    task: "Act as the forensic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-tester-pragmatic"
+    role: "security-engineering-tester-pragmatic"
+    task: "Act as the pragmatic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-debugger-lead"
+    role: "security-engineering-debugger-lead"
+    task: "Act as the lead general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-debugger-senior"
+    role: "security-engineering-debugger-senior"
+    task: "Act as the senior general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-debugger-principal"
+    role: "security-engineering-debugger-principal"
+    task: "Act as the principal general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-debugger-forensic"
+    role: "security-engineering-debugger-forensic"
+    task: "Act as the forensic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-debugger-pragmatic"
+    role: "security-engineering-debugger-pragmatic"
+    task: "Act as the pragmatic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-optimizer-lead"
+    role: "security-engineering-optimizer-lead"
+    task: "Act as the lead general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-optimizer-senior"
+    role: "security-engineering-optimizer-senior"
+    task: "Act as the senior general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-optimizer-principal"
+    role: "security-engineering-optimizer-principal"
+    task: "Act as the principal general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-optimizer-forensic"
+    role: "security-engineering-optimizer-forensic"
+    task: "Act as the forensic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-optimizer-pragmatic"
+    role: "security-engineering-optimizer-pragmatic"
+    task: "Act as the pragmatic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-hardener-lead"
+    role: "security-engineering-hardener-lead"
+    task: "Act as the lead general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-hardener-senior"
+    role: "security-engineering-hardener-senior"
+    task: "Act as the senior general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-hardener-principal"
+    role: "security-engineering-hardener-principal"
+    task: "Act as the principal general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-hardener-forensic"
+    role: "security-engineering-hardener-forensic"
+    task: "Act as the forensic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-hardener-pragmatic"
+    role: "security-engineering-hardener-pragmatic"
+    task: "Act as the pragmatic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-migrator-lead"
+    role: "security-engineering-migrator-lead"
+    task: "Act as the lead general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-migrator-senior"
+    role: "security-engineering-migrator-senior"
+    task: "Act as the senior general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-migrator-principal"
+    role: "security-engineering-migrator-principal"
+    task: "Act as the principal general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-migrator-forensic"
+    role: "security-engineering-migrator-forensic"
+    task: "Act as the forensic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-migrator-pragmatic"
+    role: "security-engineering-migrator-pragmatic"
+    task: "Act as the pragmatic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-operator-lead"
+    role: "security-engineering-operator-lead"
+    task: "Act as the lead general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-operator-senior"
+    role: "security-engineering-operator-senior"
+    task: "Act as the senior general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-operator-principal"
+    role: "security-engineering-operator-principal"
+    task: "Act as the principal general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-operator-forensic"
+    role: "security-engineering-operator-forensic"
+    task: "Act as the forensic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-operator-pragmatic"
+    role: "security-engineering-operator-pragmatic"
+    task: "Act as the pragmatic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-auditor-lead"
+    role: "security-engineering-auditor-lead"
+    task: "Act as the lead general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-auditor-senior"
+    role: "security-engineering-auditor-senior"
+    task: "Act as the senior general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-auditor-principal"
+    role: "security-engineering-auditor-principal"
+    task: "Act as the principal general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-auditor-forensic"
+    role: "security-engineering-auditor-forensic"
+    task: "Act as the forensic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-auditor-pragmatic"
+    role: "security-engineering-auditor-pragmatic"
+    task: "Act as the pragmatic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-automator-lead"
+    role: "security-engineering-automator-lead"
+    task: "Act as the lead general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-automator-senior"
+    role: "security-engineering-automator-senior"
+    task: "Act as the senior general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-automator-principal"
+    role: "security-engineering-automator-principal"
+    task: "Act as the principal general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-automator-forensic"
+    role: "security-engineering-automator-forensic"
+    task: "Act as the forensic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-automator-pragmatic"
+    role: "security-engineering-automator-pragmatic"
+    task: "Act as the pragmatic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-documenter-lead"
+    role: "security-engineering-documenter-lead"
+    task: "Act as the lead general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-documenter-senior"
+    role: "security-engineering-documenter-senior"
+    task: "Act as the senior general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-documenter-principal"
+    role: "security-engineering-documenter-principal"
+    task: "Act as the principal general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-documenter-forensic"
+    role: "security-engineering-documenter-forensic"
+    task: "Act as the forensic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "security-engineering-documenter-pragmatic"
+    role: "security-engineering-documenter-pragmatic"
+    task: "Act as the pragmatic general for security engineering: review zero trust using trivy, improve threat modeling, and report CVE exposure."
+    expected_keywords:
+      - "zero trust"
+      - "threat modeling"
+      - "SBOM"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports CVE exposure explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

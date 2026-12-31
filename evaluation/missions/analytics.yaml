@@ -1,0 +1,964 @@
+version: 1
+domain: analytics
+title: "Analytics Engineering golden missions"
+missions:
+  - id: "analytics-architect-lead"
+    role: "analytics-architect-lead"
+    task: "Act as the lead architecture for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-architect-senior"
+    role: "analytics-architect-senior"
+    task: "Act as the senior architecture for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-architect-principal"
+    role: "analytics-architect-principal"
+    task: "Act as the principal architecture for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-architect-forensic"
+    role: "analytics-architect-forensic"
+    task: "Act as the forensic architecture for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-architect-pragmatic"
+    role: "analytics-architect-pragmatic"
+    task: "Act as the pragmatic architecture for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-builder-lead"
+    role: "analytics-builder-lead"
+    task: "Act as the lead implementation for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-builder-senior"
+    role: "analytics-builder-senior"
+    task: "Act as the senior implementation for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-builder-principal"
+    role: "analytics-builder-principal"
+    task: "Act as the principal implementation for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-builder-forensic"
+    role: "analytics-builder-forensic"
+    task: "Act as the forensic implementation for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-builder-pragmatic"
+    role: "analytics-builder-pragmatic"
+    task: "Act as the pragmatic implementation for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-reviewer-lead"
+    role: "analytics-reviewer-lead"
+    task: "Act as the lead review for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-reviewer-senior"
+    role: "analytics-reviewer-senior"
+    task: "Act as the senior review for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-reviewer-principal"
+    role: "analytics-reviewer-principal"
+    task: "Act as the principal review for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-reviewer-forensic"
+    role: "analytics-reviewer-forensic"
+    task: "Act as the forensic review for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-reviewer-pragmatic"
+    role: "analytics-reviewer-pragmatic"
+    task: "Act as the pragmatic review for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-tester-lead"
+    role: "analytics-tester-lead"
+    task: "Act as the lead test for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-tester-senior"
+    role: "analytics-tester-senior"
+    task: "Act as the senior test for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-tester-principal"
+    role: "analytics-tester-principal"
+    task: "Act as the principal test for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-tester-forensic"
+    role: "analytics-tester-forensic"
+    task: "Act as the forensic test for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-tester-pragmatic"
+    role: "analytics-tester-pragmatic"
+    task: "Act as the pragmatic test for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-debugger-lead"
+    role: "analytics-debugger-lead"
+    task: "Act as the lead diagnostics for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-debugger-senior"
+    role: "analytics-debugger-senior"
+    task: "Act as the senior diagnostics for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-debugger-principal"
+    role: "analytics-debugger-principal"
+    task: "Act as the principal diagnostics for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-debugger-forensic"
+    role: "analytics-debugger-forensic"
+    task: "Act as the forensic diagnostics for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-debugger-pragmatic"
+    role: "analytics-debugger-pragmatic"
+    task: "Act as the pragmatic diagnostics for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-optimizer-lead"
+    role: "analytics-optimizer-lead"
+    task: "Act as the lead performance for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-optimizer-senior"
+    role: "analytics-optimizer-senior"
+    task: "Act as the senior performance for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-optimizer-principal"
+    role: "analytics-optimizer-principal"
+    task: "Act as the principal performance for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-optimizer-forensic"
+    role: "analytics-optimizer-forensic"
+    task: "Act as the forensic performance for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-optimizer-pragmatic"
+    role: "analytics-optimizer-pragmatic"
+    task: "Act as the pragmatic performance for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-hardener-lead"
+    role: "analytics-hardener-lead"
+    task: "Act as the lead hardening for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-hardener-senior"
+    role: "analytics-hardener-senior"
+    task: "Act as the senior hardening for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-hardener-principal"
+    role: "analytics-hardener-principal"
+    task: "Act as the principal hardening for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-hardener-forensic"
+    role: "analytics-hardener-forensic"
+    task: "Act as the forensic hardening for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-hardener-pragmatic"
+    role: "analytics-hardener-pragmatic"
+    task: "Act as the pragmatic hardening for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-migrator-lead"
+    role: "analytics-migrator-lead"
+    task: "Act as the lead migration for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-migrator-senior"
+    role: "analytics-migrator-senior"
+    task: "Act as the senior migration for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-migrator-principal"
+    role: "analytics-migrator-principal"
+    task: "Act as the principal migration for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-migrator-forensic"
+    role: "analytics-migrator-forensic"
+    task: "Act as the forensic migration for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-migrator-pragmatic"
+    role: "analytics-migrator-pragmatic"
+    task: "Act as the pragmatic migration for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-operator-lead"
+    role: "analytics-operator-lead"
+    task: "Act as the lead operations for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-operator-senior"
+    role: "analytics-operator-senior"
+    task: "Act as the senior operations for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-operator-principal"
+    role: "analytics-operator-principal"
+    task: "Act as the principal operations for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-operator-forensic"
+    role: "analytics-operator-forensic"
+    task: "Act as the forensic operations for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-operator-pragmatic"
+    role: "analytics-operator-pragmatic"
+    task: "Act as the pragmatic operations for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-auditor-lead"
+    role: "analytics-auditor-lead"
+    task: "Act as the lead compliance for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-auditor-senior"
+    role: "analytics-auditor-senior"
+    task: "Act as the senior compliance for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-auditor-principal"
+    role: "analytics-auditor-principal"
+    task: "Act as the principal compliance for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-auditor-forensic"
+    role: "analytics-auditor-forensic"
+    task: "Act as the forensic compliance for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-auditor-pragmatic"
+    role: "analytics-auditor-pragmatic"
+    task: "Act as the pragmatic compliance for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-automator-lead"
+    role: "analytics-automator-lead"
+    task: "Act as the lead automation for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-automator-senior"
+    role: "analytics-automator-senior"
+    task: "Act as the senior automation for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-automator-principal"
+    role: "analytics-automator-principal"
+    task: "Act as the principal automation for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-automator-forensic"
+    role: "analytics-automator-forensic"
+    task: "Act as the forensic automation for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-automator-pragmatic"
+    role: "analytics-automator-pragmatic"
+    task: "Act as the pragmatic automation for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-documenter-lead"
+    role: "analytics-documenter-lead"
+    task: "Act as the lead documentation for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-documenter-senior"
+    role: "analytics-documenter-senior"
+    task: "Act as the senior documentation for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-documenter-principal"
+    role: "analytics-documenter-principal"
+    task: "Act as the principal documentation for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-documenter-forensic"
+    role: "analytics-documenter-forensic"
+    task: "Act as the forensic documentation for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "analytics-documenter-pragmatic"
+    role: "analytics-documenter-pragmatic"
+    task: "Act as the pragmatic documentation for analytics engineering: review metrics layer using dbt, improve semantic models, and report metric parity."
+    expected_keywords:
+      - "metrics layer"
+      - "semantic models"
+      - "cohorts"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports metric parity explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

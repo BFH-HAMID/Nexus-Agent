@@ -1,0 +1,964 @@
+version: 1
+domain: developer-experience
+title: "Developer Experience golden missions"
+missions:
+  - id: "developer-experience-architect-lead"
+    role: "developer-experience-architect-lead"
+    task: "Act as the lead general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-architect-senior"
+    role: "developer-experience-architect-senior"
+    task: "Act as the senior general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-architect-principal"
+    role: "developer-experience-architect-principal"
+    task: "Act as the principal general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-architect-forensic"
+    role: "developer-experience-architect-forensic"
+    task: "Act as the forensic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-architect-pragmatic"
+    role: "developer-experience-architect-pragmatic"
+    task: "Act as the pragmatic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-builder-lead"
+    role: "developer-experience-builder-lead"
+    task: "Act as the lead general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-builder-senior"
+    role: "developer-experience-builder-senior"
+    task: "Act as the senior general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-builder-principal"
+    role: "developer-experience-builder-principal"
+    task: "Act as the principal general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-builder-forensic"
+    role: "developer-experience-builder-forensic"
+    task: "Act as the forensic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-builder-pragmatic"
+    role: "developer-experience-builder-pragmatic"
+    task: "Act as the pragmatic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-reviewer-lead"
+    role: "developer-experience-reviewer-lead"
+    task: "Act as the lead general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-reviewer-senior"
+    role: "developer-experience-reviewer-senior"
+    task: "Act as the senior general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-reviewer-principal"
+    role: "developer-experience-reviewer-principal"
+    task: "Act as the principal general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-reviewer-forensic"
+    role: "developer-experience-reviewer-forensic"
+    task: "Act as the forensic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-reviewer-pragmatic"
+    role: "developer-experience-reviewer-pragmatic"
+    task: "Act as the pragmatic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-tester-lead"
+    role: "developer-experience-tester-lead"
+    task: "Act as the lead general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-tester-senior"
+    role: "developer-experience-tester-senior"
+    task: "Act as the senior general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-tester-principal"
+    role: "developer-experience-tester-principal"
+    task: "Act as the principal general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-tester-forensic"
+    role: "developer-experience-tester-forensic"
+    task: "Act as the forensic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-tester-pragmatic"
+    role: "developer-experience-tester-pragmatic"
+    task: "Act as the pragmatic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-debugger-lead"
+    role: "developer-experience-debugger-lead"
+    task: "Act as the lead general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-debugger-senior"
+    role: "developer-experience-debugger-senior"
+    task: "Act as the senior general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-debugger-principal"
+    role: "developer-experience-debugger-principal"
+    task: "Act as the principal general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-debugger-forensic"
+    role: "developer-experience-debugger-forensic"
+    task: "Act as the forensic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-debugger-pragmatic"
+    role: "developer-experience-debugger-pragmatic"
+    task: "Act as the pragmatic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-optimizer-lead"
+    role: "developer-experience-optimizer-lead"
+    task: "Act as the lead general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-optimizer-senior"
+    role: "developer-experience-optimizer-senior"
+    task: "Act as the senior general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-optimizer-principal"
+    role: "developer-experience-optimizer-principal"
+    task: "Act as the principal general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-optimizer-forensic"
+    role: "developer-experience-optimizer-forensic"
+    task: "Act as the forensic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-optimizer-pragmatic"
+    role: "developer-experience-optimizer-pragmatic"
+    task: "Act as the pragmatic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-hardener-lead"
+    role: "developer-experience-hardener-lead"
+    task: "Act as the lead general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-hardener-senior"
+    role: "developer-experience-hardener-senior"
+    task: "Act as the senior general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-hardener-principal"
+    role: "developer-experience-hardener-principal"
+    task: "Act as the principal general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-hardener-forensic"
+    role: "developer-experience-hardener-forensic"
+    task: "Act as the forensic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-hardener-pragmatic"
+    role: "developer-experience-hardener-pragmatic"
+    task: "Act as the pragmatic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-migrator-lead"
+    role: "developer-experience-migrator-lead"
+    task: "Act as the lead general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-migrator-senior"
+    role: "developer-experience-migrator-senior"
+    task: "Act as the senior general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-migrator-principal"
+    role: "developer-experience-migrator-principal"
+    task: "Act as the principal general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-migrator-forensic"
+    role: "developer-experience-migrator-forensic"
+    task: "Act as the forensic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-migrator-pragmatic"
+    role: "developer-experience-migrator-pragmatic"
+    task: "Act as the pragmatic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-operator-lead"
+    role: "developer-experience-operator-lead"
+    task: "Act as the lead general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-operator-senior"
+    role: "developer-experience-operator-senior"
+    task: "Act as the senior general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-operator-principal"
+    role: "developer-experience-operator-principal"
+    task: "Act as the principal general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-operator-forensic"
+    role: "developer-experience-operator-forensic"
+    task: "Act as the forensic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-operator-pragmatic"
+    role: "developer-experience-operator-pragmatic"
+    task: "Act as the pragmatic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-auditor-lead"
+    role: "developer-experience-auditor-lead"
+    task: "Act as the lead general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-auditor-senior"
+    role: "developer-experience-auditor-senior"
+    task: "Act as the senior general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-auditor-principal"
+    role: "developer-experience-auditor-principal"
+    task: "Act as the principal general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-auditor-forensic"
+    role: "developer-experience-auditor-forensic"
+    task: "Act as the forensic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-auditor-pragmatic"
+    role: "developer-experience-auditor-pragmatic"
+    task: "Act as the pragmatic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-automator-lead"
+    role: "developer-experience-automator-lead"
+    task: "Act as the lead general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-automator-senior"
+    role: "developer-experience-automator-senior"
+    task: "Act as the senior general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-automator-principal"
+    role: "developer-experience-automator-principal"
+    task: "Act as the principal general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-automator-forensic"
+    role: "developer-experience-automator-forensic"
+    task: "Act as the forensic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-automator-pragmatic"
+    role: "developer-experience-automator-pragmatic"
+    task: "Act as the pragmatic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-documenter-lead"
+    role: "developer-experience-documenter-lead"
+    task: "Act as the lead general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-documenter-senior"
+    role: "developer-experience-documenter-senior"
+    task: "Act as the senior general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-documenter-principal"
+    role: "developer-experience-documenter-principal"
+    task: "Act as the principal general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-documenter-forensic"
+    role: "developer-experience-documenter-forensic"
+    task: "Act as the forensic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "developer-experience-documenter-pragmatic"
+    role: "developer-experience-documenter-pragmatic"
+    task: "Act as the pragmatic general for developer experience: review CLI ergonomics using typer, improve onboarding, and report time to first success."
+    expected_keywords:
+      - "CLI ergonomics"
+      - "onboarding"
+      - "templates"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports time to first success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

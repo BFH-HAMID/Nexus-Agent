@@ -33,7 +33,7 @@ def owners() -> dict[str, list[str]]:
 def test_document_structure(roster: bt.Roster) -> None:
     idents = [team.ident for team in roster.teams]
     assert len(idents) == len(set(idents)), "duplicate team id"
-    assert sum(1 for ident in idents if ident.isdigit()) == 48
+    assert sum(1 for ident in idents if ident.isdigit()) == 108
     assert "34" in idents and sum(1 for i in idents if i.startswith("34")) == 11  # 34 + 34A..34J
     assert all(team.assignments for team in roster.teams if not _is_container(team, idents))
 
@@ -50,7 +50,7 @@ def test_roster_is_clean(roster: bt.Roster, owners: dict[str, list[str]]) -> Non
 def test_every_role_is_in_a_team(roster: bt.Roster, owners: dict[str, list[str]]) -> None:
     covered = {item.role for team in roster.teams for item in team.assignments}
     assert covered == set(owners)
-    assert len(owners) == 1000
+    assert len(owners) == 2500
 
 
 def test_counts_are_up_to_date(roster: bt.Roster) -> None:
@@ -82,10 +82,10 @@ def test_wrong_pack_is_rejected(roster: bt.Roster, owners: dict[str, list[str]])
 def test_missing_handoff_target_is_rejected(roster: bt.Roster,
                                             owners: dict[str, list[str]]) -> None:
     broken = bt.parse(bt.DOC.read_text(encoding="utf-8").replace(
-        "🔁 Handoff → Blue Team (Team 2)", "🔁 Handoff → Ghost Team (Team 99)"
+        "🔁 Handoff → Blue Team (Team 2)", "🔁 Handoff → Ghost Team (Team 999)"
     ))
     errors, _warnings, _notes = bt.check(broken, owners)
-    assert any("Team 99" in error for error in errors)
+    assert any("Team 999" in error for error in errors)
 
 
 def test_main_check_mode(roster: bt.Roster) -> None:
@@ -139,9 +139,9 @@ def test_roster_file_matches_document() -> None:
 
 def test_runtime_roster_shape(book) -> None:
     top = [team for team in book if team.number.isdigit()]
-    assert len(top) == 48
-    assert len(book) == 58  # + the 10 language sub-teams of Team 34
-    assert len(book.roles()) == 1000
+    assert len(top) == 108
+    assert len(book) == 118  # + the 10 language sub-teams of Team 34
+    assert len(book.roles()) == 2500
     red = book.get("red-team")
     assert red is not None and red.number == "1"
     assert isinstance(red, Team)
@@ -206,7 +206,7 @@ def test_cli_teams_list_and_check(capsys, config) -> None:
 
     assert main(["teams", "check"]) == 0
     out = capsys.readouterr().out
-    assert "48" in out and "1000" in out
+    assert "108" in out and "2500" in out
     assert main(["teams", "show", "red-team"]) == 0
     assert "Scoping" in capsys.readouterr().out
     assert main(["teams", "role", "bengali-nlp"]) == 0

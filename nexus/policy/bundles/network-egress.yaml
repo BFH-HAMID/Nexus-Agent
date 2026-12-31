@@ -1,0 +1,27 @@
+version: 1
+name: network-egress
+description: Require approval for outbound requests to unapproved hosts.
+rules:
+  - id: allow-local-egress
+    effect: log
+    priority: 60
+    reason: "Loopback and Ollama endpoints are local."
+    when:
+      tool: [http_request, shell]
+      host_in: ["localhost", "127.0.0.1", "::1", "host.docker.internal"]
+
+  - id: allow-trusted-dev-hosts
+    effect: log
+    priority: 55
+    reason: "Trusted developer endpoints."
+    when:
+      tool: [http_request, shell]
+      host_in: ["api.github.com", "github.com", "pypi.org", "registry.npmjs.org", "codeload.github.com"]
+
+  - id: ask-unknown-host
+    effect: ask
+    priority: 20
+    reason: "Outbound host is not on the trusted allowlist."
+    when:
+      tool: [http_request, shell]
+      arg_pattern: ["re:https?://"]

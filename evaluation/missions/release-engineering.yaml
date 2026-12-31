@@ -1,0 +1,964 @@
+version: 1
+domain: release-engineering
+title: "Release Engineering golden missions"
+missions:
+  - id: "release-engineering-architect-lead"
+    role: "release-engineering-architect-lead"
+    task: "Act as the lead general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-architect-senior"
+    role: "release-engineering-architect-senior"
+    task: "Act as the senior general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-architect-principal"
+    role: "release-engineering-architect-principal"
+    task: "Act as the principal general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-architect-forensic"
+    role: "release-engineering-architect-forensic"
+    task: "Act as the forensic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-architect-pragmatic"
+    role: "release-engineering-architect-pragmatic"
+    task: "Act as the pragmatic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-builder-lead"
+    role: "release-engineering-builder-lead"
+    task: "Act as the lead general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-builder-senior"
+    role: "release-engineering-builder-senior"
+    task: "Act as the senior general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-builder-principal"
+    role: "release-engineering-builder-principal"
+    task: "Act as the principal general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-builder-forensic"
+    role: "release-engineering-builder-forensic"
+    task: "Act as the forensic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-builder-pragmatic"
+    role: "release-engineering-builder-pragmatic"
+    task: "Act as the pragmatic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-reviewer-lead"
+    role: "release-engineering-reviewer-lead"
+    task: "Act as the lead general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-reviewer-senior"
+    role: "release-engineering-reviewer-senior"
+    task: "Act as the senior general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-reviewer-principal"
+    role: "release-engineering-reviewer-principal"
+    task: "Act as the principal general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-reviewer-forensic"
+    role: "release-engineering-reviewer-forensic"
+    task: "Act as the forensic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-reviewer-pragmatic"
+    role: "release-engineering-reviewer-pragmatic"
+    task: "Act as the pragmatic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-tester-lead"
+    role: "release-engineering-tester-lead"
+    task: "Act as the lead general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-tester-senior"
+    role: "release-engineering-tester-senior"
+    task: "Act as the senior general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-tester-principal"
+    role: "release-engineering-tester-principal"
+    task: "Act as the principal general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-tester-forensic"
+    role: "release-engineering-tester-forensic"
+    task: "Act as the forensic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-tester-pragmatic"
+    role: "release-engineering-tester-pragmatic"
+    task: "Act as the pragmatic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-debugger-lead"
+    role: "release-engineering-debugger-lead"
+    task: "Act as the lead general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-debugger-senior"
+    role: "release-engineering-debugger-senior"
+    task: "Act as the senior general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-debugger-principal"
+    role: "release-engineering-debugger-principal"
+    task: "Act as the principal general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-debugger-forensic"
+    role: "release-engineering-debugger-forensic"
+    task: "Act as the forensic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-debugger-pragmatic"
+    role: "release-engineering-debugger-pragmatic"
+    task: "Act as the pragmatic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-optimizer-lead"
+    role: "release-engineering-optimizer-lead"
+    task: "Act as the lead general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-optimizer-senior"
+    role: "release-engineering-optimizer-senior"
+    task: "Act as the senior general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-optimizer-principal"
+    role: "release-engineering-optimizer-principal"
+    task: "Act as the principal general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-optimizer-forensic"
+    role: "release-engineering-optimizer-forensic"
+    task: "Act as the forensic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-optimizer-pragmatic"
+    role: "release-engineering-optimizer-pragmatic"
+    task: "Act as the pragmatic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-hardener-lead"
+    role: "release-engineering-hardener-lead"
+    task: "Act as the lead general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-hardener-senior"
+    role: "release-engineering-hardener-senior"
+    task: "Act as the senior general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-hardener-principal"
+    role: "release-engineering-hardener-principal"
+    task: "Act as the principal general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-hardener-forensic"
+    role: "release-engineering-hardener-forensic"
+    task: "Act as the forensic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-hardener-pragmatic"
+    role: "release-engineering-hardener-pragmatic"
+    task: "Act as the pragmatic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-migrator-lead"
+    role: "release-engineering-migrator-lead"
+    task: "Act as the lead general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-migrator-senior"
+    role: "release-engineering-migrator-senior"
+    task: "Act as the senior general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-migrator-principal"
+    role: "release-engineering-migrator-principal"
+    task: "Act as the principal general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-migrator-forensic"
+    role: "release-engineering-migrator-forensic"
+    task: "Act as the forensic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-migrator-pragmatic"
+    role: "release-engineering-migrator-pragmatic"
+    task: "Act as the pragmatic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-operator-lead"
+    role: "release-engineering-operator-lead"
+    task: "Act as the lead general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-operator-senior"
+    role: "release-engineering-operator-senior"
+    task: "Act as the senior general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-operator-principal"
+    role: "release-engineering-operator-principal"
+    task: "Act as the principal general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-operator-forensic"
+    role: "release-engineering-operator-forensic"
+    task: "Act as the forensic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-operator-pragmatic"
+    role: "release-engineering-operator-pragmatic"
+    task: "Act as the pragmatic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-auditor-lead"
+    role: "release-engineering-auditor-lead"
+    task: "Act as the lead general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-auditor-senior"
+    role: "release-engineering-auditor-senior"
+    task: "Act as the senior general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-auditor-principal"
+    role: "release-engineering-auditor-principal"
+    task: "Act as the principal general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-auditor-forensic"
+    role: "release-engineering-auditor-forensic"
+    task: "Act as the forensic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-auditor-pragmatic"
+    role: "release-engineering-auditor-pragmatic"
+    task: "Act as the pragmatic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-automator-lead"
+    role: "release-engineering-automator-lead"
+    task: "Act as the lead general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-automator-senior"
+    role: "release-engineering-automator-senior"
+    task: "Act as the senior general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-automator-principal"
+    role: "release-engineering-automator-principal"
+    task: "Act as the principal general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-automator-forensic"
+    role: "release-engineering-automator-forensic"
+    task: "Act as the forensic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-automator-pragmatic"
+    role: "release-engineering-automator-pragmatic"
+    task: "Act as the pragmatic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-documenter-lead"
+    role: "release-engineering-documenter-lead"
+    task: "Act as the lead general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-documenter-senior"
+    role: "release-engineering-documenter-senior"
+    task: "Act as the senior general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-documenter-principal"
+    role: "release-engineering-documenter-principal"
+    task: "Act as the principal general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-documenter-forensic"
+    role: "release-engineering-documenter-forensic"
+    task: "Act as the forensic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "release-engineering-documenter-pragmatic"
+    role: "release-engineering-documenter-pragmatic"
+    task: "Act as the pragmatic general for release engineering: review release trains using argocd, improve canary, and report lead time."
+    expected_keywords:
+      - "release trains"
+      - "canary"
+      - "blue-green"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

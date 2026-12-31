@@ -1,0 +1,964 @@
+version: 1
+domain: appsec
+title: "Application Security golden missions"
+missions:
+  - id: "appsec-architect-lead"
+    role: "appsec-architect-lead"
+    task: "Act as the lead architecture for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-architect-senior"
+    role: "appsec-architect-senior"
+    task: "Act as the senior architecture for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-architect-principal"
+    role: "appsec-architect-principal"
+    task: "Act as the principal architecture for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-architect-forensic"
+    role: "appsec-architect-forensic"
+    task: "Act as the forensic architecture for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-architect-pragmatic"
+    role: "appsec-architect-pragmatic"
+    task: "Act as the pragmatic architecture for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-builder-lead"
+    role: "appsec-builder-lead"
+    task: "Act as the lead implementation for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-builder-senior"
+    role: "appsec-builder-senior"
+    task: "Act as the senior implementation for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-builder-principal"
+    role: "appsec-builder-principal"
+    task: "Act as the principal implementation for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-builder-forensic"
+    role: "appsec-builder-forensic"
+    task: "Act as the forensic implementation for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-builder-pragmatic"
+    role: "appsec-builder-pragmatic"
+    task: "Act as the pragmatic implementation for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-reviewer-lead"
+    role: "appsec-reviewer-lead"
+    task: "Act as the lead review for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-reviewer-senior"
+    role: "appsec-reviewer-senior"
+    task: "Act as the senior review for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-reviewer-principal"
+    role: "appsec-reviewer-principal"
+    task: "Act as the principal review for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-reviewer-forensic"
+    role: "appsec-reviewer-forensic"
+    task: "Act as the forensic review for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-reviewer-pragmatic"
+    role: "appsec-reviewer-pragmatic"
+    task: "Act as the pragmatic review for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-tester-lead"
+    role: "appsec-tester-lead"
+    task: "Act as the lead test for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-tester-senior"
+    role: "appsec-tester-senior"
+    task: "Act as the senior test for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-tester-principal"
+    role: "appsec-tester-principal"
+    task: "Act as the principal test for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-tester-forensic"
+    role: "appsec-tester-forensic"
+    task: "Act as the forensic test for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-tester-pragmatic"
+    role: "appsec-tester-pragmatic"
+    task: "Act as the pragmatic test for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-debugger-lead"
+    role: "appsec-debugger-lead"
+    task: "Act as the lead diagnostics for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-debugger-senior"
+    role: "appsec-debugger-senior"
+    task: "Act as the senior diagnostics for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-debugger-principal"
+    role: "appsec-debugger-principal"
+    task: "Act as the principal diagnostics for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-debugger-forensic"
+    role: "appsec-debugger-forensic"
+    task: "Act as the forensic diagnostics for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-debugger-pragmatic"
+    role: "appsec-debugger-pragmatic"
+    task: "Act as the pragmatic diagnostics for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-optimizer-lead"
+    role: "appsec-optimizer-lead"
+    task: "Act as the lead performance for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-optimizer-senior"
+    role: "appsec-optimizer-senior"
+    task: "Act as the senior performance for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-optimizer-principal"
+    role: "appsec-optimizer-principal"
+    task: "Act as the principal performance for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-optimizer-forensic"
+    role: "appsec-optimizer-forensic"
+    task: "Act as the forensic performance for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-optimizer-pragmatic"
+    role: "appsec-optimizer-pragmatic"
+    task: "Act as the pragmatic performance for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-hardener-lead"
+    role: "appsec-hardener-lead"
+    task: "Act as the lead hardening for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-hardener-senior"
+    role: "appsec-hardener-senior"
+    task: "Act as the senior hardening for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-hardener-principal"
+    role: "appsec-hardener-principal"
+    task: "Act as the principal hardening for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-hardener-forensic"
+    role: "appsec-hardener-forensic"
+    task: "Act as the forensic hardening for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-hardener-pragmatic"
+    role: "appsec-hardener-pragmatic"
+    task: "Act as the pragmatic hardening for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-migrator-lead"
+    role: "appsec-migrator-lead"
+    task: "Act as the lead migration for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-migrator-senior"
+    role: "appsec-migrator-senior"
+    task: "Act as the senior migration for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-migrator-principal"
+    role: "appsec-migrator-principal"
+    task: "Act as the principal migration for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-migrator-forensic"
+    role: "appsec-migrator-forensic"
+    task: "Act as the forensic migration for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-migrator-pragmatic"
+    role: "appsec-migrator-pragmatic"
+    task: "Act as the pragmatic migration for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-operator-lead"
+    role: "appsec-operator-lead"
+    task: "Act as the lead operations for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-operator-senior"
+    role: "appsec-operator-senior"
+    task: "Act as the senior operations for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-operator-principal"
+    role: "appsec-operator-principal"
+    task: "Act as the principal operations for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-operator-forensic"
+    role: "appsec-operator-forensic"
+    task: "Act as the forensic operations for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-operator-pragmatic"
+    role: "appsec-operator-pragmatic"
+    task: "Act as the pragmatic operations for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-auditor-lead"
+    role: "appsec-auditor-lead"
+    task: "Act as the lead compliance for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-auditor-senior"
+    role: "appsec-auditor-senior"
+    task: "Act as the senior compliance for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-auditor-principal"
+    role: "appsec-auditor-principal"
+    task: "Act as the principal compliance for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-auditor-forensic"
+    role: "appsec-auditor-forensic"
+    task: "Act as the forensic compliance for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-auditor-pragmatic"
+    role: "appsec-auditor-pragmatic"
+    task: "Act as the pragmatic compliance for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-automator-lead"
+    role: "appsec-automator-lead"
+    task: "Act as the lead automation for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-automator-senior"
+    role: "appsec-automator-senior"
+    task: "Act as the senior automation for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-automator-principal"
+    role: "appsec-automator-principal"
+    task: "Act as the principal automation for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-automator-forensic"
+    role: "appsec-automator-forensic"
+    task: "Act as the forensic automation for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-automator-pragmatic"
+    role: "appsec-automator-pragmatic"
+    task: "Act as the pragmatic automation for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-documenter-lead"
+    role: "appsec-documenter-lead"
+    task: "Act as the lead documentation for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-documenter-senior"
+    role: "appsec-documenter-senior"
+    task: "Act as the senior documentation for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-documenter-principal"
+    role: "appsec-documenter-principal"
+    task: "Act as the principal documentation for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-documenter-forensic"
+    role: "appsec-documenter-forensic"
+    task: "Act as the forensic documentation for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "appsec-documenter-pragmatic"
+    role: "appsec-documenter-pragmatic"
+    task: "Act as the pragmatic documentation for application security: review OWASP using semgrep, improve SAST, and report finding precision."
+    expected_keywords:
+      - "OWASP"
+      - "SAST"
+      - "DAST"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports finding precision explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

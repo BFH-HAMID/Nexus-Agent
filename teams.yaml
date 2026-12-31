@@ -1,7 +1,7 @@
 # ─────────────────────────────────────────────────────────────────────────────
 # Nexus Agent - teams.yaml  (generated - do not edit by hand)
 #
-# The 48 teams of docs/teams.md, in document order, with the exact role names and
+# The 108 teams of docs/teams.md, in document order, with the exact role names and
 # workflow stages of that document. Regenerate with:
 #
 #   python3 scripts/build_teams.py --yaml
@@ -2741,3 +2741,5437 @@ teams:
       - first-reader
       - project-graveyard
       - thinking-out-loud
+  cloud-native-advanced-team:
+    number: '49'
+    title: Cloud Native Advanced Team
+    emoji: ☁️
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - cloud-native-architect-lead
+      - cloud-native-builder-lead
+      - cloud-native-reviewer-lead
+      - cloud-native-tester-lead
+      - cloud-native-debugger-lead
+      - cloud-native-optimizer-lead
+      - cloud-native-hardener-lead
+      - cloud-native-migrator-lead
+      - cloud-native-operator-lead
+      - cloud-native-auditor-lead
+      - cloud-native-automator-lead
+      - cloud-native-documenter-lead
+    - name: Senior
+      roles:
+      - cloud-native-architect-senior
+      - cloud-native-builder-senior
+      - cloud-native-reviewer-senior
+      - cloud-native-tester-senior
+      - cloud-native-debugger-senior
+      - cloud-native-optimizer-senior
+      - cloud-native-hardener-senior
+      - cloud-native-migrator-senior
+      - cloud-native-operator-senior
+      - cloud-native-auditor-senior
+      - cloud-native-automator-senior
+      - cloud-native-documenter-senior
+    - name: Principal
+      roles:
+      - cloud-native-architect-principal
+      - cloud-native-builder-principal
+      - cloud-native-reviewer-principal
+      - cloud-native-tester-principal
+      - cloud-native-debugger-principal
+      - cloud-native-optimizer-principal
+      - cloud-native-hardener-principal
+      - cloud-native-migrator-principal
+      - cloud-native-operator-principal
+      - cloud-native-auditor-principal
+      - cloud-native-automator-principal
+      - cloud-native-documenter-principal
+    - name: Forensic
+      roles:
+      - cloud-native-architect-forensic
+      - cloud-native-builder-forensic
+      - cloud-native-reviewer-forensic
+      - cloud-native-tester-forensic
+      - cloud-native-debugger-forensic
+      - cloud-native-optimizer-forensic
+      - cloud-native-hardener-forensic
+      - cloud-native-migrator-forensic
+      - cloud-native-operator-forensic
+      - cloud-native-auditor-forensic
+      - cloud-native-automator-forensic
+      - cloud-native-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - cloud-native-architect-pragmatic
+      - cloud-native-builder-pragmatic
+      - cloud-native-reviewer-pragmatic
+      - cloud-native-tester-pragmatic
+      - cloud-native-debugger-pragmatic
+      - cloud-native-optimizer-pragmatic
+      - cloud-native-hardener-pragmatic
+      - cloud-native-migrator-pragmatic
+      - cloud-native-operator-pragmatic
+      - cloud-native-auditor-pragmatic
+      - cloud-native-automator-pragmatic
+      - cloud-native-documenter-pragmatic
+  distributed-systems-advanced-team:
+    number: '50'
+    title: Distributed Systems Advanced Team
+    emoji: 🧩
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - distributed-systems-architect-lead
+      - distributed-systems-builder-lead
+      - distributed-systems-reviewer-lead
+      - distributed-systems-tester-lead
+      - distributed-systems-debugger-lead
+      - distributed-systems-optimizer-lead
+      - distributed-systems-hardener-lead
+      - distributed-systems-migrator-lead
+      - distributed-systems-operator-lead
+      - distributed-systems-auditor-lead
+      - distributed-systems-automator-lead
+      - distributed-systems-documenter-lead
+    - name: Senior
+      roles:
+      - distributed-systems-architect-senior
+      - distributed-systems-builder-senior
+      - distributed-systems-reviewer-senior
+      - distributed-systems-tester-senior
+      - distributed-systems-debugger-senior
+      - distributed-systems-optimizer-senior
+      - distributed-systems-hardener-senior
+      - distributed-systems-migrator-senior
+      - distributed-systems-operator-senior
+      - distributed-systems-auditor-senior
+      - distributed-systems-automator-senior
+      - distributed-systems-documenter-senior
+    - name: Principal
+      roles:
+      - distributed-systems-architect-principal
+      - distributed-systems-builder-principal
+      - distributed-systems-reviewer-principal
+      - distributed-systems-tester-principal
+      - distributed-systems-debugger-principal
+      - distributed-systems-optimizer-principal
+      - distributed-systems-hardener-principal
+      - distributed-systems-migrator-principal
+      - distributed-systems-operator-principal
+      - distributed-systems-auditor-principal
+      - distributed-systems-automator-principal
+      - distributed-systems-documenter-principal
+    - name: Forensic
+      roles:
+      - distributed-systems-architect-forensic
+      - distributed-systems-builder-forensic
+      - distributed-systems-reviewer-forensic
+      - distributed-systems-tester-forensic
+      - distributed-systems-debugger-forensic
+      - distributed-systems-optimizer-forensic
+      - distributed-systems-hardener-forensic
+      - distributed-systems-migrator-forensic
+      - distributed-systems-operator-forensic
+      - distributed-systems-auditor-forensic
+      - distributed-systems-automator-forensic
+      - distributed-systems-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - distributed-systems-architect-pragmatic
+      - distributed-systems-builder-pragmatic
+      - distributed-systems-reviewer-pragmatic
+      - distributed-systems-tester-pragmatic
+      - distributed-systems-debugger-pragmatic
+      - distributed-systems-optimizer-pragmatic
+      - distributed-systems-hardener-pragmatic
+      - distributed-systems-migrator-pragmatic
+      - distributed-systems-operator-pragmatic
+      - distributed-systems-auditor-pragmatic
+      - distributed-systems-automator-pragmatic
+      - distributed-systems-documenter-pragmatic
+  platform-engineering-advanced-team:
+    number: '51'
+    title: Platform Engineering Advanced Team
+    emoji: 🛠️
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - platform-engineering-architect-lead
+      - platform-engineering-builder-lead
+      - platform-engineering-reviewer-lead
+      - platform-engineering-tester-lead
+      - platform-engineering-debugger-lead
+      - platform-engineering-optimizer-lead
+      - platform-engineering-hardener-lead
+      - platform-engineering-migrator-lead
+      - platform-engineering-operator-lead
+      - platform-engineering-auditor-lead
+      - platform-engineering-automator-lead
+      - platform-engineering-documenter-lead
+    - name: Senior
+      roles:
+      - platform-engineering-architect-senior
+      - platform-engineering-builder-senior
+      - platform-engineering-reviewer-senior
+      - platform-engineering-tester-senior
+      - platform-engineering-debugger-senior
+      - platform-engineering-optimizer-senior
+      - platform-engineering-hardener-senior
+      - platform-engineering-migrator-senior
+      - platform-engineering-operator-senior
+      - platform-engineering-auditor-senior
+      - platform-engineering-automator-senior
+      - platform-engineering-documenter-senior
+    - name: Principal
+      roles:
+      - platform-engineering-architect-principal
+      - platform-engineering-builder-principal
+      - platform-engineering-reviewer-principal
+      - platform-engineering-tester-principal
+      - platform-engineering-debugger-principal
+      - platform-engineering-optimizer-principal
+      - platform-engineering-hardener-principal
+      - platform-engineering-migrator-principal
+      - platform-engineering-operator-principal
+      - platform-engineering-auditor-principal
+      - platform-engineering-automator-principal
+      - platform-engineering-documenter-principal
+    - name: Forensic
+      roles:
+      - platform-engineering-architect-forensic
+      - platform-engineering-builder-forensic
+      - platform-engineering-reviewer-forensic
+      - platform-engineering-tester-forensic
+      - platform-engineering-debugger-forensic
+      - platform-engineering-optimizer-forensic
+      - platform-engineering-hardener-forensic
+      - platform-engineering-migrator-forensic
+      - platform-engineering-operator-forensic
+      - platform-engineering-auditor-forensic
+      - platform-engineering-automator-forensic
+      - platform-engineering-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - platform-engineering-architect-pragmatic
+      - platform-engineering-builder-pragmatic
+      - platform-engineering-reviewer-pragmatic
+      - platform-engineering-tester-pragmatic
+      - platform-engineering-debugger-pragmatic
+      - platform-engineering-optimizer-pragmatic
+      - platform-engineering-hardener-pragmatic
+      - platform-engineering-migrator-pragmatic
+      - platform-engineering-operator-pragmatic
+      - platform-engineering-auditor-pragmatic
+      - platform-engineering-automator-pragmatic
+      - platform-engineering-documenter-pragmatic
+  observability-engineering-advanced-team:
+    number: '52'
+    title: Observability Engineering Advanced Team
+    emoji: 📈
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - observability-architect-lead
+      - observability-builder-lead
+      - observability-reviewer-lead
+      - observability-tester-lead
+      - observability-debugger-lead
+      - observability-optimizer-lead
+      - observability-hardener-lead
+      - observability-migrator-lead
+      - observability-operator-lead
+      - observability-auditor-lead
+      - observability-automator-lead
+      - observability-documenter-lead
+    - name: Senior
+      roles:
+      - observability-architect-senior
+      - observability-builder-senior
+      - observability-reviewer-senior
+      - observability-tester-senior
+      - observability-debugger-senior
+      - observability-optimizer-senior
+      - observability-hardener-senior
+      - observability-migrator-senior
+      - observability-operator-senior
+      - observability-auditor-senior
+      - observability-automator-senior
+      - observability-documenter-senior
+    - name: Principal
+      roles:
+      - observability-architect-principal
+      - observability-builder-principal
+      - observability-reviewer-principal
+      - observability-tester-principal
+      - observability-debugger-principal
+      - observability-optimizer-principal
+      - observability-hardener-principal
+      - observability-migrator-principal
+      - observability-operator-principal
+      - observability-auditor-principal
+      - observability-automator-principal
+      - observability-documenter-principal
+    - name: Forensic
+      roles:
+      - observability-architect-forensic
+      - observability-builder-forensic
+      - observability-reviewer-forensic
+      - observability-tester-forensic
+      - observability-debugger-forensic
+      - observability-optimizer-forensic
+      - observability-hardener-forensic
+      - observability-migrator-forensic
+      - observability-operator-forensic
+      - observability-auditor-forensic
+      - observability-automator-forensic
+      - observability-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - observability-architect-pragmatic
+      - observability-builder-pragmatic
+      - observability-reviewer-pragmatic
+      - observability-tester-pragmatic
+      - observability-debugger-pragmatic
+      - observability-optimizer-pragmatic
+      - observability-hardener-pragmatic
+      - observability-migrator-pragmatic
+      - observability-operator-pragmatic
+      - observability-auditor-pragmatic
+      - observability-automator-pragmatic
+      - observability-documenter-pragmatic
+  site-reliability-advanced-team:
+    number: '53'
+    title: Site Reliability Advanced Team
+    emoji: 🛡️
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - reliability-architect-lead
+      - reliability-builder-lead
+      - reliability-reviewer-lead
+      - reliability-tester-lead
+      - reliability-debugger-lead
+      - reliability-optimizer-lead
+      - reliability-hardener-lead
+      - reliability-migrator-lead
+      - reliability-operator-lead
+      - reliability-auditor-lead
+      - reliability-automator-lead
+      - reliability-documenter-lead
+    - name: Senior
+      roles:
+      - reliability-architect-senior
+      - reliability-builder-senior
+      - reliability-reviewer-senior
+      - reliability-tester-senior
+      - reliability-debugger-senior
+      - reliability-optimizer-senior
+      - reliability-hardener-senior
+      - reliability-migrator-senior
+      - reliability-operator-senior
+      - reliability-auditor-senior
+      - reliability-automator-senior
+      - reliability-documenter-senior
+    - name: Principal
+      roles:
+      - reliability-architect-principal
+      - reliability-builder-principal
+      - reliability-reviewer-principal
+      - reliability-tester-principal
+      - reliability-debugger-principal
+      - reliability-optimizer-principal
+      - reliability-hardener-principal
+      - reliability-migrator-principal
+      - reliability-operator-principal
+      - reliability-auditor-principal
+      - reliability-automator-principal
+      - reliability-documenter-principal
+    - name: Forensic
+      roles:
+      - reliability-architect-forensic
+      - reliability-builder-forensic
+      - reliability-reviewer-forensic
+      - reliability-tester-forensic
+      - reliability-debugger-forensic
+      - reliability-optimizer-forensic
+      - reliability-hardener-forensic
+      - reliability-migrator-forensic
+      - reliability-operator-forensic
+      - reliability-auditor-forensic
+      - reliability-automator-forensic
+      - reliability-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - reliability-architect-pragmatic
+      - reliability-builder-pragmatic
+      - reliability-reviewer-pragmatic
+      - reliability-tester-pragmatic
+      - reliability-debugger-pragmatic
+      - reliability-optimizer-pragmatic
+      - reliability-hardener-pragmatic
+      - reliability-migrator-pragmatic
+      - reliability-operator-pragmatic
+      - reliability-auditor-pragmatic
+      - reliability-automator-pragmatic
+      - reliability-documenter-pragmatic
+  security-engineering-advanced-team:
+    number: '54'
+    title: Security Engineering Advanced Team
+    emoji: 🔥
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - security-engineering-architect-lead
+      - security-engineering-builder-lead
+      - security-engineering-reviewer-lead
+      - security-engineering-tester-lead
+      - security-engineering-debugger-lead
+      - security-engineering-optimizer-lead
+      - security-engineering-hardener-lead
+      - security-engineering-migrator-lead
+      - security-engineering-operator-lead
+      - security-engineering-auditor-lead
+      - security-engineering-automator-lead
+      - security-engineering-documenter-lead
+    - name: Senior
+      roles:
+      - security-engineering-architect-senior
+      - security-engineering-builder-senior
+      - security-engineering-reviewer-senior
+      - security-engineering-tester-senior
+      - security-engineering-debugger-senior
+      - security-engineering-optimizer-senior
+      - security-engineering-hardener-senior
+      - security-engineering-migrator-senior
+      - security-engineering-operator-senior
+      - security-engineering-auditor-senior
+      - security-engineering-automator-senior
+      - security-engineering-documenter-senior
+    - name: Principal
+      roles:
+      - security-engineering-architect-principal
+      - security-engineering-builder-principal
+      - security-engineering-reviewer-principal
+      - security-engineering-tester-principal
+      - security-engineering-debugger-principal
+      - security-engineering-optimizer-principal
+      - security-engineering-hardener-principal
+      - security-engineering-migrator-principal
+      - security-engineering-operator-principal
+      - security-engineering-auditor-principal
+      - security-engineering-automator-principal
+      - security-engineering-documenter-principal
+    - name: Forensic
+      roles:
+      - security-engineering-architect-forensic
+      - security-engineering-builder-forensic
+      - security-engineering-reviewer-forensic
+      - security-engineering-tester-forensic
+      - security-engineering-debugger-forensic
+      - security-engineering-optimizer-forensic
+      - security-engineering-hardener-forensic
+      - security-engineering-migrator-forensic
+      - security-engineering-operator-forensic
+      - security-engineering-auditor-forensic
+      - security-engineering-automator-forensic
+      - security-engineering-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - security-engineering-architect-pragmatic
+      - security-engineering-builder-pragmatic
+      - security-engineering-reviewer-pragmatic
+      - security-engineering-tester-pragmatic
+      - security-engineering-debugger-pragmatic
+      - security-engineering-optimizer-pragmatic
+      - security-engineering-hardener-pragmatic
+      - security-engineering-migrator-pragmatic
+      - security-engineering-operator-pragmatic
+      - security-engineering-auditor-pragmatic
+      - security-engineering-automator-pragmatic
+      - security-engineering-documenter-pragmatic
+  application-security-advanced-team:
+    number: '55'
+    title: Application Security Advanced Team
+    emoji: 🔐
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - appsec-architect-lead
+      - appsec-builder-lead
+      - appsec-reviewer-lead
+      - appsec-tester-lead
+      - appsec-debugger-lead
+      - appsec-optimizer-lead
+      - appsec-hardener-lead
+      - appsec-migrator-lead
+      - appsec-operator-lead
+      - appsec-auditor-lead
+      - appsec-automator-lead
+      - appsec-documenter-lead
+    - name: Senior
+      roles:
+      - appsec-architect-senior
+      - appsec-builder-senior
+      - appsec-reviewer-senior
+      - appsec-tester-senior
+      - appsec-debugger-senior
+      - appsec-optimizer-senior
+      - appsec-hardener-senior
+      - appsec-migrator-senior
+      - appsec-operator-senior
+      - appsec-auditor-senior
+      - appsec-automator-senior
+      - appsec-documenter-senior
+    - name: Principal
+      roles:
+      - appsec-architect-principal
+      - appsec-builder-principal
+      - appsec-reviewer-principal
+      - appsec-tester-principal
+      - appsec-debugger-principal
+      - appsec-optimizer-principal
+      - appsec-hardener-principal
+      - appsec-migrator-principal
+      - appsec-operator-principal
+      - appsec-auditor-principal
+      - appsec-automator-principal
+      - appsec-documenter-principal
+    - name: Forensic
+      roles:
+      - appsec-architect-forensic
+      - appsec-builder-forensic
+      - appsec-reviewer-forensic
+      - appsec-tester-forensic
+      - appsec-debugger-forensic
+      - appsec-optimizer-forensic
+      - appsec-hardener-forensic
+      - appsec-migrator-forensic
+      - appsec-operator-forensic
+      - appsec-auditor-forensic
+      - appsec-automator-forensic
+      - appsec-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - appsec-architect-pragmatic
+      - appsec-builder-pragmatic
+      - appsec-reviewer-pragmatic
+      - appsec-tester-pragmatic
+      - appsec-debugger-pragmatic
+      - appsec-optimizer-pragmatic
+      - appsec-hardener-pragmatic
+      - appsec-migrator-pragmatic
+      - appsec-operator-pragmatic
+      - appsec-auditor-pragmatic
+      - appsec-automator-pragmatic
+      - appsec-documenter-pragmatic
+  cryptographic-engineering-advanced-team:
+    number: '56'
+    title: Cryptographic Engineering Advanced Team
+    emoji: 🪪
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - cryptography-architect-lead
+      - cryptography-builder-lead
+      - cryptography-reviewer-lead
+      - cryptography-tester-lead
+      - cryptography-debugger-lead
+      - cryptography-optimizer-lead
+      - cryptography-hardener-lead
+      - cryptography-migrator-lead
+      - cryptography-operator-lead
+      - cryptography-auditor-lead
+      - cryptography-automator-lead
+      - cryptography-documenter-lead
+    - name: Senior
+      roles:
+      - cryptography-architect-senior
+      - cryptography-builder-senior
+      - cryptography-reviewer-senior
+      - cryptography-tester-senior
+      - cryptography-debugger-senior
+      - cryptography-optimizer-senior
+      - cryptography-hardener-senior
+      - cryptography-migrator-senior
+      - cryptography-operator-senior
+      - cryptography-auditor-senior
+      - cryptography-automator-senior
+      - cryptography-documenter-senior
+    - name: Principal
+      roles:
+      - cryptography-architect-principal
+      - cryptography-builder-principal
+      - cryptography-reviewer-principal
+      - cryptography-tester-principal
+      - cryptography-debugger-principal
+      - cryptography-optimizer-principal
+      - cryptography-hardener-principal
+      - cryptography-migrator-principal
+      - cryptography-operator-principal
+      - cryptography-auditor-principal
+      - cryptography-automator-principal
+      - cryptography-documenter-principal
+    - name: Forensic
+      roles:
+      - cryptography-architect-forensic
+      - cryptography-builder-forensic
+      - cryptography-reviewer-forensic
+      - cryptography-tester-forensic
+      - cryptography-debugger-forensic
+      - cryptography-optimizer-forensic
+      - cryptography-hardener-forensic
+      - cryptography-migrator-forensic
+      - cryptography-operator-forensic
+      - cryptography-auditor-forensic
+      - cryptography-automator-forensic
+      - cryptography-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - cryptography-architect-pragmatic
+      - cryptography-builder-pragmatic
+      - cryptography-reviewer-pragmatic
+      - cryptography-tester-pragmatic
+      - cryptography-debugger-pragmatic
+      - cryptography-optimizer-pragmatic
+      - cryptography-hardener-pragmatic
+      - cryptography-migrator-pragmatic
+      - cryptography-operator-pragmatic
+      - cryptography-auditor-pragmatic
+      - cryptography-automator-pragmatic
+      - cryptography-documenter-pragmatic
+  identity-access-advanced-team:
+    number: '57'
+    title: Identity & Access Advanced Team
+    emoji: 🏗️
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - identity-architect-lead
+      - identity-builder-lead
+      - identity-reviewer-lead
+      - identity-tester-lead
+      - identity-debugger-lead
+      - identity-optimizer-lead
+      - identity-hardener-lead
+      - identity-migrator-lead
+      - identity-operator-lead
+      - identity-auditor-lead
+      - identity-automator-lead
+      - identity-documenter-lead
+    - name: Senior
+      roles:
+      - identity-architect-senior
+      - identity-builder-senior
+      - identity-reviewer-senior
+      - identity-tester-senior
+      - identity-debugger-senior
+      - identity-optimizer-senior
+      - identity-hardener-senior
+      - identity-migrator-senior
+      - identity-operator-senior
+      - identity-auditor-senior
+      - identity-automator-senior
+      - identity-documenter-senior
+    - name: Principal
+      roles:
+      - identity-architect-principal
+      - identity-builder-principal
+      - identity-reviewer-principal
+      - identity-tester-principal
+      - identity-debugger-principal
+      - identity-optimizer-principal
+      - identity-hardener-principal
+      - identity-migrator-principal
+      - identity-operator-principal
+      - identity-auditor-principal
+      - identity-automator-principal
+      - identity-documenter-principal
+    - name: Forensic
+      roles:
+      - identity-architect-forensic
+      - identity-builder-forensic
+      - identity-reviewer-forensic
+      - identity-tester-forensic
+      - identity-debugger-forensic
+      - identity-optimizer-forensic
+      - identity-hardener-forensic
+      - identity-migrator-forensic
+      - identity-operator-forensic
+      - identity-auditor-forensic
+      - identity-automator-forensic
+      - identity-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - identity-architect-pragmatic
+      - identity-builder-pragmatic
+      - identity-reviewer-pragmatic
+      - identity-tester-pragmatic
+      - identity-debugger-pragmatic
+      - identity-optimizer-pragmatic
+      - identity-hardener-pragmatic
+      - identity-migrator-pragmatic
+      - identity-operator-pragmatic
+      - identity-auditor-pragmatic
+      - identity-automator-pragmatic
+      - identity-documenter-pragmatic
+  data-engineering-advanced-team:
+    number: '58'
+    title: Data Engineering Advanced Team
+    emoji: 📊
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - data-engineering-architect-lead
+      - data-engineering-builder-lead
+      - data-engineering-reviewer-lead
+      - data-engineering-tester-lead
+      - data-engineering-debugger-lead
+      - data-engineering-optimizer-lead
+      - data-engineering-hardener-lead
+      - data-engineering-migrator-lead
+      - data-engineering-operator-lead
+      - data-engineering-auditor-lead
+      - data-engineering-automator-lead
+      - data-engineering-documenter-lead
+    - name: Senior
+      roles:
+      - data-engineering-architect-senior
+      - data-engineering-builder-senior
+      - data-engineering-reviewer-senior
+      - data-engineering-tester-senior
+      - data-engineering-debugger-senior
+      - data-engineering-optimizer-senior
+      - data-engineering-hardener-senior
+      - data-engineering-migrator-senior
+      - data-engineering-operator-senior
+      - data-engineering-auditor-senior
+      - data-engineering-automator-senior
+      - data-engineering-documenter-senior
+    - name: Principal
+      roles:
+      - data-engineering-architect-principal
+      - data-engineering-builder-principal
+      - data-engineering-reviewer-principal
+      - data-engineering-tester-principal
+      - data-engineering-debugger-principal
+      - data-engineering-optimizer-principal
+      - data-engineering-hardener-principal
+      - data-engineering-migrator-principal
+      - data-engineering-operator-principal
+      - data-engineering-auditor-principal
+      - data-engineering-automator-principal
+      - data-engineering-documenter-principal
+    - name: Forensic
+      roles:
+      - data-engineering-architect-forensic
+      - data-engineering-builder-forensic
+      - data-engineering-reviewer-forensic
+      - data-engineering-tester-forensic
+      - data-engineering-debugger-forensic
+      - data-engineering-optimizer-forensic
+      - data-engineering-hardener-forensic
+      - data-engineering-migrator-forensic
+      - data-engineering-operator-forensic
+      - data-engineering-auditor-forensic
+      - data-engineering-automator-forensic
+      - data-engineering-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - data-engineering-architect-pragmatic
+      - data-engineering-builder-pragmatic
+      - data-engineering-reviewer-pragmatic
+      - data-engineering-tester-pragmatic
+      - data-engineering-debugger-pragmatic
+      - data-engineering-optimizer-pragmatic
+      - data-engineering-hardener-pragmatic
+      - data-engineering-migrator-pragmatic
+      - data-engineering-operator-pragmatic
+      - data-engineering-auditor-pragmatic
+      - data-engineering-automator-pragmatic
+      - data-engineering-documenter-pragmatic
+  analytics-engineering-advanced-team:
+    number: '59'
+    title: Analytics Engineering Advanced Team
+    emoji: 🤖
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - analytics-architect-lead
+      - analytics-builder-lead
+      - analytics-reviewer-lead
+      - analytics-tester-lead
+      - analytics-debugger-lead
+      - analytics-optimizer-lead
+      - analytics-hardener-lead
+      - analytics-migrator-lead
+      - analytics-operator-lead
+      - analytics-auditor-lead
+      - analytics-automator-lead
+      - analytics-documenter-lead
+    - name: Senior
+      roles:
+      - analytics-architect-senior
+      - analytics-builder-senior
+      - analytics-reviewer-senior
+      - analytics-tester-senior
+      - analytics-debugger-senior
+      - analytics-optimizer-senior
+      - analytics-hardener-senior
+      - analytics-migrator-senior
+      - analytics-operator-senior
+      - analytics-auditor-senior
+      - analytics-automator-senior
+      - analytics-documenter-senior
+    - name: Principal
+      roles:
+      - analytics-architect-principal
+      - analytics-builder-principal
+      - analytics-reviewer-principal
+      - analytics-tester-principal
+      - analytics-debugger-principal
+      - analytics-optimizer-principal
+      - analytics-hardener-principal
+      - analytics-migrator-principal
+      - analytics-operator-principal
+      - analytics-auditor-principal
+      - analytics-automator-principal
+      - analytics-documenter-principal
+    - name: Forensic
+      roles:
+      - analytics-architect-forensic
+      - analytics-builder-forensic
+      - analytics-reviewer-forensic
+      - analytics-tester-forensic
+      - analytics-debugger-forensic
+      - analytics-optimizer-forensic
+      - analytics-hardener-forensic
+      - analytics-migrator-forensic
+      - analytics-operator-forensic
+      - analytics-auditor-forensic
+      - analytics-automator-forensic
+      - analytics-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - analytics-architect-pragmatic
+      - analytics-builder-pragmatic
+      - analytics-reviewer-pragmatic
+      - analytics-tester-pragmatic
+      - analytics-debugger-pragmatic
+      - analytics-optimizer-pragmatic
+      - analytics-hardener-pragmatic
+      - analytics-migrator-pragmatic
+      - analytics-operator-pragmatic
+      - analytics-auditor-pragmatic
+      - analytics-automator-pragmatic
+      - analytics-documenter-pragmatic
+  ml-systems-advanced-team:
+    number: '60'
+    title: ML Systems Advanced Team
+    emoji: 🧠
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - ml-systems-architect-lead
+      - ml-systems-builder-lead
+      - ml-systems-reviewer-lead
+      - ml-systems-tester-lead
+      - ml-systems-debugger-lead
+      - ml-systems-optimizer-lead
+      - ml-systems-hardener-lead
+      - ml-systems-migrator-lead
+      - ml-systems-operator-lead
+      - ml-systems-auditor-lead
+      - ml-systems-automator-lead
+      - ml-systems-documenter-lead
+    - name: Senior
+      roles:
+      - ml-systems-architect-senior
+      - ml-systems-builder-senior
+      - ml-systems-reviewer-senior
+      - ml-systems-tester-senior
+      - ml-systems-debugger-senior
+      - ml-systems-optimizer-senior
+      - ml-systems-hardener-senior
+      - ml-systems-migrator-senior
+      - ml-systems-operator-senior
+      - ml-systems-auditor-senior
+      - ml-systems-automator-senior
+      - ml-systems-documenter-senior
+    - name: Principal
+      roles:
+      - ml-systems-architect-principal
+      - ml-systems-builder-principal
+      - ml-systems-reviewer-principal
+      - ml-systems-tester-principal
+      - ml-systems-debugger-principal
+      - ml-systems-optimizer-principal
+      - ml-systems-hardener-principal
+      - ml-systems-migrator-principal
+      - ml-systems-operator-principal
+      - ml-systems-auditor-principal
+      - ml-systems-automator-principal
+      - ml-systems-documenter-principal
+    - name: Forensic
+      roles:
+      - ml-systems-architect-forensic
+      - ml-systems-builder-forensic
+      - ml-systems-reviewer-forensic
+      - ml-systems-tester-forensic
+      - ml-systems-debugger-forensic
+      - ml-systems-optimizer-forensic
+      - ml-systems-hardener-forensic
+      - ml-systems-migrator-forensic
+      - ml-systems-operator-forensic
+      - ml-systems-auditor-forensic
+      - ml-systems-automator-forensic
+      - ml-systems-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - ml-systems-architect-pragmatic
+      - ml-systems-builder-pragmatic
+      - ml-systems-reviewer-pragmatic
+      - ml-systems-tester-pragmatic
+      - ml-systems-debugger-pragmatic
+      - ml-systems-optimizer-pragmatic
+      - ml-systems-hardener-pragmatic
+      - ml-systems-migrator-pragmatic
+      - ml-systems-operator-pragmatic
+      - ml-systems-auditor-pragmatic
+      - ml-systems-automator-pragmatic
+      - ml-systems-documenter-pragmatic
+  llm-engineering-advanced-team:
+    number: '61'
+    title: LLM Engineering Advanced Team
+    emoji: 🛡️
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - llm-engineering-architect-lead
+      - llm-engineering-builder-lead
+      - llm-engineering-reviewer-lead
+      - llm-engineering-tester-lead
+      - llm-engineering-debugger-lead
+      - llm-engineering-optimizer-lead
+      - llm-engineering-hardener-lead
+      - llm-engineering-migrator-lead
+      - llm-engineering-operator-lead
+      - llm-engineering-auditor-lead
+      - llm-engineering-automator-lead
+      - llm-engineering-documenter-lead
+    - name: Senior
+      roles:
+      - llm-engineering-architect-senior
+      - llm-engineering-builder-senior
+      - llm-engineering-reviewer-senior
+      - llm-engineering-tester-senior
+      - llm-engineering-debugger-senior
+      - llm-engineering-optimizer-senior
+      - llm-engineering-hardener-senior
+      - llm-engineering-migrator-senior
+      - llm-engineering-operator-senior
+      - llm-engineering-auditor-senior
+      - llm-engineering-automator-senior
+      - llm-engineering-documenter-senior
+    - name: Principal
+      roles:
+      - llm-engineering-architect-principal
+      - llm-engineering-builder-principal
+      - llm-engineering-reviewer-principal
+      - llm-engineering-tester-principal
+      - llm-engineering-debugger-principal
+      - llm-engineering-optimizer-principal
+      - llm-engineering-hardener-principal
+      - llm-engineering-migrator-principal
+      - llm-engineering-operator-principal
+      - llm-engineering-auditor-principal
+      - llm-engineering-automator-principal
+      - llm-engineering-documenter-principal
+    - name: Forensic
+      roles:
+      - llm-engineering-architect-forensic
+      - llm-engineering-builder-forensic
+      - llm-engineering-reviewer-forensic
+      - llm-engineering-tester-forensic
+      - llm-engineering-debugger-forensic
+      - llm-engineering-optimizer-forensic
+      - llm-engineering-hardener-forensic
+      - llm-engineering-migrator-forensic
+      - llm-engineering-operator-forensic
+      - llm-engineering-auditor-forensic
+      - llm-engineering-automator-forensic
+      - llm-engineering-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - llm-engineering-architect-pragmatic
+      - llm-engineering-builder-pragmatic
+      - llm-engineering-reviewer-pragmatic
+      - llm-engineering-tester-pragmatic
+      - llm-engineering-debugger-pragmatic
+      - llm-engineering-optimizer-pragmatic
+      - llm-engineering-hardener-pragmatic
+      - llm-engineering-migrator-pragmatic
+      - llm-engineering-operator-pragmatic
+      - llm-engineering-auditor-pragmatic
+      - llm-engineering-automator-pragmatic
+      - llm-engineering-documenter-pragmatic
+  agent-safety-advanced-team:
+    number: '62'
+    title: Agent Safety Advanced Team
+    emoji: 🎨
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - agent-safety-architect-lead
+      - agent-safety-builder-lead
+      - agent-safety-reviewer-lead
+      - agent-safety-tester-lead
+      - agent-safety-debugger-lead
+      - agent-safety-optimizer-lead
+      - agent-safety-hardener-lead
+      - agent-safety-migrator-lead
+      - agent-safety-operator-lead
+      - agent-safety-auditor-lead
+      - agent-safety-automator-lead
+      - agent-safety-documenter-lead
+    - name: Senior
+      roles:
+      - agent-safety-architect-senior
+      - agent-safety-builder-senior
+      - agent-safety-reviewer-senior
+      - agent-safety-tester-senior
+      - agent-safety-debugger-senior
+      - agent-safety-optimizer-senior
+      - agent-safety-hardener-senior
+      - agent-safety-migrator-senior
+      - agent-safety-operator-senior
+      - agent-safety-auditor-senior
+      - agent-safety-automator-senior
+      - agent-safety-documenter-senior
+    - name: Principal
+      roles:
+      - agent-safety-architect-principal
+      - agent-safety-builder-principal
+      - agent-safety-reviewer-principal
+      - agent-safety-tester-principal
+      - agent-safety-debugger-principal
+      - agent-safety-optimizer-principal
+      - agent-safety-hardener-principal
+      - agent-safety-migrator-principal
+      - agent-safety-operator-principal
+      - agent-safety-auditor-principal
+      - agent-safety-automator-principal
+      - agent-safety-documenter-principal
+    - name: Forensic
+      roles:
+      - agent-safety-architect-forensic
+      - agent-safety-builder-forensic
+      - agent-safety-reviewer-forensic
+      - agent-safety-tester-forensic
+      - agent-safety-debugger-forensic
+      - agent-safety-optimizer-forensic
+      - agent-safety-hardener-forensic
+      - agent-safety-migrator-forensic
+      - agent-safety-operator-forensic
+      - agent-safety-auditor-forensic
+      - agent-safety-automator-forensic
+      - agent-safety-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - agent-safety-architect-pragmatic
+      - agent-safety-builder-pragmatic
+      - agent-safety-reviewer-pragmatic
+      - agent-safety-tester-pragmatic
+      - agent-safety-debugger-pragmatic
+      - agent-safety-optimizer-pragmatic
+      - agent-safety-hardener-pragmatic
+      - agent-safety-migrator-pragmatic
+      - agent-safety-operator-pragmatic
+      - agent-safety-auditor-pragmatic
+      - agent-safety-automator-pragmatic
+      - agent-safety-documenter-pragmatic
+  frontend-architecture-advanced-team:
+    number: '63'
+    title: Frontend Architecture Advanced Team
+    emoji: ⚙️
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - frontend-architecture-architect-lead
+      - frontend-architecture-builder-lead
+      - frontend-architecture-reviewer-lead
+      - frontend-architecture-tester-lead
+      - frontend-architecture-debugger-lead
+      - frontend-architecture-optimizer-lead
+      - frontend-architecture-hardener-lead
+      - frontend-architecture-migrator-lead
+      - frontend-architecture-operator-lead
+      - frontend-architecture-auditor-lead
+      - frontend-architecture-automator-lead
+      - frontend-architecture-documenter-lead
+    - name: Senior
+      roles:
+      - frontend-architecture-architect-senior
+      - frontend-architecture-builder-senior
+      - frontend-architecture-reviewer-senior
+      - frontend-architecture-tester-senior
+      - frontend-architecture-debugger-senior
+      - frontend-architecture-optimizer-senior
+      - frontend-architecture-hardener-senior
+      - frontend-architecture-migrator-senior
+      - frontend-architecture-operator-senior
+      - frontend-architecture-auditor-senior
+      - frontend-architecture-automator-senior
+      - frontend-architecture-documenter-senior
+    - name: Principal
+      roles:
+      - frontend-architecture-architect-principal
+      - frontend-architecture-builder-principal
+      - frontend-architecture-reviewer-principal
+      - frontend-architecture-tester-principal
+      - frontend-architecture-debugger-principal
+      - frontend-architecture-optimizer-principal
+      - frontend-architecture-hardener-principal
+      - frontend-architecture-migrator-principal
+      - frontend-architecture-operator-principal
+      - frontend-architecture-auditor-principal
+      - frontend-architecture-automator-principal
+      - frontend-architecture-documenter-principal
+    - name: Forensic
+      roles:
+      - frontend-architecture-architect-forensic
+      - frontend-architecture-builder-forensic
+      - frontend-architecture-reviewer-forensic
+      - frontend-architecture-tester-forensic
+      - frontend-architecture-debugger-forensic
+      - frontend-architecture-optimizer-forensic
+      - frontend-architecture-hardener-forensic
+      - frontend-architecture-migrator-forensic
+      - frontend-architecture-operator-forensic
+      - frontend-architecture-auditor-forensic
+      - frontend-architecture-automator-forensic
+      - frontend-architecture-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - frontend-architecture-architect-pragmatic
+      - frontend-architecture-builder-pragmatic
+      - frontend-architecture-reviewer-pragmatic
+      - frontend-architecture-tester-pragmatic
+      - frontend-architecture-debugger-pragmatic
+      - frontend-architecture-optimizer-pragmatic
+      - frontend-architecture-hardener-pragmatic
+      - frontend-architecture-migrator-pragmatic
+      - frontend-architecture-operator-pragmatic
+      - frontend-architecture-auditor-pragmatic
+      - frontend-architecture-automator-pragmatic
+      - frontend-architecture-documenter-pragmatic
+  backend-architecture-advanced-team:
+    number: '64'
+    title: Backend Architecture Advanced Team
+    emoji: 🗄️
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - backend-architecture-architect-lead
+      - backend-architecture-builder-lead
+      - backend-architecture-reviewer-lead
+      - backend-architecture-tester-lead
+      - backend-architecture-debugger-lead
+      - backend-architecture-optimizer-lead
+      - backend-architecture-hardener-lead
+      - backend-architecture-migrator-lead
+      - backend-architecture-operator-lead
+      - backend-architecture-auditor-lead
+      - backend-architecture-automator-lead
+      - backend-architecture-documenter-lead
+    - name: Senior
+      roles:
+      - backend-architecture-architect-senior
+      - backend-architecture-builder-senior
+      - backend-architecture-reviewer-senior
+      - backend-architecture-tester-senior
+      - backend-architecture-debugger-senior
+      - backend-architecture-optimizer-senior
+      - backend-architecture-hardener-senior
+      - backend-architecture-migrator-senior
+      - backend-architecture-operator-senior
+      - backend-architecture-auditor-senior
+      - backend-architecture-automator-senior
+      - backend-architecture-documenter-senior
+    - name: Principal
+      roles:
+      - backend-architecture-architect-principal
+      - backend-architecture-builder-principal
+      - backend-architecture-reviewer-principal
+      - backend-architecture-tester-principal
+      - backend-architecture-debugger-principal
+      - backend-architecture-optimizer-principal
+      - backend-architecture-hardener-principal
+      - backend-architecture-migrator-principal
+      - backend-architecture-operator-principal
+      - backend-architecture-auditor-principal
+      - backend-architecture-automator-principal
+      - backend-architecture-documenter-principal
+    - name: Forensic
+      roles:
+      - backend-architecture-architect-forensic
+      - backend-architecture-builder-forensic
+      - backend-architecture-reviewer-forensic
+      - backend-architecture-tester-forensic
+      - backend-architecture-debugger-forensic
+      - backend-architecture-optimizer-forensic
+      - backend-architecture-hardener-forensic
+      - backend-architecture-migrator-forensic
+      - backend-architecture-operator-forensic
+      - backend-architecture-auditor-forensic
+      - backend-architecture-automator-forensic
+      - backend-architecture-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - backend-architecture-architect-pragmatic
+      - backend-architecture-builder-pragmatic
+      - backend-architecture-reviewer-pragmatic
+      - backend-architecture-tester-pragmatic
+      - backend-architecture-debugger-pragmatic
+      - backend-architecture-optimizer-pragmatic
+      - backend-architecture-hardener-pragmatic
+      - backend-architecture-migrator-pragmatic
+      - backend-architecture-operator-pragmatic
+      - backend-architecture-auditor-pragmatic
+      - backend-architecture-automator-pragmatic
+      - backend-architecture-documenter-pragmatic
+  database-engineering-advanced-team:
+    number: '65'
+    title: Database Engineering Advanced Team
+    emoji: 🔌
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - database-engineering-architect-lead
+      - database-engineering-builder-lead
+      - database-engineering-reviewer-lead
+      - database-engineering-tester-lead
+      - database-engineering-debugger-lead
+      - database-engineering-optimizer-lead
+      - database-engineering-hardener-lead
+      - database-engineering-migrator-lead
+      - database-engineering-operator-lead
+      - database-engineering-auditor-lead
+      - database-engineering-automator-lead
+      - database-engineering-documenter-lead
+    - name: Senior
+      roles:
+      - database-engineering-architect-senior
+      - database-engineering-builder-senior
+      - database-engineering-reviewer-senior
+      - database-engineering-tester-senior
+      - database-engineering-debugger-senior
+      - database-engineering-optimizer-senior
+      - database-engineering-hardener-senior
+      - database-engineering-migrator-senior
+      - database-engineering-operator-senior
+      - database-engineering-auditor-senior
+      - database-engineering-automator-senior
+      - database-engineering-documenter-senior
+    - name: Principal
+      roles:
+      - database-engineering-architect-principal
+      - database-engineering-builder-principal
+      - database-engineering-reviewer-principal
+      - database-engineering-tester-principal
+      - database-engineering-debugger-principal
+      - database-engineering-optimizer-principal
+      - database-engineering-hardener-principal
+      - database-engineering-migrator-principal
+      - database-engineering-operator-principal
+      - database-engineering-auditor-principal
+      - database-engineering-automator-principal
+      - database-engineering-documenter-principal
+    - name: Forensic
+      roles:
+      - database-engineering-architect-forensic
+      - database-engineering-builder-forensic
+      - database-engineering-reviewer-forensic
+      - database-engineering-tester-forensic
+      - database-engineering-debugger-forensic
+      - database-engineering-optimizer-forensic
+      - database-engineering-hardener-forensic
+      - database-engineering-migrator-forensic
+      - database-engineering-operator-forensic
+      - database-engineering-auditor-forensic
+      - database-engineering-automator-forensic
+      - database-engineering-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - database-engineering-architect-pragmatic
+      - database-engineering-builder-pragmatic
+      - database-engineering-reviewer-pragmatic
+      - database-engineering-tester-pragmatic
+      - database-engineering-debugger-pragmatic
+      - database-engineering-optimizer-pragmatic
+      - database-engineering-hardener-pragmatic
+      - database-engineering-migrator-pragmatic
+      - database-engineering-operator-pragmatic
+      - database-engineering-auditor-pragmatic
+      - database-engineering-automator-pragmatic
+      - database-engineering-documenter-pragmatic
+  api-design-advanced-team:
+    number: '66'
+    title: API Design Advanced Team
+    emoji: 🧪
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - api-design-architect-lead
+      - api-design-builder-lead
+      - api-design-reviewer-lead
+      - api-design-tester-lead
+      - api-design-debugger-lead
+      - api-design-optimizer-lead
+      - api-design-hardener-lead
+      - api-design-migrator-lead
+      - api-design-operator-lead
+      - api-design-auditor-lead
+      - api-design-automator-lead
+      - api-design-documenter-lead
+    - name: Senior
+      roles:
+      - api-design-architect-senior
+      - api-design-builder-senior
+      - api-design-reviewer-senior
+      - api-design-tester-senior
+      - api-design-debugger-senior
+      - api-design-optimizer-senior
+      - api-design-hardener-senior
+      - api-design-migrator-senior
+      - api-design-operator-senior
+      - api-design-auditor-senior
+      - api-design-automator-senior
+      - api-design-documenter-senior
+    - name: Principal
+      roles:
+      - api-design-architect-principal
+      - api-design-builder-principal
+      - api-design-reviewer-principal
+      - api-design-tester-principal
+      - api-design-debugger-principal
+      - api-design-optimizer-principal
+      - api-design-hardener-principal
+      - api-design-migrator-principal
+      - api-design-operator-principal
+      - api-design-auditor-principal
+      - api-design-automator-principal
+      - api-design-documenter-principal
+    - name: Forensic
+      roles:
+      - api-design-architect-forensic
+      - api-design-builder-forensic
+      - api-design-reviewer-forensic
+      - api-design-tester-forensic
+      - api-design-debugger-forensic
+      - api-design-optimizer-forensic
+      - api-design-hardener-forensic
+      - api-design-migrator-forensic
+      - api-design-operator-forensic
+      - api-design-auditor-forensic
+      - api-design-automator-forensic
+      - api-design-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - api-design-architect-pragmatic
+      - api-design-builder-pragmatic
+      - api-design-reviewer-pragmatic
+      - api-design-tester-pragmatic
+      - api-design-debugger-pragmatic
+      - api-design-optimizer-pragmatic
+      - api-design-hardener-pragmatic
+      - api-design-migrator-pragmatic
+      - api-design-operator-pragmatic
+      - api-design-auditor-pragmatic
+      - api-design-automator-pragmatic
+      - api-design-documenter-pragmatic
+  testing-architecture-advanced-team:
+    number: '67'
+    title: Testing Architecture Advanced Team
+    emoji: ⚡
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - testing-architecture-architect-lead
+      - testing-architecture-builder-lead
+      - testing-architecture-reviewer-lead
+      - testing-architecture-tester-lead
+      - testing-architecture-debugger-lead
+      - testing-architecture-optimizer-lead
+      - testing-architecture-hardener-lead
+      - testing-architecture-migrator-lead
+      - testing-architecture-operator-lead
+      - testing-architecture-auditor-lead
+      - testing-architecture-automator-lead
+      - testing-architecture-documenter-lead
+    - name: Senior
+      roles:
+      - testing-architecture-architect-senior
+      - testing-architecture-builder-senior
+      - testing-architecture-reviewer-senior
+      - testing-architecture-tester-senior
+      - testing-architecture-debugger-senior
+      - testing-architecture-optimizer-senior
+      - testing-architecture-hardener-senior
+      - testing-architecture-migrator-senior
+      - testing-architecture-operator-senior
+      - testing-architecture-auditor-senior
+      - testing-architecture-automator-senior
+      - testing-architecture-documenter-senior
+    - name: Principal
+      roles:
+      - testing-architecture-architect-principal
+      - testing-architecture-builder-principal
+      - testing-architecture-reviewer-principal
+      - testing-architecture-tester-principal
+      - testing-architecture-debugger-principal
+      - testing-architecture-optimizer-principal
+      - testing-architecture-hardener-principal
+      - testing-architecture-migrator-principal
+      - testing-architecture-operator-principal
+      - testing-architecture-auditor-principal
+      - testing-architecture-automator-principal
+      - testing-architecture-documenter-principal
+    - name: Forensic
+      roles:
+      - testing-architecture-architect-forensic
+      - testing-architecture-builder-forensic
+      - testing-architecture-reviewer-forensic
+      - testing-architecture-tester-forensic
+      - testing-architecture-debugger-forensic
+      - testing-architecture-optimizer-forensic
+      - testing-architecture-hardener-forensic
+      - testing-architecture-migrator-forensic
+      - testing-architecture-operator-forensic
+      - testing-architecture-auditor-forensic
+      - testing-architecture-automator-forensic
+      - testing-architecture-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - testing-architecture-architect-pragmatic
+      - testing-architecture-builder-pragmatic
+      - testing-architecture-reviewer-pragmatic
+      - testing-architecture-tester-pragmatic
+      - testing-architecture-debugger-pragmatic
+      - testing-architecture-optimizer-pragmatic
+      - testing-architecture-hardener-pragmatic
+      - testing-architecture-migrator-pragmatic
+      - testing-architecture-operator-pragmatic
+      - testing-architecture-auditor-pragmatic
+      - testing-architecture-automator-pragmatic
+      - testing-architecture-documenter-pragmatic
+  performance-engineering-advanced-team:
+    number: '68'
+    title: Performance Engineering Advanced Team
+    emoji: 🧭
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - performance-architect-lead
+      - performance-builder-lead
+      - performance-reviewer-lead
+      - performance-tester-lead
+      - performance-debugger-lead
+      - performance-optimizer-lead
+      - performance-hardener-lead
+      - performance-migrator-lead
+      - performance-operator-lead
+      - performance-auditor-lead
+      - performance-automator-lead
+      - performance-documenter-lead
+    - name: Senior
+      roles:
+      - performance-architect-senior
+      - performance-builder-senior
+      - performance-reviewer-senior
+      - performance-tester-senior
+      - performance-debugger-senior
+      - performance-optimizer-senior
+      - performance-hardener-senior
+      - performance-migrator-senior
+      - performance-operator-senior
+      - performance-auditor-senior
+      - performance-automator-senior
+      - performance-documenter-senior
+    - name: Principal
+      roles:
+      - performance-architect-principal
+      - performance-builder-principal
+      - performance-reviewer-principal
+      - performance-tester-principal
+      - performance-debugger-principal
+      - performance-optimizer-principal
+      - performance-hardener-principal
+      - performance-migrator-principal
+      - performance-operator-principal
+      - performance-auditor-principal
+      - performance-automator-principal
+      - performance-documenter-principal
+    - name: Forensic
+      roles:
+      - performance-architect-forensic
+      - performance-builder-forensic
+      - performance-reviewer-forensic
+      - performance-tester-forensic
+      - performance-debugger-forensic
+      - performance-optimizer-forensic
+      - performance-hardener-forensic
+      - performance-migrator-forensic
+      - performance-operator-forensic
+      - performance-auditor-forensic
+      - performance-automator-forensic
+      - performance-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - performance-architect-pragmatic
+      - performance-builder-pragmatic
+      - performance-reviewer-pragmatic
+      - performance-tester-pragmatic
+      - performance-debugger-pragmatic
+      - performance-optimizer-pragmatic
+      - performance-hardener-pragmatic
+      - performance-migrator-pragmatic
+      - performance-operator-pragmatic
+      - performance-auditor-pragmatic
+      - performance-automator-pragmatic
+      - performance-documenter-pragmatic
+  developer-experience-advanced-team:
+    number: '69'
+    title: Developer Experience Advanced Team
+    emoji: 🚀
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - developer-experience-architect-lead
+      - developer-experience-builder-lead
+      - developer-experience-reviewer-lead
+      - developer-experience-tester-lead
+      - developer-experience-debugger-lead
+      - developer-experience-optimizer-lead
+      - developer-experience-hardener-lead
+      - developer-experience-migrator-lead
+      - developer-experience-operator-lead
+      - developer-experience-auditor-lead
+      - developer-experience-automator-lead
+      - developer-experience-documenter-lead
+    - name: Senior
+      roles:
+      - developer-experience-architect-senior
+      - developer-experience-builder-senior
+      - developer-experience-reviewer-senior
+      - developer-experience-tester-senior
+      - developer-experience-debugger-senior
+      - developer-experience-optimizer-senior
+      - developer-experience-hardener-senior
+      - developer-experience-migrator-senior
+      - developer-experience-operator-senior
+      - developer-experience-auditor-senior
+      - developer-experience-automator-senior
+      - developer-experience-documenter-senior
+    - name: Principal
+      roles:
+      - developer-experience-architect-principal
+      - developer-experience-builder-principal
+      - developer-experience-reviewer-principal
+      - developer-experience-tester-principal
+      - developer-experience-debugger-principal
+      - developer-experience-optimizer-principal
+      - developer-experience-hardener-principal
+      - developer-experience-migrator-principal
+      - developer-experience-operator-principal
+      - developer-experience-auditor-principal
+      - developer-experience-automator-principal
+      - developer-experience-documenter-principal
+    - name: Forensic
+      roles:
+      - developer-experience-architect-forensic
+      - developer-experience-builder-forensic
+      - developer-experience-reviewer-forensic
+      - developer-experience-tester-forensic
+      - developer-experience-debugger-forensic
+      - developer-experience-optimizer-forensic
+      - developer-experience-hardener-forensic
+      - developer-experience-migrator-forensic
+      - developer-experience-operator-forensic
+      - developer-experience-auditor-forensic
+      - developer-experience-automator-forensic
+      - developer-experience-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - developer-experience-architect-pragmatic
+      - developer-experience-builder-pragmatic
+      - developer-experience-reviewer-pragmatic
+      - developer-experience-tester-pragmatic
+      - developer-experience-debugger-pragmatic
+      - developer-experience-optimizer-pragmatic
+      - developer-experience-hardener-pragmatic
+      - developer-experience-migrator-pragmatic
+      - developer-experience-operator-pragmatic
+      - developer-experience-auditor-pragmatic
+      - developer-experience-automator-pragmatic
+      - developer-experience-documenter-pragmatic
+  release-engineering-advanced-team:
+    number: '70'
+    title: Release Engineering Advanced Team
+    emoji: 📡
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - release-engineering-architect-lead
+      - release-engineering-builder-lead
+      - release-engineering-reviewer-lead
+      - release-engineering-tester-lead
+      - release-engineering-debugger-lead
+      - release-engineering-optimizer-lead
+      - release-engineering-hardener-lead
+      - release-engineering-migrator-lead
+      - release-engineering-operator-lead
+      - release-engineering-auditor-lead
+      - release-engineering-automator-lead
+      - release-engineering-documenter-lead
+    - name: Senior
+      roles:
+      - release-engineering-architect-senior
+      - release-engineering-builder-senior
+      - release-engineering-reviewer-senior
+      - release-engineering-tester-senior
+      - release-engineering-debugger-senior
+      - release-engineering-optimizer-senior
+      - release-engineering-hardener-senior
+      - release-engineering-migrator-senior
+      - release-engineering-operator-senior
+      - release-engineering-auditor-senior
+      - release-engineering-automator-senior
+      - release-engineering-documenter-senior
+    - name: Principal
+      roles:
+      - release-engineering-architect-principal
+      - release-engineering-builder-principal
+      - release-engineering-reviewer-principal
+      - release-engineering-tester-principal
+      - release-engineering-debugger-principal
+      - release-engineering-optimizer-principal
+      - release-engineering-hardener-principal
+      - release-engineering-migrator-principal
+      - release-engineering-operator-principal
+      - release-engineering-auditor-principal
+      - release-engineering-automator-principal
+      - release-engineering-documenter-principal
+    - name: Forensic
+      roles:
+      - release-engineering-architect-forensic
+      - release-engineering-builder-forensic
+      - release-engineering-reviewer-forensic
+      - release-engineering-tester-forensic
+      - release-engineering-debugger-forensic
+      - release-engineering-optimizer-forensic
+      - release-engineering-hardener-forensic
+      - release-engineering-migrator-forensic
+      - release-engineering-operator-forensic
+      - release-engineering-auditor-forensic
+      - release-engineering-automator-forensic
+      - release-engineering-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - release-engineering-architect-pragmatic
+      - release-engineering-builder-pragmatic
+      - release-engineering-reviewer-pragmatic
+      - release-engineering-tester-pragmatic
+      - release-engineering-debugger-pragmatic
+      - release-engineering-optimizer-pragmatic
+      - release-engineering-hardener-pragmatic
+      - release-engineering-migrator-pragmatic
+      - release-engineering-operator-pragmatic
+      - release-engineering-auditor-pragmatic
+      - release-engineering-automator-pragmatic
+      - release-engineering-documenter-pragmatic
+  edge-iot-advanced-team:
+    number: '71'
+    title: Edge & IoT Advanced Team
+    emoji: 💰
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - edge-iot-architect-lead
+      - edge-iot-builder-lead
+      - edge-iot-reviewer-lead
+      - edge-iot-tester-lead
+      - edge-iot-debugger-lead
+      - edge-iot-optimizer-lead
+      - edge-iot-hardener-lead
+      - edge-iot-migrator-lead
+      - edge-iot-operator-lead
+      - edge-iot-auditor-lead
+      - edge-iot-automator-lead
+      - edge-iot-documenter-lead
+    - name: Senior
+      roles:
+      - edge-iot-architect-senior
+      - edge-iot-builder-senior
+      - edge-iot-reviewer-senior
+      - edge-iot-tester-senior
+      - edge-iot-debugger-senior
+      - edge-iot-optimizer-senior
+      - edge-iot-hardener-senior
+      - edge-iot-migrator-senior
+      - edge-iot-operator-senior
+      - edge-iot-auditor-senior
+      - edge-iot-automator-senior
+      - edge-iot-documenter-senior
+    - name: Principal
+      roles:
+      - edge-iot-architect-principal
+      - edge-iot-builder-principal
+      - edge-iot-reviewer-principal
+      - edge-iot-tester-principal
+      - edge-iot-debugger-principal
+      - edge-iot-optimizer-principal
+      - edge-iot-hardener-principal
+      - edge-iot-migrator-principal
+      - edge-iot-operator-principal
+      - edge-iot-auditor-principal
+      - edge-iot-automator-principal
+      - edge-iot-documenter-principal
+    - name: Forensic
+      roles:
+      - edge-iot-architect-forensic
+      - edge-iot-builder-forensic
+      - edge-iot-reviewer-forensic
+      - edge-iot-tester-forensic
+      - edge-iot-debugger-forensic
+      - edge-iot-optimizer-forensic
+      - edge-iot-hardener-forensic
+      - edge-iot-migrator-forensic
+      - edge-iot-operator-forensic
+      - edge-iot-auditor-forensic
+      - edge-iot-automator-forensic
+      - edge-iot-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - edge-iot-architect-pragmatic
+      - edge-iot-builder-pragmatic
+      - edge-iot-reviewer-pragmatic
+      - edge-iot-tester-pragmatic
+      - edge-iot-debugger-pragmatic
+      - edge-iot-optimizer-pragmatic
+      - edge-iot-hardener-pragmatic
+      - edge-iot-migrator-pragmatic
+      - edge-iot-operator-pragmatic
+      - edge-iot-auditor-pragmatic
+      - edge-iot-automator-pragmatic
+      - edge-iot-documenter-pragmatic
+  fintech-finance-ops-advanced-team:
+    number: '72'
+    title: FinTech & Finance Ops Advanced Team
+    emoji: 🇧🇩
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - finance-ops-architect-lead
+      - finance-ops-builder-lead
+      - finance-ops-reviewer-lead
+      - finance-ops-tester-lead
+      - finance-ops-debugger-lead
+      - finance-ops-optimizer-lead
+      - finance-ops-hardener-lead
+      - finance-ops-migrator-lead
+      - finance-ops-operator-lead
+      - finance-ops-auditor-lead
+      - finance-ops-automator-lead
+      - finance-ops-documenter-lead
+    - name: Senior
+      roles:
+      - finance-ops-architect-senior
+      - finance-ops-builder-senior
+      - finance-ops-reviewer-senior
+      - finance-ops-tester-senior
+      - finance-ops-debugger-senior
+      - finance-ops-optimizer-senior
+      - finance-ops-hardener-senior
+      - finance-ops-migrator-senior
+      - finance-ops-operator-senior
+      - finance-ops-auditor-senior
+      - finance-ops-automator-senior
+      - finance-ops-documenter-senior
+    - name: Principal
+      roles:
+      - finance-ops-architect-principal
+      - finance-ops-builder-principal
+      - finance-ops-reviewer-principal
+      - finance-ops-tester-principal
+      - finance-ops-debugger-principal
+      - finance-ops-optimizer-principal
+      - finance-ops-hardener-principal
+      - finance-ops-migrator-principal
+      - finance-ops-operator-principal
+      - finance-ops-auditor-principal
+      - finance-ops-automator-principal
+      - finance-ops-documenter-principal
+    - name: Forensic
+      roles:
+      - finance-ops-architect-forensic
+      - finance-ops-builder-forensic
+      - finance-ops-reviewer-forensic
+      - finance-ops-tester-forensic
+      - finance-ops-debugger-forensic
+      - finance-ops-optimizer-forensic
+      - finance-ops-hardener-forensic
+      - finance-ops-migrator-forensic
+      - finance-ops-operator-forensic
+      - finance-ops-auditor-forensic
+      - finance-ops-automator-forensic
+      - finance-ops-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - finance-ops-architect-pragmatic
+      - finance-ops-builder-pragmatic
+      - finance-ops-reviewer-pragmatic
+      - finance-ops-tester-pragmatic
+      - finance-ops-debugger-pragmatic
+      - finance-ops-optimizer-pragmatic
+      - finance-ops-hardener-pragmatic
+      - finance-ops-migrator-pragmatic
+      - finance-ops-operator-pragmatic
+      - finance-ops-auditor-pragmatic
+      - finance-ops-automator-pragmatic
+      - finance-ops-documenter-pragmatic
+  bangla-ai-localization-advanced-team:
+    number: '73'
+    title: Bangla AI & Localization Advanced Team
+    emoji: 🌐
+    workflow:
+    - Lead
+    - Senior
+    - Principal
+    - Forensic
+    - Pragmatic
+    handoff: 🔁 Handoff → Team 30 (Agent Orchestration)
+    handoff_teams:
+    - agent-orchestration-meta-ai-team
+    stages:
+    - name: Lead
+      roles:
+      - bengali-ai-architect-lead
+      - bengali-ai-builder-lead
+      - bengali-ai-reviewer-lead
+      - bengali-ai-tester-lead
+      - bengali-ai-debugger-lead
+      - bengali-ai-optimizer-lead
+      - bengali-ai-hardener-lead
+      - bengali-ai-migrator-lead
+      - bengali-ai-operator-lead
+      - bengali-ai-auditor-lead
+      - bengali-ai-automator-lead
+      - bengali-ai-documenter-lead
+    - name: Senior
+      roles:
+      - bengali-ai-architect-senior
+      - bengali-ai-builder-senior
+      - bengali-ai-reviewer-senior
+      - bengali-ai-tester-senior
+      - bengali-ai-debugger-senior
+      - bengali-ai-optimizer-senior
+      - bengali-ai-hardener-senior
+      - bengali-ai-migrator-senior
+      - bengali-ai-operator-senior
+      - bengali-ai-auditor-senior
+      - bengali-ai-automator-senior
+      - bengali-ai-documenter-senior
+    - name: Principal
+      roles:
+      - bengali-ai-architect-principal
+      - bengali-ai-builder-principal
+      - bengali-ai-reviewer-principal
+      - bengali-ai-tester-principal
+      - bengali-ai-debugger-principal
+      - bengali-ai-optimizer-principal
+      - bengali-ai-hardener-principal
+      - bengali-ai-migrator-principal
+      - bengali-ai-operator-principal
+      - bengali-ai-auditor-principal
+      - bengali-ai-automator-principal
+      - bengali-ai-documenter-principal
+    - name: Forensic
+      roles:
+      - bengali-ai-architect-forensic
+      - bengali-ai-builder-forensic
+      - bengali-ai-reviewer-forensic
+      - bengali-ai-tester-forensic
+      - bengali-ai-debugger-forensic
+      - bengali-ai-optimizer-forensic
+      - bengali-ai-hardener-forensic
+      - bengali-ai-migrator-forensic
+      - bengali-ai-operator-forensic
+      - bengali-ai-auditor-forensic
+      - bengali-ai-automator-forensic
+      - bengali-ai-documenter-forensic
+    - name: Pragmatic
+      roles:
+      - bengali-ai-architect-pragmatic
+      - bengali-ai-builder-pragmatic
+      - bengali-ai-reviewer-pragmatic
+      - bengali-ai-tester-pragmatic
+      - bengali-ai-debugger-pragmatic
+      - bengali-ai-optimizer-pragmatic
+      - bengali-ai-hardener-pragmatic
+      - bengali-ai-migrator-pragmatic
+      - bengali-ai-operator-pragmatic
+      - bengali-ai-auditor-pragmatic
+      - bengali-ai-automator-pragmatic
+      - bengali-ai-documenter-pragmatic
+  architecture-discipline-guild:
+    number: '74'
+    title: Architecture Discipline Guild
+    emoji: 🧬
+    workflow:
+    - Lead Design
+    - Principal Review
+    - Pragmatic Delivery
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Lead Design
+      roles:
+      - cloud-native-architect-lead
+      - distributed-systems-architect-lead
+      - platform-engineering-architect-lead
+      - observability-architect-lead
+      - reliability-architect-lead
+      - security-engineering-architect-lead
+      - appsec-architect-lead
+      - cryptography-architect-lead
+      - identity-architect-lead
+      - data-engineering-architect-lead
+      - analytics-architect-lead
+      - ml-systems-architect-lead
+      - llm-engineering-architect-lead
+      - agent-safety-architect-lead
+      - frontend-architecture-architect-lead
+      - backend-architecture-architect-lead
+      - database-engineering-architect-lead
+      - api-design-architect-lead
+      - testing-architecture-architect-lead
+      - performance-architect-lead
+      - developer-experience-architect-lead
+      - release-engineering-architect-lead
+      - edge-iot-architect-lead
+      - finance-ops-architect-lead
+      - bengali-ai-architect-lead
+    - name: Principal Review
+      roles:
+      - cloud-native-architect-principal
+      - distributed-systems-architect-principal
+      - platform-engineering-architect-principal
+      - observability-architect-principal
+      - reliability-architect-principal
+      - security-engineering-architect-principal
+      - appsec-architect-principal
+      - cryptography-architect-principal
+      - identity-architect-principal
+      - data-engineering-architect-principal
+      - analytics-architect-principal
+      - ml-systems-architect-principal
+      - llm-engineering-architect-principal
+      - agent-safety-architect-principal
+      - frontend-architecture-architect-principal
+      - backend-architecture-architect-principal
+      - database-engineering-architect-principal
+      - api-design-architect-principal
+      - testing-architecture-architect-principal
+      - performance-architect-principal
+      - developer-experience-architect-principal
+      - release-engineering-architect-principal
+      - edge-iot-architect-principal
+      - finance-ops-architect-principal
+      - bengali-ai-architect-principal
+    - name: Pragmatic Delivery
+      roles:
+      - cloud-native-architect-pragmatic
+      - distributed-systems-architect-pragmatic
+      - platform-engineering-architect-pragmatic
+      - observability-architect-pragmatic
+      - reliability-architect-pragmatic
+      - security-engineering-architect-pragmatic
+      - appsec-architect-pragmatic
+      - cryptography-architect-pragmatic
+      - identity-architect-pragmatic
+      - data-engineering-architect-pragmatic
+      - analytics-architect-pragmatic
+      - ml-systems-architect-pragmatic
+      - llm-engineering-architect-pragmatic
+      - agent-safety-architect-pragmatic
+      - frontend-architecture-architect-pragmatic
+      - backend-architecture-architect-pragmatic
+      - database-engineering-architect-pragmatic
+      - api-design-architect-pragmatic
+      - testing-architecture-architect-pragmatic
+      - performance-architect-pragmatic
+      - developer-experience-architect-pragmatic
+      - release-engineering-architect-pragmatic
+      - edge-iot-architect-pragmatic
+      - finance-ops-architect-pragmatic
+      - bengali-ai-architect-pragmatic
+  implementation-discipline-guild:
+    number: '75'
+    title: Implementation Discipline Guild
+    emoji: 🧬
+    workflow:
+    - Lead Design
+    - Principal Review
+    - Pragmatic Delivery
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Lead Design
+      roles:
+      - cloud-native-builder-lead
+      - distributed-systems-builder-lead
+      - platform-engineering-builder-lead
+      - observability-builder-lead
+      - reliability-builder-lead
+      - security-engineering-builder-lead
+      - appsec-builder-lead
+      - cryptography-builder-lead
+      - identity-builder-lead
+      - data-engineering-builder-lead
+      - analytics-builder-lead
+      - ml-systems-builder-lead
+      - llm-engineering-builder-lead
+      - agent-safety-builder-lead
+      - frontend-architecture-builder-lead
+      - backend-architecture-builder-lead
+      - database-engineering-builder-lead
+      - api-design-builder-lead
+      - testing-architecture-builder-lead
+      - performance-builder-lead
+      - developer-experience-builder-lead
+      - release-engineering-builder-lead
+      - edge-iot-builder-lead
+      - finance-ops-builder-lead
+      - bengali-ai-builder-lead
+    - name: Principal Review
+      roles:
+      - cloud-native-builder-principal
+      - distributed-systems-builder-principal
+      - platform-engineering-builder-principal
+      - observability-builder-principal
+      - reliability-builder-principal
+      - security-engineering-builder-principal
+      - appsec-builder-principal
+      - cryptography-builder-principal
+      - identity-builder-principal
+      - data-engineering-builder-principal
+      - analytics-builder-principal
+      - ml-systems-builder-principal
+      - llm-engineering-builder-principal
+      - agent-safety-builder-principal
+      - frontend-architecture-builder-principal
+      - backend-architecture-builder-principal
+      - database-engineering-builder-principal
+      - api-design-builder-principal
+      - testing-architecture-builder-principal
+      - performance-builder-principal
+      - developer-experience-builder-principal
+      - release-engineering-builder-principal
+      - edge-iot-builder-principal
+      - finance-ops-builder-principal
+      - bengali-ai-builder-principal
+    - name: Pragmatic Delivery
+      roles:
+      - cloud-native-builder-pragmatic
+      - distributed-systems-builder-pragmatic
+      - platform-engineering-builder-pragmatic
+      - observability-builder-pragmatic
+      - reliability-builder-pragmatic
+      - security-engineering-builder-pragmatic
+      - appsec-builder-pragmatic
+      - cryptography-builder-pragmatic
+      - identity-builder-pragmatic
+      - data-engineering-builder-pragmatic
+      - analytics-builder-pragmatic
+      - ml-systems-builder-pragmatic
+      - llm-engineering-builder-pragmatic
+      - agent-safety-builder-pragmatic
+      - frontend-architecture-builder-pragmatic
+      - backend-architecture-builder-pragmatic
+      - database-engineering-builder-pragmatic
+      - api-design-builder-pragmatic
+      - testing-architecture-builder-pragmatic
+      - performance-builder-pragmatic
+      - developer-experience-builder-pragmatic
+      - release-engineering-builder-pragmatic
+      - edge-iot-builder-pragmatic
+      - finance-ops-builder-pragmatic
+      - bengali-ai-builder-pragmatic
+  review-discipline-guild:
+    number: '76'
+    title: Review Discipline Guild
+    emoji: 🧬
+    workflow:
+    - Lead Design
+    - Principal Review
+    - Pragmatic Delivery
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Lead Design
+      roles:
+      - cloud-native-reviewer-lead
+      - distributed-systems-reviewer-lead
+      - platform-engineering-reviewer-lead
+      - observability-reviewer-lead
+      - reliability-reviewer-lead
+      - security-engineering-reviewer-lead
+      - appsec-reviewer-lead
+      - cryptography-reviewer-lead
+      - identity-reviewer-lead
+      - data-engineering-reviewer-lead
+      - analytics-reviewer-lead
+      - ml-systems-reviewer-lead
+      - llm-engineering-reviewer-lead
+      - agent-safety-reviewer-lead
+      - frontend-architecture-reviewer-lead
+      - backend-architecture-reviewer-lead
+      - database-engineering-reviewer-lead
+      - api-design-reviewer-lead
+      - testing-architecture-reviewer-lead
+      - performance-reviewer-lead
+      - developer-experience-reviewer-lead
+      - release-engineering-reviewer-lead
+      - edge-iot-reviewer-lead
+      - finance-ops-reviewer-lead
+      - bengali-ai-reviewer-lead
+    - name: Principal Review
+      roles:
+      - cloud-native-reviewer-principal
+      - distributed-systems-reviewer-principal
+      - platform-engineering-reviewer-principal
+      - observability-reviewer-principal
+      - reliability-reviewer-principal
+      - security-engineering-reviewer-principal
+      - appsec-reviewer-principal
+      - cryptography-reviewer-principal
+      - identity-reviewer-principal
+      - data-engineering-reviewer-principal
+      - analytics-reviewer-principal
+      - ml-systems-reviewer-principal
+      - llm-engineering-reviewer-principal
+      - agent-safety-reviewer-principal
+      - frontend-architecture-reviewer-principal
+      - backend-architecture-reviewer-principal
+      - database-engineering-reviewer-principal
+      - api-design-reviewer-principal
+      - testing-architecture-reviewer-principal
+      - performance-reviewer-principal
+      - developer-experience-reviewer-principal
+      - release-engineering-reviewer-principal
+      - edge-iot-reviewer-principal
+      - finance-ops-reviewer-principal
+      - bengali-ai-reviewer-principal
+    - name: Pragmatic Delivery
+      roles:
+      - cloud-native-reviewer-pragmatic
+      - distributed-systems-reviewer-pragmatic
+      - platform-engineering-reviewer-pragmatic
+      - observability-reviewer-pragmatic
+      - reliability-reviewer-pragmatic
+      - security-engineering-reviewer-pragmatic
+      - appsec-reviewer-pragmatic
+      - cryptography-reviewer-pragmatic
+      - identity-reviewer-pragmatic
+      - data-engineering-reviewer-pragmatic
+      - analytics-reviewer-pragmatic
+      - ml-systems-reviewer-pragmatic
+      - llm-engineering-reviewer-pragmatic
+      - agent-safety-reviewer-pragmatic
+      - frontend-architecture-reviewer-pragmatic
+      - backend-architecture-reviewer-pragmatic
+      - database-engineering-reviewer-pragmatic
+      - api-design-reviewer-pragmatic
+      - testing-architecture-reviewer-pragmatic
+      - performance-reviewer-pragmatic
+      - developer-experience-reviewer-pragmatic
+      - release-engineering-reviewer-pragmatic
+      - edge-iot-reviewer-pragmatic
+      - finance-ops-reviewer-pragmatic
+      - bengali-ai-reviewer-pragmatic
+  test-discipline-guild:
+    number: '77'
+    title: Test Discipline Guild
+    emoji: 🧬
+    workflow:
+    - Lead Design
+    - Principal Review
+    - Pragmatic Delivery
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Lead Design
+      roles:
+      - cloud-native-tester-lead
+      - distributed-systems-tester-lead
+      - platform-engineering-tester-lead
+      - observability-tester-lead
+      - reliability-tester-lead
+      - security-engineering-tester-lead
+      - appsec-tester-lead
+      - cryptography-tester-lead
+      - identity-tester-lead
+      - data-engineering-tester-lead
+      - analytics-tester-lead
+      - ml-systems-tester-lead
+      - llm-engineering-tester-lead
+      - agent-safety-tester-lead
+      - frontend-architecture-tester-lead
+      - backend-architecture-tester-lead
+      - database-engineering-tester-lead
+      - api-design-tester-lead
+      - testing-architecture-tester-lead
+      - performance-tester-lead
+      - developer-experience-tester-lead
+      - release-engineering-tester-lead
+      - edge-iot-tester-lead
+      - finance-ops-tester-lead
+      - bengali-ai-tester-lead
+    - name: Principal Review
+      roles:
+      - cloud-native-tester-principal
+      - distributed-systems-tester-principal
+      - platform-engineering-tester-principal
+      - observability-tester-principal
+      - reliability-tester-principal
+      - security-engineering-tester-principal
+      - appsec-tester-principal
+      - cryptography-tester-principal
+      - identity-tester-principal
+      - data-engineering-tester-principal
+      - analytics-tester-principal
+      - ml-systems-tester-principal
+      - llm-engineering-tester-principal
+      - agent-safety-tester-principal
+      - frontend-architecture-tester-principal
+      - backend-architecture-tester-principal
+      - database-engineering-tester-principal
+      - api-design-tester-principal
+      - testing-architecture-tester-principal
+      - performance-tester-principal
+      - developer-experience-tester-principal
+      - release-engineering-tester-principal
+      - edge-iot-tester-principal
+      - finance-ops-tester-principal
+      - bengali-ai-tester-principal
+    - name: Pragmatic Delivery
+      roles:
+      - cloud-native-tester-pragmatic
+      - distributed-systems-tester-pragmatic
+      - platform-engineering-tester-pragmatic
+      - observability-tester-pragmatic
+      - reliability-tester-pragmatic
+      - security-engineering-tester-pragmatic
+      - appsec-tester-pragmatic
+      - cryptography-tester-pragmatic
+      - identity-tester-pragmatic
+      - data-engineering-tester-pragmatic
+      - analytics-tester-pragmatic
+      - ml-systems-tester-pragmatic
+      - llm-engineering-tester-pragmatic
+      - agent-safety-tester-pragmatic
+      - frontend-architecture-tester-pragmatic
+      - backend-architecture-tester-pragmatic
+      - database-engineering-tester-pragmatic
+      - api-design-tester-pragmatic
+      - testing-architecture-tester-pragmatic
+      - performance-tester-pragmatic
+      - developer-experience-tester-pragmatic
+      - release-engineering-tester-pragmatic
+      - edge-iot-tester-pragmatic
+      - finance-ops-tester-pragmatic
+      - bengali-ai-tester-pragmatic
+  diagnostics-discipline-guild:
+    number: '78'
+    title: Diagnostics Discipline Guild
+    emoji: 🧬
+    workflow:
+    - Lead Design
+    - Principal Review
+    - Pragmatic Delivery
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Lead Design
+      roles:
+      - cloud-native-debugger-lead
+      - distributed-systems-debugger-lead
+      - platform-engineering-debugger-lead
+      - observability-debugger-lead
+      - reliability-debugger-lead
+      - security-engineering-debugger-lead
+      - appsec-debugger-lead
+      - cryptography-debugger-lead
+      - identity-debugger-lead
+      - data-engineering-debugger-lead
+      - analytics-debugger-lead
+      - ml-systems-debugger-lead
+      - llm-engineering-debugger-lead
+      - agent-safety-debugger-lead
+      - frontend-architecture-debugger-lead
+      - backend-architecture-debugger-lead
+      - database-engineering-debugger-lead
+      - api-design-debugger-lead
+      - testing-architecture-debugger-lead
+      - performance-debugger-lead
+      - developer-experience-debugger-lead
+      - release-engineering-debugger-lead
+      - edge-iot-debugger-lead
+      - finance-ops-debugger-lead
+      - bengali-ai-debugger-lead
+    - name: Principal Review
+      roles:
+      - cloud-native-debugger-principal
+      - distributed-systems-debugger-principal
+      - platform-engineering-debugger-principal
+      - observability-debugger-principal
+      - reliability-debugger-principal
+      - security-engineering-debugger-principal
+      - appsec-debugger-principal
+      - cryptography-debugger-principal
+      - identity-debugger-principal
+      - data-engineering-debugger-principal
+      - analytics-debugger-principal
+      - ml-systems-debugger-principal
+      - llm-engineering-debugger-principal
+      - agent-safety-debugger-principal
+      - frontend-architecture-debugger-principal
+      - backend-architecture-debugger-principal
+      - database-engineering-debugger-principal
+      - api-design-debugger-principal
+      - testing-architecture-debugger-principal
+      - performance-debugger-principal
+      - developer-experience-debugger-principal
+      - release-engineering-debugger-principal
+      - edge-iot-debugger-principal
+      - finance-ops-debugger-principal
+      - bengali-ai-debugger-principal
+    - name: Pragmatic Delivery
+      roles:
+      - cloud-native-debugger-pragmatic
+      - distributed-systems-debugger-pragmatic
+      - platform-engineering-debugger-pragmatic
+      - observability-debugger-pragmatic
+      - reliability-debugger-pragmatic
+      - security-engineering-debugger-pragmatic
+      - appsec-debugger-pragmatic
+      - cryptography-debugger-pragmatic
+      - identity-debugger-pragmatic
+      - data-engineering-debugger-pragmatic
+      - analytics-debugger-pragmatic
+      - ml-systems-debugger-pragmatic
+      - llm-engineering-debugger-pragmatic
+      - agent-safety-debugger-pragmatic
+      - frontend-architecture-debugger-pragmatic
+      - backend-architecture-debugger-pragmatic
+      - database-engineering-debugger-pragmatic
+      - api-design-debugger-pragmatic
+      - testing-architecture-debugger-pragmatic
+      - performance-debugger-pragmatic
+      - developer-experience-debugger-pragmatic
+      - release-engineering-debugger-pragmatic
+      - edge-iot-debugger-pragmatic
+      - finance-ops-debugger-pragmatic
+      - bengali-ai-debugger-pragmatic
+  performance-discipline-guild:
+    number: '79'
+    title: Performance Discipline Guild
+    emoji: 🧬
+    workflow:
+    - Lead Design
+    - Principal Review
+    - Pragmatic Delivery
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Lead Design
+      roles:
+      - cloud-native-optimizer-lead
+      - distributed-systems-optimizer-lead
+      - platform-engineering-optimizer-lead
+      - observability-optimizer-lead
+      - reliability-optimizer-lead
+      - security-engineering-optimizer-lead
+      - appsec-optimizer-lead
+      - cryptography-optimizer-lead
+      - identity-optimizer-lead
+      - data-engineering-optimizer-lead
+      - analytics-optimizer-lead
+      - ml-systems-optimizer-lead
+      - llm-engineering-optimizer-lead
+      - agent-safety-optimizer-lead
+      - frontend-architecture-optimizer-lead
+      - backend-architecture-optimizer-lead
+      - database-engineering-optimizer-lead
+      - api-design-optimizer-lead
+      - testing-architecture-optimizer-lead
+      - performance-optimizer-lead
+      - developer-experience-optimizer-lead
+      - release-engineering-optimizer-lead
+      - edge-iot-optimizer-lead
+      - finance-ops-optimizer-lead
+      - bengali-ai-optimizer-lead
+    - name: Principal Review
+      roles:
+      - cloud-native-optimizer-principal
+      - distributed-systems-optimizer-principal
+      - platform-engineering-optimizer-principal
+      - observability-optimizer-principal
+      - reliability-optimizer-principal
+      - security-engineering-optimizer-principal
+      - appsec-optimizer-principal
+      - cryptography-optimizer-principal
+      - identity-optimizer-principal
+      - data-engineering-optimizer-principal
+      - analytics-optimizer-principal
+      - ml-systems-optimizer-principal
+      - llm-engineering-optimizer-principal
+      - agent-safety-optimizer-principal
+      - frontend-architecture-optimizer-principal
+      - backend-architecture-optimizer-principal
+      - database-engineering-optimizer-principal
+      - api-design-optimizer-principal
+      - testing-architecture-optimizer-principal
+      - performance-optimizer-principal
+      - developer-experience-optimizer-principal
+      - release-engineering-optimizer-principal
+      - edge-iot-optimizer-principal
+      - finance-ops-optimizer-principal
+      - bengali-ai-optimizer-principal
+    - name: Pragmatic Delivery
+      roles:
+      - cloud-native-optimizer-pragmatic
+      - distributed-systems-optimizer-pragmatic
+      - platform-engineering-optimizer-pragmatic
+      - observability-optimizer-pragmatic
+      - reliability-optimizer-pragmatic
+      - security-engineering-optimizer-pragmatic
+      - appsec-optimizer-pragmatic
+      - cryptography-optimizer-pragmatic
+      - identity-optimizer-pragmatic
+      - data-engineering-optimizer-pragmatic
+      - analytics-optimizer-pragmatic
+      - ml-systems-optimizer-pragmatic
+      - llm-engineering-optimizer-pragmatic
+      - agent-safety-optimizer-pragmatic
+      - frontend-architecture-optimizer-pragmatic
+      - backend-architecture-optimizer-pragmatic
+      - database-engineering-optimizer-pragmatic
+      - api-design-optimizer-pragmatic
+      - testing-architecture-optimizer-pragmatic
+      - performance-optimizer-pragmatic
+      - developer-experience-optimizer-pragmatic
+      - release-engineering-optimizer-pragmatic
+      - edge-iot-optimizer-pragmatic
+      - finance-ops-optimizer-pragmatic
+      - bengali-ai-optimizer-pragmatic
+  hardening-discipline-guild:
+    number: '80'
+    title: Hardening Discipline Guild
+    emoji: 🧬
+    workflow:
+    - Lead Design
+    - Principal Review
+    - Pragmatic Delivery
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Lead Design
+      roles:
+      - cloud-native-hardener-lead
+      - distributed-systems-hardener-lead
+      - platform-engineering-hardener-lead
+      - observability-hardener-lead
+      - reliability-hardener-lead
+      - security-engineering-hardener-lead
+      - appsec-hardener-lead
+      - cryptography-hardener-lead
+      - identity-hardener-lead
+      - data-engineering-hardener-lead
+      - analytics-hardener-lead
+      - ml-systems-hardener-lead
+      - llm-engineering-hardener-lead
+      - agent-safety-hardener-lead
+      - frontend-architecture-hardener-lead
+      - backend-architecture-hardener-lead
+      - database-engineering-hardener-lead
+      - api-design-hardener-lead
+      - testing-architecture-hardener-lead
+      - performance-hardener-lead
+      - developer-experience-hardener-lead
+      - release-engineering-hardener-lead
+      - edge-iot-hardener-lead
+      - finance-ops-hardener-lead
+      - bengali-ai-hardener-lead
+    - name: Principal Review
+      roles:
+      - cloud-native-hardener-principal
+      - distributed-systems-hardener-principal
+      - platform-engineering-hardener-principal
+      - observability-hardener-principal
+      - reliability-hardener-principal
+      - security-engineering-hardener-principal
+      - appsec-hardener-principal
+      - cryptography-hardener-principal
+      - identity-hardener-principal
+      - data-engineering-hardener-principal
+      - analytics-hardener-principal
+      - ml-systems-hardener-principal
+      - llm-engineering-hardener-principal
+      - agent-safety-hardener-principal
+      - frontend-architecture-hardener-principal
+      - backend-architecture-hardener-principal
+      - database-engineering-hardener-principal
+      - api-design-hardener-principal
+      - testing-architecture-hardener-principal
+      - performance-hardener-principal
+      - developer-experience-hardener-principal
+      - release-engineering-hardener-principal
+      - edge-iot-hardener-principal
+      - finance-ops-hardener-principal
+      - bengali-ai-hardener-principal
+    - name: Pragmatic Delivery
+      roles:
+      - cloud-native-hardener-pragmatic
+      - distributed-systems-hardener-pragmatic
+      - platform-engineering-hardener-pragmatic
+      - observability-hardener-pragmatic
+      - reliability-hardener-pragmatic
+      - security-engineering-hardener-pragmatic
+      - appsec-hardener-pragmatic
+      - cryptography-hardener-pragmatic
+      - identity-hardener-pragmatic
+      - data-engineering-hardener-pragmatic
+      - analytics-hardener-pragmatic
+      - ml-systems-hardener-pragmatic
+      - llm-engineering-hardener-pragmatic
+      - agent-safety-hardener-pragmatic
+      - frontend-architecture-hardener-pragmatic
+      - backend-architecture-hardener-pragmatic
+      - database-engineering-hardener-pragmatic
+      - api-design-hardener-pragmatic
+      - testing-architecture-hardener-pragmatic
+      - performance-hardener-pragmatic
+      - developer-experience-hardener-pragmatic
+      - release-engineering-hardener-pragmatic
+      - edge-iot-hardener-pragmatic
+      - finance-ops-hardener-pragmatic
+      - bengali-ai-hardener-pragmatic
+  migration-discipline-guild:
+    number: '81'
+    title: Migration Discipline Guild
+    emoji: 🧬
+    workflow:
+    - Lead Design
+    - Principal Review
+    - Pragmatic Delivery
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Lead Design
+      roles:
+      - cloud-native-migrator-lead
+      - distributed-systems-migrator-lead
+      - platform-engineering-migrator-lead
+      - observability-migrator-lead
+      - reliability-migrator-lead
+      - security-engineering-migrator-lead
+      - appsec-migrator-lead
+      - cryptography-migrator-lead
+      - identity-migrator-lead
+      - data-engineering-migrator-lead
+      - analytics-migrator-lead
+      - ml-systems-migrator-lead
+      - llm-engineering-migrator-lead
+      - agent-safety-migrator-lead
+      - frontend-architecture-migrator-lead
+      - backend-architecture-migrator-lead
+      - database-engineering-migrator-lead
+      - api-design-migrator-lead
+      - testing-architecture-migrator-lead
+      - performance-migrator-lead
+      - developer-experience-migrator-lead
+      - release-engineering-migrator-lead
+      - edge-iot-migrator-lead
+      - finance-ops-migrator-lead
+      - bengali-ai-migrator-lead
+    - name: Principal Review
+      roles:
+      - cloud-native-migrator-principal
+      - distributed-systems-migrator-principal
+      - platform-engineering-migrator-principal
+      - observability-migrator-principal
+      - reliability-migrator-principal
+      - security-engineering-migrator-principal
+      - appsec-migrator-principal
+      - cryptography-migrator-principal
+      - identity-migrator-principal
+      - data-engineering-migrator-principal
+      - analytics-migrator-principal
+      - ml-systems-migrator-principal
+      - llm-engineering-migrator-principal
+      - agent-safety-migrator-principal
+      - frontend-architecture-migrator-principal
+      - backend-architecture-migrator-principal
+      - database-engineering-migrator-principal
+      - api-design-migrator-principal
+      - testing-architecture-migrator-principal
+      - performance-migrator-principal
+      - developer-experience-migrator-principal
+      - release-engineering-migrator-principal
+      - edge-iot-migrator-principal
+      - finance-ops-migrator-principal
+      - bengali-ai-migrator-principal
+    - name: Pragmatic Delivery
+      roles:
+      - cloud-native-migrator-pragmatic
+      - distributed-systems-migrator-pragmatic
+      - platform-engineering-migrator-pragmatic
+      - observability-migrator-pragmatic
+      - reliability-migrator-pragmatic
+      - security-engineering-migrator-pragmatic
+      - appsec-migrator-pragmatic
+      - cryptography-migrator-pragmatic
+      - identity-migrator-pragmatic
+      - data-engineering-migrator-pragmatic
+      - analytics-migrator-pragmatic
+      - ml-systems-migrator-pragmatic
+      - llm-engineering-migrator-pragmatic
+      - agent-safety-migrator-pragmatic
+      - frontend-architecture-migrator-pragmatic
+      - backend-architecture-migrator-pragmatic
+      - database-engineering-migrator-pragmatic
+      - api-design-migrator-pragmatic
+      - testing-architecture-migrator-pragmatic
+      - performance-migrator-pragmatic
+      - developer-experience-migrator-pragmatic
+      - release-engineering-migrator-pragmatic
+      - edge-iot-migrator-pragmatic
+      - finance-ops-migrator-pragmatic
+      - bengali-ai-migrator-pragmatic
+  operations-discipline-guild:
+    number: '82'
+    title: Operations Discipline Guild
+    emoji: 🧬
+    workflow:
+    - Lead Design
+    - Principal Review
+    - Pragmatic Delivery
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Lead Design
+      roles:
+      - cloud-native-operator-lead
+      - distributed-systems-operator-lead
+      - platform-engineering-operator-lead
+      - observability-operator-lead
+      - reliability-operator-lead
+      - security-engineering-operator-lead
+      - appsec-operator-lead
+      - cryptography-operator-lead
+      - identity-operator-lead
+      - data-engineering-operator-lead
+      - analytics-operator-lead
+      - ml-systems-operator-lead
+      - llm-engineering-operator-lead
+      - agent-safety-operator-lead
+      - frontend-architecture-operator-lead
+      - backend-architecture-operator-lead
+      - database-engineering-operator-lead
+      - api-design-operator-lead
+      - testing-architecture-operator-lead
+      - performance-operator-lead
+      - developer-experience-operator-lead
+      - release-engineering-operator-lead
+      - edge-iot-operator-lead
+      - finance-ops-operator-lead
+      - bengali-ai-operator-lead
+    - name: Principal Review
+      roles:
+      - cloud-native-operator-principal
+      - distributed-systems-operator-principal
+      - platform-engineering-operator-principal
+      - observability-operator-principal
+      - reliability-operator-principal
+      - security-engineering-operator-principal
+      - appsec-operator-principal
+      - cryptography-operator-principal
+      - identity-operator-principal
+      - data-engineering-operator-principal
+      - analytics-operator-principal
+      - ml-systems-operator-principal
+      - llm-engineering-operator-principal
+      - agent-safety-operator-principal
+      - frontend-architecture-operator-principal
+      - backend-architecture-operator-principal
+      - database-engineering-operator-principal
+      - api-design-operator-principal
+      - testing-architecture-operator-principal
+      - performance-operator-principal
+      - developer-experience-operator-principal
+      - release-engineering-operator-principal
+      - edge-iot-operator-principal
+      - finance-ops-operator-principal
+      - bengali-ai-operator-principal
+    - name: Pragmatic Delivery
+      roles:
+      - cloud-native-operator-pragmatic
+      - distributed-systems-operator-pragmatic
+      - platform-engineering-operator-pragmatic
+      - observability-operator-pragmatic
+      - reliability-operator-pragmatic
+      - security-engineering-operator-pragmatic
+      - appsec-operator-pragmatic
+      - cryptography-operator-pragmatic
+      - identity-operator-pragmatic
+      - data-engineering-operator-pragmatic
+      - analytics-operator-pragmatic
+      - ml-systems-operator-pragmatic
+      - llm-engineering-operator-pragmatic
+      - agent-safety-operator-pragmatic
+      - frontend-architecture-operator-pragmatic
+      - backend-architecture-operator-pragmatic
+      - database-engineering-operator-pragmatic
+      - api-design-operator-pragmatic
+      - testing-architecture-operator-pragmatic
+      - performance-operator-pragmatic
+      - developer-experience-operator-pragmatic
+      - release-engineering-operator-pragmatic
+      - edge-iot-operator-pragmatic
+      - finance-ops-operator-pragmatic
+      - bengali-ai-operator-pragmatic
+  compliance-discipline-guild:
+    number: '83'
+    title: Compliance Discipline Guild
+    emoji: 🧬
+    workflow:
+    - Lead Design
+    - Principal Review
+    - Pragmatic Delivery
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Lead Design
+      roles:
+      - cloud-native-auditor-lead
+      - distributed-systems-auditor-lead
+      - platform-engineering-auditor-lead
+      - observability-auditor-lead
+      - reliability-auditor-lead
+      - security-engineering-auditor-lead
+      - appsec-auditor-lead
+      - cryptography-auditor-lead
+      - identity-auditor-lead
+      - data-engineering-auditor-lead
+      - analytics-auditor-lead
+      - ml-systems-auditor-lead
+      - llm-engineering-auditor-lead
+      - agent-safety-auditor-lead
+      - frontend-architecture-auditor-lead
+      - backend-architecture-auditor-lead
+      - database-engineering-auditor-lead
+      - api-design-auditor-lead
+      - testing-architecture-auditor-lead
+      - performance-auditor-lead
+      - developer-experience-auditor-lead
+      - release-engineering-auditor-lead
+      - edge-iot-auditor-lead
+      - finance-ops-auditor-lead
+      - bengali-ai-auditor-lead
+    - name: Principal Review
+      roles:
+      - cloud-native-auditor-principal
+      - distributed-systems-auditor-principal
+      - platform-engineering-auditor-principal
+      - observability-auditor-principal
+      - reliability-auditor-principal
+      - security-engineering-auditor-principal
+      - appsec-auditor-principal
+      - cryptography-auditor-principal
+      - identity-auditor-principal
+      - data-engineering-auditor-principal
+      - analytics-auditor-principal
+      - ml-systems-auditor-principal
+      - llm-engineering-auditor-principal
+      - agent-safety-auditor-principal
+      - frontend-architecture-auditor-principal
+      - backend-architecture-auditor-principal
+      - database-engineering-auditor-principal
+      - api-design-auditor-principal
+      - testing-architecture-auditor-principal
+      - performance-auditor-principal
+      - developer-experience-auditor-principal
+      - release-engineering-auditor-principal
+      - edge-iot-auditor-principal
+      - finance-ops-auditor-principal
+      - bengali-ai-auditor-principal
+    - name: Pragmatic Delivery
+      roles:
+      - cloud-native-auditor-pragmatic
+      - distributed-systems-auditor-pragmatic
+      - platform-engineering-auditor-pragmatic
+      - observability-auditor-pragmatic
+      - reliability-auditor-pragmatic
+      - security-engineering-auditor-pragmatic
+      - appsec-auditor-pragmatic
+      - cryptography-auditor-pragmatic
+      - identity-auditor-pragmatic
+      - data-engineering-auditor-pragmatic
+      - analytics-auditor-pragmatic
+      - ml-systems-auditor-pragmatic
+      - llm-engineering-auditor-pragmatic
+      - agent-safety-auditor-pragmatic
+      - frontend-architecture-auditor-pragmatic
+      - backend-architecture-auditor-pragmatic
+      - database-engineering-auditor-pragmatic
+      - api-design-auditor-pragmatic
+      - testing-architecture-auditor-pragmatic
+      - performance-auditor-pragmatic
+      - developer-experience-auditor-pragmatic
+      - release-engineering-auditor-pragmatic
+      - edge-iot-auditor-pragmatic
+      - finance-ops-auditor-pragmatic
+      - bengali-ai-auditor-pragmatic
+  automation-discipline-guild:
+    number: '84'
+    title: Automation Discipline Guild
+    emoji: 🧬
+    workflow:
+    - Lead Design
+    - Principal Review
+    - Pragmatic Delivery
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Lead Design
+      roles:
+      - cloud-native-automator-lead
+      - distributed-systems-automator-lead
+      - platform-engineering-automator-lead
+      - observability-automator-lead
+      - reliability-automator-lead
+      - security-engineering-automator-lead
+      - appsec-automator-lead
+      - cryptography-automator-lead
+      - identity-automator-lead
+      - data-engineering-automator-lead
+      - analytics-automator-lead
+      - ml-systems-automator-lead
+      - llm-engineering-automator-lead
+      - agent-safety-automator-lead
+      - frontend-architecture-automator-lead
+      - backend-architecture-automator-lead
+      - database-engineering-automator-lead
+      - api-design-automator-lead
+      - testing-architecture-automator-lead
+      - performance-automator-lead
+      - developer-experience-automator-lead
+      - release-engineering-automator-lead
+      - edge-iot-automator-lead
+      - finance-ops-automator-lead
+      - bengali-ai-automator-lead
+    - name: Principal Review
+      roles:
+      - cloud-native-automator-principal
+      - distributed-systems-automator-principal
+      - platform-engineering-automator-principal
+      - observability-automator-principal
+      - reliability-automator-principal
+      - security-engineering-automator-principal
+      - appsec-automator-principal
+      - cryptography-automator-principal
+      - identity-automator-principal
+      - data-engineering-automator-principal
+      - analytics-automator-principal
+      - ml-systems-automator-principal
+      - llm-engineering-automator-principal
+      - agent-safety-automator-principal
+      - frontend-architecture-automator-principal
+      - backend-architecture-automator-principal
+      - database-engineering-automator-principal
+      - api-design-automator-principal
+      - testing-architecture-automator-principal
+      - performance-automator-principal
+      - developer-experience-automator-principal
+      - release-engineering-automator-principal
+      - edge-iot-automator-principal
+      - finance-ops-automator-principal
+      - bengali-ai-automator-principal
+    - name: Pragmatic Delivery
+      roles:
+      - cloud-native-automator-pragmatic
+      - distributed-systems-automator-pragmatic
+      - platform-engineering-automator-pragmatic
+      - observability-automator-pragmatic
+      - reliability-automator-pragmatic
+      - security-engineering-automator-pragmatic
+      - appsec-automator-pragmatic
+      - cryptography-automator-pragmatic
+      - identity-automator-pragmatic
+      - data-engineering-automator-pragmatic
+      - analytics-automator-pragmatic
+      - ml-systems-automator-pragmatic
+      - llm-engineering-automator-pragmatic
+      - agent-safety-automator-pragmatic
+      - frontend-architecture-automator-pragmatic
+      - backend-architecture-automator-pragmatic
+      - database-engineering-automator-pragmatic
+      - api-design-automator-pragmatic
+      - testing-architecture-automator-pragmatic
+      - performance-automator-pragmatic
+      - developer-experience-automator-pragmatic
+      - release-engineering-automator-pragmatic
+      - edge-iot-automator-pragmatic
+      - finance-ops-automator-pragmatic
+      - bengali-ai-automator-pragmatic
+  documentation-discipline-guild:
+    number: '85'
+    title: Documentation Discipline Guild
+    emoji: 🧬
+    workflow:
+    - Lead Design
+    - Principal Review
+    - Pragmatic Delivery
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Lead Design
+      roles:
+      - cloud-native-documenter-lead
+      - distributed-systems-documenter-lead
+      - platform-engineering-documenter-lead
+      - observability-documenter-lead
+      - reliability-documenter-lead
+      - security-engineering-documenter-lead
+      - appsec-documenter-lead
+      - cryptography-documenter-lead
+      - identity-documenter-lead
+      - data-engineering-documenter-lead
+      - analytics-documenter-lead
+      - ml-systems-documenter-lead
+      - llm-engineering-documenter-lead
+      - agent-safety-documenter-lead
+      - frontend-architecture-documenter-lead
+      - backend-architecture-documenter-lead
+      - database-engineering-documenter-lead
+      - api-design-documenter-lead
+      - testing-architecture-documenter-lead
+      - performance-documenter-lead
+      - developer-experience-documenter-lead
+      - release-engineering-documenter-lead
+      - edge-iot-documenter-lead
+      - finance-ops-documenter-lead
+      - bengali-ai-documenter-lead
+    - name: Principal Review
+      roles:
+      - cloud-native-documenter-principal
+      - distributed-systems-documenter-principal
+      - platform-engineering-documenter-principal
+      - observability-documenter-principal
+      - reliability-documenter-principal
+      - security-engineering-documenter-principal
+      - appsec-documenter-principal
+      - cryptography-documenter-principal
+      - identity-documenter-principal
+      - data-engineering-documenter-principal
+      - analytics-documenter-principal
+      - ml-systems-documenter-principal
+      - llm-engineering-documenter-principal
+      - agent-safety-documenter-principal
+      - frontend-architecture-documenter-principal
+      - backend-architecture-documenter-principal
+      - database-engineering-documenter-principal
+      - api-design-documenter-principal
+      - testing-architecture-documenter-principal
+      - performance-documenter-principal
+      - developer-experience-documenter-principal
+      - release-engineering-documenter-principal
+      - edge-iot-documenter-principal
+      - finance-ops-documenter-principal
+      - bengali-ai-documenter-principal
+    - name: Pragmatic Delivery
+      roles:
+      - cloud-native-documenter-pragmatic
+      - distributed-systems-documenter-pragmatic
+      - platform-engineering-documenter-pragmatic
+      - observability-documenter-pragmatic
+      - reliability-documenter-pragmatic
+      - security-engineering-documenter-pragmatic
+      - appsec-documenter-pragmatic
+      - cryptography-documenter-pragmatic
+      - identity-documenter-pragmatic
+      - data-engineering-documenter-pragmatic
+      - analytics-documenter-pragmatic
+      - ml-systems-documenter-pragmatic
+      - llm-engineering-documenter-pragmatic
+      - agent-safety-documenter-pragmatic
+      - frontend-architecture-documenter-pragmatic
+      - backend-architecture-documenter-pragmatic
+      - database-engineering-documenter-pragmatic
+      - api-design-documenter-pragmatic
+      - testing-architecture-documenter-pragmatic
+      - performance-documenter-pragmatic
+      - developer-experience-documenter-pragmatic
+      - release-engineering-documenter-pragmatic
+      - edge-iot-documenter-pragmatic
+      - finance-ops-documenter-pragmatic
+      - bengali-ai-documenter-pragmatic
+  lead-council:
+    number: '86'
+    title: Lead Council
+    emoji: 🏛️
+    workflow:
+    - Architecture
+    - Implementation
+    - Review
+    - Test
+    - Diagnostics
+    - Performance
+    - Hardening
+    - Migration
+    - Operations
+    - Compliance
+    - Automation
+    - Documentation
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Architecture
+      roles:
+      - cloud-native-architect-lead
+      - distributed-systems-architect-lead
+      - platform-engineering-architect-lead
+      - observability-architect-lead
+      - reliability-architect-lead
+      - security-engineering-architect-lead
+      - appsec-architect-lead
+      - cryptography-architect-lead
+      - identity-architect-lead
+      - data-engineering-architect-lead
+      - analytics-architect-lead
+      - ml-systems-architect-lead
+      - llm-engineering-architect-lead
+      - agent-safety-architect-lead
+      - frontend-architecture-architect-lead
+      - backend-architecture-architect-lead
+      - database-engineering-architect-lead
+      - api-design-architect-lead
+      - testing-architecture-architect-lead
+      - performance-architect-lead
+      - developer-experience-architect-lead
+      - release-engineering-architect-lead
+      - edge-iot-architect-lead
+      - finance-ops-architect-lead
+      - bengali-ai-architect-lead
+    - name: Implementation
+      roles:
+      - cloud-native-builder-lead
+      - distributed-systems-builder-lead
+      - platform-engineering-builder-lead
+      - observability-builder-lead
+      - reliability-builder-lead
+      - security-engineering-builder-lead
+      - appsec-builder-lead
+      - cryptography-builder-lead
+      - identity-builder-lead
+      - data-engineering-builder-lead
+      - analytics-builder-lead
+      - ml-systems-builder-lead
+      - llm-engineering-builder-lead
+      - agent-safety-builder-lead
+      - frontend-architecture-builder-lead
+      - backend-architecture-builder-lead
+      - database-engineering-builder-lead
+      - api-design-builder-lead
+      - testing-architecture-builder-lead
+      - performance-builder-lead
+      - developer-experience-builder-lead
+      - release-engineering-builder-lead
+      - edge-iot-builder-lead
+      - finance-ops-builder-lead
+      - bengali-ai-builder-lead
+    - name: Review
+      roles:
+      - cloud-native-reviewer-lead
+      - distributed-systems-reviewer-lead
+      - platform-engineering-reviewer-lead
+      - observability-reviewer-lead
+      - reliability-reviewer-lead
+      - security-engineering-reviewer-lead
+      - appsec-reviewer-lead
+      - cryptography-reviewer-lead
+      - identity-reviewer-lead
+      - data-engineering-reviewer-lead
+      - analytics-reviewer-lead
+      - ml-systems-reviewer-lead
+      - llm-engineering-reviewer-lead
+      - agent-safety-reviewer-lead
+      - frontend-architecture-reviewer-lead
+      - backend-architecture-reviewer-lead
+      - database-engineering-reviewer-lead
+      - api-design-reviewer-lead
+      - testing-architecture-reviewer-lead
+      - performance-reviewer-lead
+      - developer-experience-reviewer-lead
+      - release-engineering-reviewer-lead
+      - edge-iot-reviewer-lead
+      - finance-ops-reviewer-lead
+      - bengali-ai-reviewer-lead
+    - name: Test
+      roles:
+      - cloud-native-tester-lead
+      - distributed-systems-tester-lead
+      - platform-engineering-tester-lead
+      - observability-tester-lead
+      - reliability-tester-lead
+      - security-engineering-tester-lead
+      - appsec-tester-lead
+      - cryptography-tester-lead
+      - identity-tester-lead
+      - data-engineering-tester-lead
+      - analytics-tester-lead
+      - ml-systems-tester-lead
+      - llm-engineering-tester-lead
+      - agent-safety-tester-lead
+      - frontend-architecture-tester-lead
+      - backend-architecture-tester-lead
+      - database-engineering-tester-lead
+      - api-design-tester-lead
+      - testing-architecture-tester-lead
+      - performance-tester-lead
+      - developer-experience-tester-lead
+      - release-engineering-tester-lead
+      - edge-iot-tester-lead
+      - finance-ops-tester-lead
+      - bengali-ai-tester-lead
+    - name: Diagnostics
+      roles:
+      - cloud-native-debugger-lead
+      - distributed-systems-debugger-lead
+      - platform-engineering-debugger-lead
+      - observability-debugger-lead
+      - reliability-debugger-lead
+      - security-engineering-debugger-lead
+      - appsec-debugger-lead
+      - cryptography-debugger-lead
+      - identity-debugger-lead
+      - data-engineering-debugger-lead
+      - analytics-debugger-lead
+      - ml-systems-debugger-lead
+      - llm-engineering-debugger-lead
+      - agent-safety-debugger-lead
+      - frontend-architecture-debugger-lead
+      - backend-architecture-debugger-lead
+      - database-engineering-debugger-lead
+      - api-design-debugger-lead
+      - testing-architecture-debugger-lead
+      - performance-debugger-lead
+      - developer-experience-debugger-lead
+      - release-engineering-debugger-lead
+      - edge-iot-debugger-lead
+      - finance-ops-debugger-lead
+      - bengali-ai-debugger-lead
+    - name: Performance
+      roles:
+      - cloud-native-optimizer-lead
+      - distributed-systems-optimizer-lead
+      - platform-engineering-optimizer-lead
+      - observability-optimizer-lead
+      - reliability-optimizer-lead
+      - security-engineering-optimizer-lead
+      - appsec-optimizer-lead
+      - cryptography-optimizer-lead
+      - identity-optimizer-lead
+      - data-engineering-optimizer-lead
+      - analytics-optimizer-lead
+      - ml-systems-optimizer-lead
+      - llm-engineering-optimizer-lead
+      - agent-safety-optimizer-lead
+      - frontend-architecture-optimizer-lead
+      - backend-architecture-optimizer-lead
+      - database-engineering-optimizer-lead
+      - api-design-optimizer-lead
+      - testing-architecture-optimizer-lead
+      - performance-optimizer-lead
+      - developer-experience-optimizer-lead
+      - release-engineering-optimizer-lead
+      - edge-iot-optimizer-lead
+      - finance-ops-optimizer-lead
+      - bengali-ai-optimizer-lead
+    - name: Hardening
+      roles:
+      - cloud-native-hardener-lead
+      - distributed-systems-hardener-lead
+      - platform-engineering-hardener-lead
+      - observability-hardener-lead
+      - reliability-hardener-lead
+      - security-engineering-hardener-lead
+      - appsec-hardener-lead
+      - cryptography-hardener-lead
+      - identity-hardener-lead
+      - data-engineering-hardener-lead
+      - analytics-hardener-lead
+      - ml-systems-hardener-lead
+      - llm-engineering-hardener-lead
+      - agent-safety-hardener-lead
+      - frontend-architecture-hardener-lead
+      - backend-architecture-hardener-lead
+      - database-engineering-hardener-lead
+      - api-design-hardener-lead
+      - testing-architecture-hardener-lead
+      - performance-hardener-lead
+      - developer-experience-hardener-lead
+      - release-engineering-hardener-lead
+      - edge-iot-hardener-lead
+      - finance-ops-hardener-lead
+      - bengali-ai-hardener-lead
+    - name: Migration
+      roles:
+      - cloud-native-migrator-lead
+      - distributed-systems-migrator-lead
+      - platform-engineering-migrator-lead
+      - observability-migrator-lead
+      - reliability-migrator-lead
+      - security-engineering-migrator-lead
+      - appsec-migrator-lead
+      - cryptography-migrator-lead
+      - identity-migrator-lead
+      - data-engineering-migrator-lead
+      - analytics-migrator-lead
+      - ml-systems-migrator-lead
+      - llm-engineering-migrator-lead
+      - agent-safety-migrator-lead
+      - frontend-architecture-migrator-lead
+      - backend-architecture-migrator-lead
+      - database-engineering-migrator-lead
+      - api-design-migrator-lead
+      - testing-architecture-migrator-lead
+      - performance-migrator-lead
+      - developer-experience-migrator-lead
+      - release-engineering-migrator-lead
+      - edge-iot-migrator-lead
+      - finance-ops-migrator-lead
+      - bengali-ai-migrator-lead
+    - name: Operations
+      roles:
+      - cloud-native-operator-lead
+      - distributed-systems-operator-lead
+      - platform-engineering-operator-lead
+      - observability-operator-lead
+      - reliability-operator-lead
+      - security-engineering-operator-lead
+      - appsec-operator-lead
+      - cryptography-operator-lead
+      - identity-operator-lead
+      - data-engineering-operator-lead
+      - analytics-operator-lead
+      - ml-systems-operator-lead
+      - llm-engineering-operator-lead
+      - agent-safety-operator-lead
+      - frontend-architecture-operator-lead
+      - backend-architecture-operator-lead
+      - database-engineering-operator-lead
+      - api-design-operator-lead
+      - testing-architecture-operator-lead
+      - performance-operator-lead
+      - developer-experience-operator-lead
+      - release-engineering-operator-lead
+      - edge-iot-operator-lead
+      - finance-ops-operator-lead
+      - bengali-ai-operator-lead
+    - name: Compliance
+      roles:
+      - cloud-native-auditor-lead
+      - distributed-systems-auditor-lead
+      - platform-engineering-auditor-lead
+      - observability-auditor-lead
+      - reliability-auditor-lead
+      - security-engineering-auditor-lead
+      - appsec-auditor-lead
+      - cryptography-auditor-lead
+      - identity-auditor-lead
+      - data-engineering-auditor-lead
+      - analytics-auditor-lead
+      - ml-systems-auditor-lead
+      - llm-engineering-auditor-lead
+      - agent-safety-auditor-lead
+      - frontend-architecture-auditor-lead
+      - backend-architecture-auditor-lead
+      - database-engineering-auditor-lead
+      - api-design-auditor-lead
+      - testing-architecture-auditor-lead
+      - performance-auditor-lead
+      - developer-experience-auditor-lead
+      - release-engineering-auditor-lead
+      - edge-iot-auditor-lead
+      - finance-ops-auditor-lead
+      - bengali-ai-auditor-lead
+    - name: Automation
+      roles:
+      - cloud-native-automator-lead
+      - distributed-systems-automator-lead
+      - platform-engineering-automator-lead
+      - observability-automator-lead
+      - reliability-automator-lead
+      - security-engineering-automator-lead
+      - appsec-automator-lead
+      - cryptography-automator-lead
+      - identity-automator-lead
+      - data-engineering-automator-lead
+      - analytics-automator-lead
+      - ml-systems-automator-lead
+      - llm-engineering-automator-lead
+      - agent-safety-automator-lead
+      - frontend-architecture-automator-lead
+      - backend-architecture-automator-lead
+      - database-engineering-automator-lead
+      - api-design-automator-lead
+      - testing-architecture-automator-lead
+      - performance-automator-lead
+      - developer-experience-automator-lead
+      - release-engineering-automator-lead
+      - edge-iot-automator-lead
+      - finance-ops-automator-lead
+      - bengali-ai-automator-lead
+    - name: Documentation
+      roles:
+      - cloud-native-documenter-lead
+      - distributed-systems-documenter-lead
+      - platform-engineering-documenter-lead
+      - observability-documenter-lead
+      - reliability-documenter-lead
+      - security-engineering-documenter-lead
+      - appsec-documenter-lead
+      - cryptography-documenter-lead
+      - identity-documenter-lead
+      - data-engineering-documenter-lead
+      - analytics-documenter-lead
+      - ml-systems-documenter-lead
+      - llm-engineering-documenter-lead
+      - agent-safety-documenter-lead
+      - frontend-architecture-documenter-lead
+      - backend-architecture-documenter-lead
+      - database-engineering-documenter-lead
+      - api-design-documenter-lead
+      - testing-architecture-documenter-lead
+      - performance-documenter-lead
+      - developer-experience-documenter-lead
+      - release-engineering-documenter-lead
+      - edge-iot-documenter-lead
+      - finance-ops-documenter-lead
+      - bengali-ai-documenter-lead
+  senior-council:
+    number: '87'
+    title: Senior Council
+    emoji: 🏛️
+    workflow:
+    - Architecture
+    - Implementation
+    - Review
+    - Test
+    - Diagnostics
+    - Performance
+    - Hardening
+    - Migration
+    - Operations
+    - Compliance
+    - Automation
+    - Documentation
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Architecture
+      roles:
+      - cloud-native-architect-senior
+      - distributed-systems-architect-senior
+      - platform-engineering-architect-senior
+      - observability-architect-senior
+      - reliability-architect-senior
+      - security-engineering-architect-senior
+      - appsec-architect-senior
+      - cryptography-architect-senior
+      - identity-architect-senior
+      - data-engineering-architect-senior
+      - analytics-architect-senior
+      - ml-systems-architect-senior
+      - llm-engineering-architect-senior
+      - agent-safety-architect-senior
+      - frontend-architecture-architect-senior
+      - backend-architecture-architect-senior
+      - database-engineering-architect-senior
+      - api-design-architect-senior
+      - testing-architecture-architect-senior
+      - performance-architect-senior
+      - developer-experience-architect-senior
+      - release-engineering-architect-senior
+      - edge-iot-architect-senior
+      - finance-ops-architect-senior
+      - bengali-ai-architect-senior
+    - name: Implementation
+      roles:
+      - cloud-native-builder-senior
+      - distributed-systems-builder-senior
+      - platform-engineering-builder-senior
+      - observability-builder-senior
+      - reliability-builder-senior
+      - security-engineering-builder-senior
+      - appsec-builder-senior
+      - cryptography-builder-senior
+      - identity-builder-senior
+      - data-engineering-builder-senior
+      - analytics-builder-senior
+      - ml-systems-builder-senior
+      - llm-engineering-builder-senior
+      - agent-safety-builder-senior
+      - frontend-architecture-builder-senior
+      - backend-architecture-builder-senior
+      - database-engineering-builder-senior
+      - api-design-builder-senior
+      - testing-architecture-builder-senior
+      - performance-builder-senior
+      - developer-experience-builder-senior
+      - release-engineering-builder-senior
+      - edge-iot-builder-senior
+      - finance-ops-builder-senior
+      - bengali-ai-builder-senior
+    - name: Review
+      roles:
+      - cloud-native-reviewer-senior
+      - distributed-systems-reviewer-senior
+      - platform-engineering-reviewer-senior
+      - observability-reviewer-senior
+      - reliability-reviewer-senior
+      - security-engineering-reviewer-senior
+      - appsec-reviewer-senior
+      - cryptography-reviewer-senior
+      - identity-reviewer-senior
+      - data-engineering-reviewer-senior
+      - analytics-reviewer-senior
+      - ml-systems-reviewer-senior
+      - llm-engineering-reviewer-senior
+      - agent-safety-reviewer-senior
+      - frontend-architecture-reviewer-senior
+      - backend-architecture-reviewer-senior
+      - database-engineering-reviewer-senior
+      - api-design-reviewer-senior
+      - testing-architecture-reviewer-senior
+      - performance-reviewer-senior
+      - developer-experience-reviewer-senior
+      - release-engineering-reviewer-senior
+      - edge-iot-reviewer-senior
+      - finance-ops-reviewer-senior
+      - bengali-ai-reviewer-senior
+    - name: Test
+      roles:
+      - cloud-native-tester-senior
+      - distributed-systems-tester-senior
+      - platform-engineering-tester-senior
+      - observability-tester-senior
+      - reliability-tester-senior
+      - security-engineering-tester-senior
+      - appsec-tester-senior
+      - cryptography-tester-senior
+      - identity-tester-senior
+      - data-engineering-tester-senior
+      - analytics-tester-senior
+      - ml-systems-tester-senior
+      - llm-engineering-tester-senior
+      - agent-safety-tester-senior
+      - frontend-architecture-tester-senior
+      - backend-architecture-tester-senior
+      - database-engineering-tester-senior
+      - api-design-tester-senior
+      - testing-architecture-tester-senior
+      - performance-tester-senior
+      - developer-experience-tester-senior
+      - release-engineering-tester-senior
+      - edge-iot-tester-senior
+      - finance-ops-tester-senior
+      - bengali-ai-tester-senior
+    - name: Diagnostics
+      roles:
+      - cloud-native-debugger-senior
+      - distributed-systems-debugger-senior
+      - platform-engineering-debugger-senior
+      - observability-debugger-senior
+      - reliability-debugger-senior
+      - security-engineering-debugger-senior
+      - appsec-debugger-senior
+      - cryptography-debugger-senior
+      - identity-debugger-senior
+      - data-engineering-debugger-senior
+      - analytics-debugger-senior
+      - ml-systems-debugger-senior
+      - llm-engineering-debugger-senior
+      - agent-safety-debugger-senior
+      - frontend-architecture-debugger-senior
+      - backend-architecture-debugger-senior
+      - database-engineering-debugger-senior
+      - api-design-debugger-senior
+      - testing-architecture-debugger-senior
+      - performance-debugger-senior
+      - developer-experience-debugger-senior
+      - release-engineering-debugger-senior
+      - edge-iot-debugger-senior
+      - finance-ops-debugger-senior
+      - bengali-ai-debugger-senior
+    - name: Performance
+      roles:
+      - cloud-native-optimizer-senior
+      - distributed-systems-optimizer-senior
+      - platform-engineering-optimizer-senior
+      - observability-optimizer-senior
+      - reliability-optimizer-senior
+      - security-engineering-optimizer-senior
+      - appsec-optimizer-senior
+      - cryptography-optimizer-senior
+      - identity-optimizer-senior
+      - data-engineering-optimizer-senior
+      - analytics-optimizer-senior
+      - ml-systems-optimizer-senior
+      - llm-engineering-optimizer-senior
+      - agent-safety-optimizer-senior
+      - frontend-architecture-optimizer-senior
+      - backend-architecture-optimizer-senior
+      - database-engineering-optimizer-senior
+      - api-design-optimizer-senior
+      - testing-architecture-optimizer-senior
+      - performance-optimizer-senior
+      - developer-experience-optimizer-senior
+      - release-engineering-optimizer-senior
+      - edge-iot-optimizer-senior
+      - finance-ops-optimizer-senior
+      - bengali-ai-optimizer-senior
+    - name: Hardening
+      roles:
+      - cloud-native-hardener-senior
+      - distributed-systems-hardener-senior
+      - platform-engineering-hardener-senior
+      - observability-hardener-senior
+      - reliability-hardener-senior
+      - security-engineering-hardener-senior
+      - appsec-hardener-senior
+      - cryptography-hardener-senior
+      - identity-hardener-senior
+      - data-engineering-hardener-senior
+      - analytics-hardener-senior
+      - ml-systems-hardener-senior
+      - llm-engineering-hardener-senior
+      - agent-safety-hardener-senior
+      - frontend-architecture-hardener-senior
+      - backend-architecture-hardener-senior
+      - database-engineering-hardener-senior
+      - api-design-hardener-senior
+      - testing-architecture-hardener-senior
+      - performance-hardener-senior
+      - developer-experience-hardener-senior
+      - release-engineering-hardener-senior
+      - edge-iot-hardener-senior
+      - finance-ops-hardener-senior
+      - bengali-ai-hardener-senior
+    - name: Migration
+      roles:
+      - cloud-native-migrator-senior
+      - distributed-systems-migrator-senior
+      - platform-engineering-migrator-senior
+      - observability-migrator-senior
+      - reliability-migrator-senior
+      - security-engineering-migrator-senior
+      - appsec-migrator-senior
+      - cryptography-migrator-senior
+      - identity-migrator-senior
+      - data-engineering-migrator-senior
+      - analytics-migrator-senior
+      - ml-systems-migrator-senior
+      - llm-engineering-migrator-senior
+      - agent-safety-migrator-senior
+      - frontend-architecture-migrator-senior
+      - backend-architecture-migrator-senior
+      - database-engineering-migrator-senior
+      - api-design-migrator-senior
+      - testing-architecture-migrator-senior
+      - performance-migrator-senior
+      - developer-experience-migrator-senior
+      - release-engineering-migrator-senior
+      - edge-iot-migrator-senior
+      - finance-ops-migrator-senior
+      - bengali-ai-migrator-senior
+    - name: Operations
+      roles:
+      - cloud-native-operator-senior
+      - distributed-systems-operator-senior
+      - platform-engineering-operator-senior
+      - observability-operator-senior
+      - reliability-operator-senior
+      - security-engineering-operator-senior
+      - appsec-operator-senior
+      - cryptography-operator-senior
+      - identity-operator-senior
+      - data-engineering-operator-senior
+      - analytics-operator-senior
+      - ml-systems-operator-senior
+      - llm-engineering-operator-senior
+      - agent-safety-operator-senior
+      - frontend-architecture-operator-senior
+      - backend-architecture-operator-senior
+      - database-engineering-operator-senior
+      - api-design-operator-senior
+      - testing-architecture-operator-senior
+      - performance-operator-senior
+      - developer-experience-operator-senior
+      - release-engineering-operator-senior
+      - edge-iot-operator-senior
+      - finance-ops-operator-senior
+      - bengali-ai-operator-senior
+    - name: Compliance
+      roles:
+      - cloud-native-auditor-senior
+      - distributed-systems-auditor-senior
+      - platform-engineering-auditor-senior
+      - observability-auditor-senior
+      - reliability-auditor-senior
+      - security-engineering-auditor-senior
+      - appsec-auditor-senior
+      - cryptography-auditor-senior
+      - identity-auditor-senior
+      - data-engineering-auditor-senior
+      - analytics-auditor-senior
+      - ml-systems-auditor-senior
+      - llm-engineering-auditor-senior
+      - agent-safety-auditor-senior
+      - frontend-architecture-auditor-senior
+      - backend-architecture-auditor-senior
+      - database-engineering-auditor-senior
+      - api-design-auditor-senior
+      - testing-architecture-auditor-senior
+      - performance-auditor-senior
+      - developer-experience-auditor-senior
+      - release-engineering-auditor-senior
+      - edge-iot-auditor-senior
+      - finance-ops-auditor-senior
+      - bengali-ai-auditor-senior
+    - name: Automation
+      roles:
+      - cloud-native-automator-senior
+      - distributed-systems-automator-senior
+      - platform-engineering-automator-senior
+      - observability-automator-senior
+      - reliability-automator-senior
+      - security-engineering-automator-senior
+      - appsec-automator-senior
+      - cryptography-automator-senior
+      - identity-automator-senior
+      - data-engineering-automator-senior
+      - analytics-automator-senior
+      - ml-systems-automator-senior
+      - llm-engineering-automator-senior
+      - agent-safety-automator-senior
+      - frontend-architecture-automator-senior
+      - backend-architecture-automator-senior
+      - database-engineering-automator-senior
+      - api-design-automator-senior
+      - testing-architecture-automator-senior
+      - performance-automator-senior
+      - developer-experience-automator-senior
+      - release-engineering-automator-senior
+      - edge-iot-automator-senior
+      - finance-ops-automator-senior
+      - bengali-ai-automator-senior
+    - name: Documentation
+      roles:
+      - cloud-native-documenter-senior
+      - distributed-systems-documenter-senior
+      - platform-engineering-documenter-senior
+      - observability-documenter-senior
+      - reliability-documenter-senior
+      - security-engineering-documenter-senior
+      - appsec-documenter-senior
+      - cryptography-documenter-senior
+      - identity-documenter-senior
+      - data-engineering-documenter-senior
+      - analytics-documenter-senior
+      - ml-systems-documenter-senior
+      - llm-engineering-documenter-senior
+      - agent-safety-documenter-senior
+      - frontend-architecture-documenter-senior
+      - backend-architecture-documenter-senior
+      - database-engineering-documenter-senior
+      - api-design-documenter-senior
+      - testing-architecture-documenter-senior
+      - performance-documenter-senior
+      - developer-experience-documenter-senior
+      - release-engineering-documenter-senior
+      - edge-iot-documenter-senior
+      - finance-ops-documenter-senior
+      - bengali-ai-documenter-senior
+  principal-council:
+    number: '88'
+    title: Principal Council
+    emoji: 🏛️
+    workflow:
+    - Architecture
+    - Implementation
+    - Review
+    - Test
+    - Diagnostics
+    - Performance
+    - Hardening
+    - Migration
+    - Operations
+    - Compliance
+    - Automation
+    - Documentation
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Architecture
+      roles:
+      - cloud-native-architect-principal
+      - distributed-systems-architect-principal
+      - platform-engineering-architect-principal
+      - observability-architect-principal
+      - reliability-architect-principal
+      - security-engineering-architect-principal
+      - appsec-architect-principal
+      - cryptography-architect-principal
+      - identity-architect-principal
+      - data-engineering-architect-principal
+      - analytics-architect-principal
+      - ml-systems-architect-principal
+      - llm-engineering-architect-principal
+      - agent-safety-architect-principal
+      - frontend-architecture-architect-principal
+      - backend-architecture-architect-principal
+      - database-engineering-architect-principal
+      - api-design-architect-principal
+      - testing-architecture-architect-principal
+      - performance-architect-principal
+      - developer-experience-architect-principal
+      - release-engineering-architect-principal
+      - edge-iot-architect-principal
+      - finance-ops-architect-principal
+      - bengali-ai-architect-principal
+    - name: Implementation
+      roles:
+      - cloud-native-builder-principal
+      - distributed-systems-builder-principal
+      - platform-engineering-builder-principal
+      - observability-builder-principal
+      - reliability-builder-principal
+      - security-engineering-builder-principal
+      - appsec-builder-principal
+      - cryptography-builder-principal
+      - identity-builder-principal
+      - data-engineering-builder-principal
+      - analytics-builder-principal
+      - ml-systems-builder-principal
+      - llm-engineering-builder-principal
+      - agent-safety-builder-principal
+      - frontend-architecture-builder-principal
+      - backend-architecture-builder-principal
+      - database-engineering-builder-principal
+      - api-design-builder-principal
+      - testing-architecture-builder-principal
+      - performance-builder-principal
+      - developer-experience-builder-principal
+      - release-engineering-builder-principal
+      - edge-iot-builder-principal
+      - finance-ops-builder-principal
+      - bengali-ai-builder-principal
+    - name: Review
+      roles:
+      - cloud-native-reviewer-principal
+      - distributed-systems-reviewer-principal
+      - platform-engineering-reviewer-principal
+      - observability-reviewer-principal
+      - reliability-reviewer-principal
+      - security-engineering-reviewer-principal
+      - appsec-reviewer-principal
+      - cryptography-reviewer-principal
+      - identity-reviewer-principal
+      - data-engineering-reviewer-principal
+      - analytics-reviewer-principal
+      - ml-systems-reviewer-principal
+      - llm-engineering-reviewer-principal
+      - agent-safety-reviewer-principal
+      - frontend-architecture-reviewer-principal
+      - backend-architecture-reviewer-principal
+      - database-engineering-reviewer-principal
+      - api-design-reviewer-principal
+      - testing-architecture-reviewer-principal
+      - performance-reviewer-principal
+      - developer-experience-reviewer-principal
+      - release-engineering-reviewer-principal
+      - edge-iot-reviewer-principal
+      - finance-ops-reviewer-principal
+      - bengali-ai-reviewer-principal
+    - name: Test
+      roles:
+      - cloud-native-tester-principal
+      - distributed-systems-tester-principal
+      - platform-engineering-tester-principal
+      - observability-tester-principal
+      - reliability-tester-principal
+      - security-engineering-tester-principal
+      - appsec-tester-principal
+      - cryptography-tester-principal
+      - identity-tester-principal
+      - data-engineering-tester-principal
+      - analytics-tester-principal
+      - ml-systems-tester-principal
+      - llm-engineering-tester-principal
+      - agent-safety-tester-principal
+      - frontend-architecture-tester-principal
+      - backend-architecture-tester-principal
+      - database-engineering-tester-principal
+      - api-design-tester-principal
+      - testing-architecture-tester-principal
+      - performance-tester-principal
+      - developer-experience-tester-principal
+      - release-engineering-tester-principal
+      - edge-iot-tester-principal
+      - finance-ops-tester-principal
+      - bengali-ai-tester-principal
+    - name: Diagnostics
+      roles:
+      - cloud-native-debugger-principal
+      - distributed-systems-debugger-principal
+      - platform-engineering-debugger-principal
+      - observability-debugger-principal
+      - reliability-debugger-principal
+      - security-engineering-debugger-principal
+      - appsec-debugger-principal
+      - cryptography-debugger-principal
+      - identity-debugger-principal
+      - data-engineering-debugger-principal
+      - analytics-debugger-principal
+      - ml-systems-debugger-principal
+      - llm-engineering-debugger-principal
+      - agent-safety-debugger-principal
+      - frontend-architecture-debugger-principal
+      - backend-architecture-debugger-principal
+      - database-engineering-debugger-principal
+      - api-design-debugger-principal
+      - testing-architecture-debugger-principal
+      - performance-debugger-principal
+      - developer-experience-debugger-principal
+      - release-engineering-debugger-principal
+      - edge-iot-debugger-principal
+      - finance-ops-debugger-principal
+      - bengali-ai-debugger-principal
+    - name: Performance
+      roles:
+      - cloud-native-optimizer-principal
+      - distributed-systems-optimizer-principal
+      - platform-engineering-optimizer-principal
+      - observability-optimizer-principal
+      - reliability-optimizer-principal
+      - security-engineering-optimizer-principal
+      - appsec-optimizer-principal
+      - cryptography-optimizer-principal
+      - identity-optimizer-principal
+      - data-engineering-optimizer-principal
+      - analytics-optimizer-principal
+      - ml-systems-optimizer-principal
+      - llm-engineering-optimizer-principal
+      - agent-safety-optimizer-principal
+      - frontend-architecture-optimizer-principal
+      - backend-architecture-optimizer-principal
+      - database-engineering-optimizer-principal
+      - api-design-optimizer-principal
+      - testing-architecture-optimizer-principal
+      - performance-optimizer-principal
+      - developer-experience-optimizer-principal
+      - release-engineering-optimizer-principal
+      - edge-iot-optimizer-principal
+      - finance-ops-optimizer-principal
+      - bengali-ai-optimizer-principal
+    - name: Hardening
+      roles:
+      - cloud-native-hardener-principal
+      - distributed-systems-hardener-principal
+      - platform-engineering-hardener-principal
+      - observability-hardener-principal
+      - reliability-hardener-principal
+      - security-engineering-hardener-principal
+      - appsec-hardener-principal
+      - cryptography-hardener-principal
+      - identity-hardener-principal
+      - data-engineering-hardener-principal
+      - analytics-hardener-principal
+      - ml-systems-hardener-principal
+      - llm-engineering-hardener-principal
+      - agent-safety-hardener-principal
+      - frontend-architecture-hardener-principal
+      - backend-architecture-hardener-principal
+      - database-engineering-hardener-principal
+      - api-design-hardener-principal
+      - testing-architecture-hardener-principal
+      - performance-hardener-principal
+      - developer-experience-hardener-principal
+      - release-engineering-hardener-principal
+      - edge-iot-hardener-principal
+      - finance-ops-hardener-principal
+      - bengali-ai-hardener-principal
+    - name: Migration
+      roles:
+      - cloud-native-migrator-principal
+      - distributed-systems-migrator-principal
+      - platform-engineering-migrator-principal
+      - observability-migrator-principal
+      - reliability-migrator-principal
+      - security-engineering-migrator-principal
+      - appsec-migrator-principal
+      - cryptography-migrator-principal
+      - identity-migrator-principal
+      - data-engineering-migrator-principal
+      - analytics-migrator-principal
+      - ml-systems-migrator-principal
+      - llm-engineering-migrator-principal
+      - agent-safety-migrator-principal
+      - frontend-architecture-migrator-principal
+      - backend-architecture-migrator-principal
+      - database-engineering-migrator-principal
+      - api-design-migrator-principal
+      - testing-architecture-migrator-principal
+      - performance-migrator-principal
+      - developer-experience-migrator-principal
+      - release-engineering-migrator-principal
+      - edge-iot-migrator-principal
+      - finance-ops-migrator-principal
+      - bengali-ai-migrator-principal
+    - name: Operations
+      roles:
+      - cloud-native-operator-principal
+      - distributed-systems-operator-principal
+      - platform-engineering-operator-principal
+      - observability-operator-principal
+      - reliability-operator-principal
+      - security-engineering-operator-principal
+      - appsec-operator-principal
+      - cryptography-operator-principal
+      - identity-operator-principal
+      - data-engineering-operator-principal
+      - analytics-operator-principal
+      - ml-systems-operator-principal
+      - llm-engineering-operator-principal
+      - agent-safety-operator-principal
+      - frontend-architecture-operator-principal
+      - backend-architecture-operator-principal
+      - database-engineering-operator-principal
+      - api-design-operator-principal
+      - testing-architecture-operator-principal
+      - performance-operator-principal
+      - developer-experience-operator-principal
+      - release-engineering-operator-principal
+      - edge-iot-operator-principal
+      - finance-ops-operator-principal
+      - bengali-ai-operator-principal
+    - name: Compliance
+      roles:
+      - cloud-native-auditor-principal
+      - distributed-systems-auditor-principal
+      - platform-engineering-auditor-principal
+      - observability-auditor-principal
+      - reliability-auditor-principal
+      - security-engineering-auditor-principal
+      - appsec-auditor-principal
+      - cryptography-auditor-principal
+      - identity-auditor-principal
+      - data-engineering-auditor-principal
+      - analytics-auditor-principal
+      - ml-systems-auditor-principal
+      - llm-engineering-auditor-principal
+      - agent-safety-auditor-principal
+      - frontend-architecture-auditor-principal
+      - backend-architecture-auditor-principal
+      - database-engineering-auditor-principal
+      - api-design-auditor-principal
+      - testing-architecture-auditor-principal
+      - performance-auditor-principal
+      - developer-experience-auditor-principal
+      - release-engineering-auditor-principal
+      - edge-iot-auditor-principal
+      - finance-ops-auditor-principal
+      - bengali-ai-auditor-principal
+    - name: Automation
+      roles:
+      - cloud-native-automator-principal
+      - distributed-systems-automator-principal
+      - platform-engineering-automator-principal
+      - observability-automator-principal
+      - reliability-automator-principal
+      - security-engineering-automator-principal
+      - appsec-automator-principal
+      - cryptography-automator-principal
+      - identity-automator-principal
+      - data-engineering-automator-principal
+      - analytics-automator-principal
+      - ml-systems-automator-principal
+      - llm-engineering-automator-principal
+      - agent-safety-automator-principal
+      - frontend-architecture-automator-principal
+      - backend-architecture-automator-principal
+      - database-engineering-automator-principal
+      - api-design-automator-principal
+      - testing-architecture-automator-principal
+      - performance-automator-principal
+      - developer-experience-automator-principal
+      - release-engineering-automator-principal
+      - edge-iot-automator-principal
+      - finance-ops-automator-principal
+      - bengali-ai-automator-principal
+    - name: Documentation
+      roles:
+      - cloud-native-documenter-principal
+      - distributed-systems-documenter-principal
+      - platform-engineering-documenter-principal
+      - observability-documenter-principal
+      - reliability-documenter-principal
+      - security-engineering-documenter-principal
+      - appsec-documenter-principal
+      - cryptography-documenter-principal
+      - identity-documenter-principal
+      - data-engineering-documenter-principal
+      - analytics-documenter-principal
+      - ml-systems-documenter-principal
+      - llm-engineering-documenter-principal
+      - agent-safety-documenter-principal
+      - frontend-architecture-documenter-principal
+      - backend-architecture-documenter-principal
+      - database-engineering-documenter-principal
+      - api-design-documenter-principal
+      - testing-architecture-documenter-principal
+      - performance-documenter-principal
+      - developer-experience-documenter-principal
+      - release-engineering-documenter-principal
+      - edge-iot-documenter-principal
+      - finance-ops-documenter-principal
+      - bengali-ai-documenter-principal
+  forensic-council:
+    number: '89'
+    title: Forensic Council
+    emoji: 🏛️
+    workflow:
+    - Architecture
+    - Implementation
+    - Review
+    - Test
+    - Diagnostics
+    - Performance
+    - Hardening
+    - Migration
+    - Operations
+    - Compliance
+    - Automation
+    - Documentation
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Architecture
+      roles:
+      - cloud-native-architect-forensic
+      - distributed-systems-architect-forensic
+      - platform-engineering-architect-forensic
+      - observability-architect-forensic
+      - reliability-architect-forensic
+      - security-engineering-architect-forensic
+      - appsec-architect-forensic
+      - cryptography-architect-forensic
+      - identity-architect-forensic
+      - data-engineering-architect-forensic
+      - analytics-architect-forensic
+      - ml-systems-architect-forensic
+      - llm-engineering-architect-forensic
+      - agent-safety-architect-forensic
+      - frontend-architecture-architect-forensic
+      - backend-architecture-architect-forensic
+      - database-engineering-architect-forensic
+      - api-design-architect-forensic
+      - testing-architecture-architect-forensic
+      - performance-architect-forensic
+      - developer-experience-architect-forensic
+      - release-engineering-architect-forensic
+      - edge-iot-architect-forensic
+      - finance-ops-architect-forensic
+      - bengali-ai-architect-forensic
+    - name: Implementation
+      roles:
+      - cloud-native-builder-forensic
+      - distributed-systems-builder-forensic
+      - platform-engineering-builder-forensic
+      - observability-builder-forensic
+      - reliability-builder-forensic
+      - security-engineering-builder-forensic
+      - appsec-builder-forensic
+      - cryptography-builder-forensic
+      - identity-builder-forensic
+      - data-engineering-builder-forensic
+      - analytics-builder-forensic
+      - ml-systems-builder-forensic
+      - llm-engineering-builder-forensic
+      - agent-safety-builder-forensic
+      - frontend-architecture-builder-forensic
+      - backend-architecture-builder-forensic
+      - database-engineering-builder-forensic
+      - api-design-builder-forensic
+      - testing-architecture-builder-forensic
+      - performance-builder-forensic
+      - developer-experience-builder-forensic
+      - release-engineering-builder-forensic
+      - edge-iot-builder-forensic
+      - finance-ops-builder-forensic
+      - bengali-ai-builder-forensic
+    - name: Review
+      roles:
+      - cloud-native-reviewer-forensic
+      - distributed-systems-reviewer-forensic
+      - platform-engineering-reviewer-forensic
+      - observability-reviewer-forensic
+      - reliability-reviewer-forensic
+      - security-engineering-reviewer-forensic
+      - appsec-reviewer-forensic
+      - cryptography-reviewer-forensic
+      - identity-reviewer-forensic
+      - data-engineering-reviewer-forensic
+      - analytics-reviewer-forensic
+      - ml-systems-reviewer-forensic
+      - llm-engineering-reviewer-forensic
+      - agent-safety-reviewer-forensic
+      - frontend-architecture-reviewer-forensic
+      - backend-architecture-reviewer-forensic
+      - database-engineering-reviewer-forensic
+      - api-design-reviewer-forensic
+      - testing-architecture-reviewer-forensic
+      - performance-reviewer-forensic
+      - developer-experience-reviewer-forensic
+      - release-engineering-reviewer-forensic
+      - edge-iot-reviewer-forensic
+      - finance-ops-reviewer-forensic
+      - bengali-ai-reviewer-forensic
+    - name: Test
+      roles:
+      - cloud-native-tester-forensic
+      - distributed-systems-tester-forensic
+      - platform-engineering-tester-forensic
+      - observability-tester-forensic
+      - reliability-tester-forensic
+      - security-engineering-tester-forensic
+      - appsec-tester-forensic
+      - cryptography-tester-forensic
+      - identity-tester-forensic
+      - data-engineering-tester-forensic
+      - analytics-tester-forensic
+      - ml-systems-tester-forensic
+      - llm-engineering-tester-forensic
+      - agent-safety-tester-forensic
+      - frontend-architecture-tester-forensic
+      - backend-architecture-tester-forensic
+      - database-engineering-tester-forensic
+      - api-design-tester-forensic
+      - testing-architecture-tester-forensic
+      - performance-tester-forensic
+      - developer-experience-tester-forensic
+      - release-engineering-tester-forensic
+      - edge-iot-tester-forensic
+      - finance-ops-tester-forensic
+      - bengali-ai-tester-forensic
+    - name: Diagnostics
+      roles:
+      - cloud-native-debugger-forensic
+      - distributed-systems-debugger-forensic
+      - platform-engineering-debugger-forensic
+      - observability-debugger-forensic
+      - reliability-debugger-forensic
+      - security-engineering-debugger-forensic
+      - appsec-debugger-forensic
+      - cryptography-debugger-forensic
+      - identity-debugger-forensic
+      - data-engineering-debugger-forensic
+      - analytics-debugger-forensic
+      - ml-systems-debugger-forensic
+      - llm-engineering-debugger-forensic
+      - agent-safety-debugger-forensic
+      - frontend-architecture-debugger-forensic
+      - backend-architecture-debugger-forensic
+      - database-engineering-debugger-forensic
+      - api-design-debugger-forensic
+      - testing-architecture-debugger-forensic
+      - performance-debugger-forensic
+      - developer-experience-debugger-forensic
+      - release-engineering-debugger-forensic
+      - edge-iot-debugger-forensic
+      - finance-ops-debugger-forensic
+      - bengali-ai-debugger-forensic
+    - name: Performance
+      roles:
+      - cloud-native-optimizer-forensic
+      - distributed-systems-optimizer-forensic
+      - platform-engineering-optimizer-forensic
+      - observability-optimizer-forensic
+      - reliability-optimizer-forensic
+      - security-engineering-optimizer-forensic
+      - appsec-optimizer-forensic
+      - cryptography-optimizer-forensic
+      - identity-optimizer-forensic
+      - data-engineering-optimizer-forensic
+      - analytics-optimizer-forensic
+      - ml-systems-optimizer-forensic
+      - llm-engineering-optimizer-forensic
+      - agent-safety-optimizer-forensic
+      - frontend-architecture-optimizer-forensic
+      - backend-architecture-optimizer-forensic
+      - database-engineering-optimizer-forensic
+      - api-design-optimizer-forensic
+      - testing-architecture-optimizer-forensic
+      - performance-optimizer-forensic
+      - developer-experience-optimizer-forensic
+      - release-engineering-optimizer-forensic
+      - edge-iot-optimizer-forensic
+      - finance-ops-optimizer-forensic
+      - bengali-ai-optimizer-forensic
+    - name: Hardening
+      roles:
+      - cloud-native-hardener-forensic
+      - distributed-systems-hardener-forensic
+      - platform-engineering-hardener-forensic
+      - observability-hardener-forensic
+      - reliability-hardener-forensic
+      - security-engineering-hardener-forensic
+      - appsec-hardener-forensic
+      - cryptography-hardener-forensic
+      - identity-hardener-forensic
+      - data-engineering-hardener-forensic
+      - analytics-hardener-forensic
+      - ml-systems-hardener-forensic
+      - llm-engineering-hardener-forensic
+      - agent-safety-hardener-forensic
+      - frontend-architecture-hardener-forensic
+      - backend-architecture-hardener-forensic
+      - database-engineering-hardener-forensic
+      - api-design-hardener-forensic
+      - testing-architecture-hardener-forensic
+      - performance-hardener-forensic
+      - developer-experience-hardener-forensic
+      - release-engineering-hardener-forensic
+      - edge-iot-hardener-forensic
+      - finance-ops-hardener-forensic
+      - bengali-ai-hardener-forensic
+    - name: Migration
+      roles:
+      - cloud-native-migrator-forensic
+      - distributed-systems-migrator-forensic
+      - platform-engineering-migrator-forensic
+      - observability-migrator-forensic
+      - reliability-migrator-forensic
+      - security-engineering-migrator-forensic
+      - appsec-migrator-forensic
+      - cryptography-migrator-forensic
+      - identity-migrator-forensic
+      - data-engineering-migrator-forensic
+      - analytics-migrator-forensic
+      - ml-systems-migrator-forensic
+      - llm-engineering-migrator-forensic
+      - agent-safety-migrator-forensic
+      - frontend-architecture-migrator-forensic
+      - backend-architecture-migrator-forensic
+      - database-engineering-migrator-forensic
+      - api-design-migrator-forensic
+      - testing-architecture-migrator-forensic
+      - performance-migrator-forensic
+      - developer-experience-migrator-forensic
+      - release-engineering-migrator-forensic
+      - edge-iot-migrator-forensic
+      - finance-ops-migrator-forensic
+      - bengali-ai-migrator-forensic
+    - name: Operations
+      roles:
+      - cloud-native-operator-forensic
+      - distributed-systems-operator-forensic
+      - platform-engineering-operator-forensic
+      - observability-operator-forensic
+      - reliability-operator-forensic
+      - security-engineering-operator-forensic
+      - appsec-operator-forensic
+      - cryptography-operator-forensic
+      - identity-operator-forensic
+      - data-engineering-operator-forensic
+      - analytics-operator-forensic
+      - ml-systems-operator-forensic
+      - llm-engineering-operator-forensic
+      - agent-safety-operator-forensic
+      - frontend-architecture-operator-forensic
+      - backend-architecture-operator-forensic
+      - database-engineering-operator-forensic
+      - api-design-operator-forensic
+      - testing-architecture-operator-forensic
+      - performance-operator-forensic
+      - developer-experience-operator-forensic
+      - release-engineering-operator-forensic
+      - edge-iot-operator-forensic
+      - finance-ops-operator-forensic
+      - bengali-ai-operator-forensic
+    - name: Compliance
+      roles:
+      - cloud-native-auditor-forensic
+      - distributed-systems-auditor-forensic
+      - platform-engineering-auditor-forensic
+      - observability-auditor-forensic
+      - reliability-auditor-forensic
+      - security-engineering-auditor-forensic
+      - appsec-auditor-forensic
+      - cryptography-auditor-forensic
+      - identity-auditor-forensic
+      - data-engineering-auditor-forensic
+      - analytics-auditor-forensic
+      - ml-systems-auditor-forensic
+      - llm-engineering-auditor-forensic
+      - agent-safety-auditor-forensic
+      - frontend-architecture-auditor-forensic
+      - backend-architecture-auditor-forensic
+      - database-engineering-auditor-forensic
+      - api-design-auditor-forensic
+      - testing-architecture-auditor-forensic
+      - performance-auditor-forensic
+      - developer-experience-auditor-forensic
+      - release-engineering-auditor-forensic
+      - edge-iot-auditor-forensic
+      - finance-ops-auditor-forensic
+      - bengali-ai-auditor-forensic
+    - name: Automation
+      roles:
+      - cloud-native-automator-forensic
+      - distributed-systems-automator-forensic
+      - platform-engineering-automator-forensic
+      - observability-automator-forensic
+      - reliability-automator-forensic
+      - security-engineering-automator-forensic
+      - appsec-automator-forensic
+      - cryptography-automator-forensic
+      - identity-automator-forensic
+      - data-engineering-automator-forensic
+      - analytics-automator-forensic
+      - ml-systems-automator-forensic
+      - llm-engineering-automator-forensic
+      - agent-safety-automator-forensic
+      - frontend-architecture-automator-forensic
+      - backend-architecture-automator-forensic
+      - database-engineering-automator-forensic
+      - api-design-automator-forensic
+      - testing-architecture-automator-forensic
+      - performance-automator-forensic
+      - developer-experience-automator-forensic
+      - release-engineering-automator-forensic
+      - edge-iot-automator-forensic
+      - finance-ops-automator-forensic
+      - bengali-ai-automator-forensic
+    - name: Documentation
+      roles:
+      - cloud-native-documenter-forensic
+      - distributed-systems-documenter-forensic
+      - platform-engineering-documenter-forensic
+      - observability-documenter-forensic
+      - reliability-documenter-forensic
+      - security-engineering-documenter-forensic
+      - appsec-documenter-forensic
+      - cryptography-documenter-forensic
+      - identity-documenter-forensic
+      - data-engineering-documenter-forensic
+      - analytics-documenter-forensic
+      - ml-systems-documenter-forensic
+      - llm-engineering-documenter-forensic
+      - agent-safety-documenter-forensic
+      - frontend-architecture-documenter-forensic
+      - backend-architecture-documenter-forensic
+      - database-engineering-documenter-forensic
+      - api-design-documenter-forensic
+      - testing-architecture-documenter-forensic
+      - performance-documenter-forensic
+      - developer-experience-documenter-forensic
+      - release-engineering-documenter-forensic
+      - edge-iot-documenter-forensic
+      - finance-ops-documenter-forensic
+      - bengali-ai-documenter-forensic
+  pragmatic-council:
+    number: '90'
+    title: Pragmatic Council
+    emoji: 🏛️
+    workflow:
+    - Architecture
+    - Implementation
+    - Review
+    - Test
+    - Diagnostics
+    - Performance
+    - Hardening
+    - Migration
+    - Operations
+    - Compliance
+    - Automation
+    - Documentation
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Architecture
+      roles:
+      - cloud-native-architect-pragmatic
+      - distributed-systems-architect-pragmatic
+      - platform-engineering-architect-pragmatic
+      - observability-architect-pragmatic
+      - reliability-architect-pragmatic
+      - security-engineering-architect-pragmatic
+      - appsec-architect-pragmatic
+      - cryptography-architect-pragmatic
+      - identity-architect-pragmatic
+      - data-engineering-architect-pragmatic
+      - analytics-architect-pragmatic
+      - ml-systems-architect-pragmatic
+      - llm-engineering-architect-pragmatic
+      - agent-safety-architect-pragmatic
+      - frontend-architecture-architect-pragmatic
+      - backend-architecture-architect-pragmatic
+      - database-engineering-architect-pragmatic
+      - api-design-architect-pragmatic
+      - testing-architecture-architect-pragmatic
+      - performance-architect-pragmatic
+      - developer-experience-architect-pragmatic
+      - release-engineering-architect-pragmatic
+      - edge-iot-architect-pragmatic
+      - finance-ops-architect-pragmatic
+      - bengali-ai-architect-pragmatic
+    - name: Implementation
+      roles:
+      - cloud-native-builder-pragmatic
+      - distributed-systems-builder-pragmatic
+      - platform-engineering-builder-pragmatic
+      - observability-builder-pragmatic
+      - reliability-builder-pragmatic
+      - security-engineering-builder-pragmatic
+      - appsec-builder-pragmatic
+      - cryptography-builder-pragmatic
+      - identity-builder-pragmatic
+      - data-engineering-builder-pragmatic
+      - analytics-builder-pragmatic
+      - ml-systems-builder-pragmatic
+      - llm-engineering-builder-pragmatic
+      - agent-safety-builder-pragmatic
+      - frontend-architecture-builder-pragmatic
+      - backend-architecture-builder-pragmatic
+      - database-engineering-builder-pragmatic
+      - api-design-builder-pragmatic
+      - testing-architecture-builder-pragmatic
+      - performance-builder-pragmatic
+      - developer-experience-builder-pragmatic
+      - release-engineering-builder-pragmatic
+      - edge-iot-builder-pragmatic
+      - finance-ops-builder-pragmatic
+      - bengali-ai-builder-pragmatic
+    - name: Review
+      roles:
+      - cloud-native-reviewer-pragmatic
+      - distributed-systems-reviewer-pragmatic
+      - platform-engineering-reviewer-pragmatic
+      - observability-reviewer-pragmatic
+      - reliability-reviewer-pragmatic
+      - security-engineering-reviewer-pragmatic
+      - appsec-reviewer-pragmatic
+      - cryptography-reviewer-pragmatic
+      - identity-reviewer-pragmatic
+      - data-engineering-reviewer-pragmatic
+      - analytics-reviewer-pragmatic
+      - ml-systems-reviewer-pragmatic
+      - llm-engineering-reviewer-pragmatic
+      - agent-safety-reviewer-pragmatic
+      - frontend-architecture-reviewer-pragmatic
+      - backend-architecture-reviewer-pragmatic
+      - database-engineering-reviewer-pragmatic
+      - api-design-reviewer-pragmatic
+      - testing-architecture-reviewer-pragmatic
+      - performance-reviewer-pragmatic
+      - developer-experience-reviewer-pragmatic
+      - release-engineering-reviewer-pragmatic
+      - edge-iot-reviewer-pragmatic
+      - finance-ops-reviewer-pragmatic
+      - bengali-ai-reviewer-pragmatic
+    - name: Test
+      roles:
+      - cloud-native-tester-pragmatic
+      - distributed-systems-tester-pragmatic
+      - platform-engineering-tester-pragmatic
+      - observability-tester-pragmatic
+      - reliability-tester-pragmatic
+      - security-engineering-tester-pragmatic
+      - appsec-tester-pragmatic
+      - cryptography-tester-pragmatic
+      - identity-tester-pragmatic
+      - data-engineering-tester-pragmatic
+      - analytics-tester-pragmatic
+      - ml-systems-tester-pragmatic
+      - llm-engineering-tester-pragmatic
+      - agent-safety-tester-pragmatic
+      - frontend-architecture-tester-pragmatic
+      - backend-architecture-tester-pragmatic
+      - database-engineering-tester-pragmatic
+      - api-design-tester-pragmatic
+      - testing-architecture-tester-pragmatic
+      - performance-tester-pragmatic
+      - developer-experience-tester-pragmatic
+      - release-engineering-tester-pragmatic
+      - edge-iot-tester-pragmatic
+      - finance-ops-tester-pragmatic
+      - bengali-ai-tester-pragmatic
+    - name: Diagnostics
+      roles:
+      - cloud-native-debugger-pragmatic
+      - distributed-systems-debugger-pragmatic
+      - platform-engineering-debugger-pragmatic
+      - observability-debugger-pragmatic
+      - reliability-debugger-pragmatic
+      - security-engineering-debugger-pragmatic
+      - appsec-debugger-pragmatic
+      - cryptography-debugger-pragmatic
+      - identity-debugger-pragmatic
+      - data-engineering-debugger-pragmatic
+      - analytics-debugger-pragmatic
+      - ml-systems-debugger-pragmatic
+      - llm-engineering-debugger-pragmatic
+      - agent-safety-debugger-pragmatic
+      - frontend-architecture-debugger-pragmatic
+      - backend-architecture-debugger-pragmatic
+      - database-engineering-debugger-pragmatic
+      - api-design-debugger-pragmatic
+      - testing-architecture-debugger-pragmatic
+      - performance-debugger-pragmatic
+      - developer-experience-debugger-pragmatic
+      - release-engineering-debugger-pragmatic
+      - edge-iot-debugger-pragmatic
+      - finance-ops-debugger-pragmatic
+      - bengali-ai-debugger-pragmatic
+    - name: Performance
+      roles:
+      - cloud-native-optimizer-pragmatic
+      - distributed-systems-optimizer-pragmatic
+      - platform-engineering-optimizer-pragmatic
+      - observability-optimizer-pragmatic
+      - reliability-optimizer-pragmatic
+      - security-engineering-optimizer-pragmatic
+      - appsec-optimizer-pragmatic
+      - cryptography-optimizer-pragmatic
+      - identity-optimizer-pragmatic
+      - data-engineering-optimizer-pragmatic
+      - analytics-optimizer-pragmatic
+      - ml-systems-optimizer-pragmatic
+      - llm-engineering-optimizer-pragmatic
+      - agent-safety-optimizer-pragmatic
+      - frontend-architecture-optimizer-pragmatic
+      - backend-architecture-optimizer-pragmatic
+      - database-engineering-optimizer-pragmatic
+      - api-design-optimizer-pragmatic
+      - testing-architecture-optimizer-pragmatic
+      - performance-optimizer-pragmatic
+      - developer-experience-optimizer-pragmatic
+      - release-engineering-optimizer-pragmatic
+      - edge-iot-optimizer-pragmatic
+      - finance-ops-optimizer-pragmatic
+      - bengali-ai-optimizer-pragmatic
+    - name: Hardening
+      roles:
+      - cloud-native-hardener-pragmatic
+      - distributed-systems-hardener-pragmatic
+      - platform-engineering-hardener-pragmatic
+      - observability-hardener-pragmatic
+      - reliability-hardener-pragmatic
+      - security-engineering-hardener-pragmatic
+      - appsec-hardener-pragmatic
+      - cryptography-hardener-pragmatic
+      - identity-hardener-pragmatic
+      - data-engineering-hardener-pragmatic
+      - analytics-hardener-pragmatic
+      - ml-systems-hardener-pragmatic
+      - llm-engineering-hardener-pragmatic
+      - agent-safety-hardener-pragmatic
+      - frontend-architecture-hardener-pragmatic
+      - backend-architecture-hardener-pragmatic
+      - database-engineering-hardener-pragmatic
+      - api-design-hardener-pragmatic
+      - testing-architecture-hardener-pragmatic
+      - performance-hardener-pragmatic
+      - developer-experience-hardener-pragmatic
+      - release-engineering-hardener-pragmatic
+      - edge-iot-hardener-pragmatic
+      - finance-ops-hardener-pragmatic
+      - bengali-ai-hardener-pragmatic
+    - name: Migration
+      roles:
+      - cloud-native-migrator-pragmatic
+      - distributed-systems-migrator-pragmatic
+      - platform-engineering-migrator-pragmatic
+      - observability-migrator-pragmatic
+      - reliability-migrator-pragmatic
+      - security-engineering-migrator-pragmatic
+      - appsec-migrator-pragmatic
+      - cryptography-migrator-pragmatic
+      - identity-migrator-pragmatic
+      - data-engineering-migrator-pragmatic
+      - analytics-migrator-pragmatic
+      - ml-systems-migrator-pragmatic
+      - llm-engineering-migrator-pragmatic
+      - agent-safety-migrator-pragmatic
+      - frontend-architecture-migrator-pragmatic
+      - backend-architecture-migrator-pragmatic
+      - database-engineering-migrator-pragmatic
+      - api-design-migrator-pragmatic
+      - testing-architecture-migrator-pragmatic
+      - performance-migrator-pragmatic
+      - developer-experience-migrator-pragmatic
+      - release-engineering-migrator-pragmatic
+      - edge-iot-migrator-pragmatic
+      - finance-ops-migrator-pragmatic
+      - bengali-ai-migrator-pragmatic
+    - name: Operations
+      roles:
+      - cloud-native-operator-pragmatic
+      - distributed-systems-operator-pragmatic
+      - platform-engineering-operator-pragmatic
+      - observability-operator-pragmatic
+      - reliability-operator-pragmatic
+      - security-engineering-operator-pragmatic
+      - appsec-operator-pragmatic
+      - cryptography-operator-pragmatic
+      - identity-operator-pragmatic
+      - data-engineering-operator-pragmatic
+      - analytics-operator-pragmatic
+      - ml-systems-operator-pragmatic
+      - llm-engineering-operator-pragmatic
+      - agent-safety-operator-pragmatic
+      - frontend-architecture-operator-pragmatic
+      - backend-architecture-operator-pragmatic
+      - database-engineering-operator-pragmatic
+      - api-design-operator-pragmatic
+      - testing-architecture-operator-pragmatic
+      - performance-operator-pragmatic
+      - developer-experience-operator-pragmatic
+      - release-engineering-operator-pragmatic
+      - edge-iot-operator-pragmatic
+      - finance-ops-operator-pragmatic
+      - bengali-ai-operator-pragmatic
+    - name: Compliance
+      roles:
+      - cloud-native-auditor-pragmatic
+      - distributed-systems-auditor-pragmatic
+      - platform-engineering-auditor-pragmatic
+      - observability-auditor-pragmatic
+      - reliability-auditor-pragmatic
+      - security-engineering-auditor-pragmatic
+      - appsec-auditor-pragmatic
+      - cryptography-auditor-pragmatic
+      - identity-auditor-pragmatic
+      - data-engineering-auditor-pragmatic
+      - analytics-auditor-pragmatic
+      - ml-systems-auditor-pragmatic
+      - llm-engineering-auditor-pragmatic
+      - agent-safety-auditor-pragmatic
+      - frontend-architecture-auditor-pragmatic
+      - backend-architecture-auditor-pragmatic
+      - database-engineering-auditor-pragmatic
+      - api-design-auditor-pragmatic
+      - testing-architecture-auditor-pragmatic
+      - performance-auditor-pragmatic
+      - developer-experience-auditor-pragmatic
+      - release-engineering-auditor-pragmatic
+      - edge-iot-auditor-pragmatic
+      - finance-ops-auditor-pragmatic
+      - bengali-ai-auditor-pragmatic
+    - name: Automation
+      roles:
+      - cloud-native-automator-pragmatic
+      - distributed-systems-automator-pragmatic
+      - platform-engineering-automator-pragmatic
+      - observability-automator-pragmatic
+      - reliability-automator-pragmatic
+      - security-engineering-automator-pragmatic
+      - appsec-automator-pragmatic
+      - cryptography-automator-pragmatic
+      - identity-automator-pragmatic
+      - data-engineering-automator-pragmatic
+      - analytics-automator-pragmatic
+      - ml-systems-automator-pragmatic
+      - llm-engineering-automator-pragmatic
+      - agent-safety-automator-pragmatic
+      - frontend-architecture-automator-pragmatic
+      - backend-architecture-automator-pragmatic
+      - database-engineering-automator-pragmatic
+      - api-design-automator-pragmatic
+      - testing-architecture-automator-pragmatic
+      - performance-automator-pragmatic
+      - developer-experience-automator-pragmatic
+      - release-engineering-automator-pragmatic
+      - edge-iot-automator-pragmatic
+      - finance-ops-automator-pragmatic
+      - bengali-ai-automator-pragmatic
+    - name: Documentation
+      roles:
+      - cloud-native-documenter-pragmatic
+      - distributed-systems-documenter-pragmatic
+      - platform-engineering-documenter-pragmatic
+      - observability-documenter-pragmatic
+      - reliability-documenter-pragmatic
+      - security-engineering-documenter-pragmatic
+      - appsec-documenter-pragmatic
+      - cryptography-documenter-pragmatic
+      - identity-documenter-pragmatic
+      - data-engineering-documenter-pragmatic
+      - analytics-documenter-pragmatic
+      - ml-systems-documenter-pragmatic
+      - llm-engineering-documenter-pragmatic
+      - agent-safety-documenter-pragmatic
+      - frontend-architecture-documenter-pragmatic
+      - backend-architecture-documenter-pragmatic
+      - database-engineering-documenter-pragmatic
+      - api-design-documenter-pragmatic
+      - testing-architecture-documenter-pragmatic
+      - performance-documenter-pragmatic
+      - developer-experience-documenter-pragmatic
+      - release-engineering-documenter-pragmatic
+      - edge-iot-documenter-pragmatic
+      - finance-ops-documenter-pragmatic
+      - bengali-ai-documenter-pragmatic
+  zero-trust-transformation-squad:
+    number: '91'
+    title: Zero-Trust Transformation Squad
+    emoji: 🛡️
+    workflow:
+    - Design
+    - Harden
+    - Verify
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Design → Harden → Verify
+      roles:
+      - security-engineering-architect-lead
+      - security-engineering-builder-pragmatic
+      - security-engineering-reviewer-principal
+      - security-engineering-hardener-forensic
+      - appsec-architect-lead
+      - appsec-builder-pragmatic
+      - appsec-reviewer-principal
+      - appsec-hardener-forensic
+      - cryptography-architect-lead
+      - cryptography-builder-pragmatic
+      - cryptography-reviewer-principal
+      - cryptography-hardener-forensic
+      - identity-architect-lead
+      - identity-builder-pragmatic
+      - identity-reviewer-principal
+      - identity-hardener-forensic
+  cloud-cost-optimisation-squad:
+    number: '92'
+    title: Cloud Cost Optimisation Squad
+    emoji: 💸
+    workflow:
+    - Measure
+    - Optimise
+    - Govern
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Measure → Optimise → Govern
+      roles:
+      - cloud-native-architect-lead
+      - cloud-native-builder-pragmatic
+      - cloud-native-reviewer-principal
+      - cloud-native-hardener-forensic
+      - platform-engineering-architect-lead
+      - platform-engineering-builder-pragmatic
+      - platform-engineering-reviewer-principal
+      - platform-engineering-hardener-forensic
+      - observability-architect-lead
+      - observability-builder-pragmatic
+      - observability-reviewer-principal
+      - observability-hardener-forensic
+      - finance-ops-architect-lead
+      - finance-ops-builder-pragmatic
+      - finance-ops-reviewer-principal
+      - finance-ops-hardener-forensic
+  resilience-chaos-squad:
+    number: '93'
+    title: Resilience & Chaos Squad
+    emoji: 🌪️
+    workflow:
+    - Hypothesise
+    - Inject
+    - Learn
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Hypothesise → Inject → Learn
+      roles:
+      - distributed-systems-architect-lead
+      - distributed-systems-builder-pragmatic
+      - distributed-systems-reviewer-principal
+      - distributed-systems-hardener-forensic
+      - observability-architect-lead
+      - observability-builder-pragmatic
+      - observability-reviewer-principal
+      - observability-hardener-forensic
+      - reliability-architect-lead
+      - reliability-builder-pragmatic
+      - reliability-reviewer-principal
+      - reliability-hardener-forensic
+      - release-engineering-architect-lead
+      - release-engineering-builder-pragmatic
+      - release-engineering-reviewer-principal
+      - release-engineering-hardener-forensic
+  ai-safety-red-team-squad:
+    number: '94'
+    title: AI Safety & Red Team Squad
+    emoji: 🤖
+    workflow:
+    - Threat Model
+    - Probe
+    - Harden
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Threat Model → Probe → Harden
+      roles:
+      - security-engineering-architect-lead
+      - security-engineering-builder-pragmatic
+      - security-engineering-reviewer-principal
+      - security-engineering-hardener-forensic
+      - appsec-architect-lead
+      - appsec-builder-pragmatic
+      - appsec-reviewer-principal
+      - appsec-hardener-forensic
+      - llm-engineering-architect-lead
+      - llm-engineering-builder-pragmatic
+      - llm-engineering-reviewer-principal
+      - llm-engineering-hardener-forensic
+      - agent-safety-architect-lead
+      - agent-safety-builder-pragmatic
+      - agent-safety-reviewer-principal
+      - agent-safety-hardener-forensic
+  bangla-product-launch-squad:
+    number: '95'
+    title: Bangla Product Launch Squad
+    emoji: 🇧🇩
+    workflow:
+    - Localise
+    - Build
+    - Validate
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Localise → Build → Validate
+      roles:
+      - frontend-architecture-architect-lead
+      - frontend-architecture-builder-pragmatic
+      - frontend-architecture-reviewer-principal
+      - frontend-architecture-hardener-forensic
+      - developer-experience-architect-lead
+      - developer-experience-builder-pragmatic
+      - developer-experience-reviewer-principal
+      - developer-experience-hardener-forensic
+      - finance-ops-architect-lead
+      - finance-ops-builder-pragmatic
+      - finance-ops-reviewer-principal
+      - finance-ops-hardener-forensic
+      - bengali-ai-architect-lead
+      - bengali-ai-builder-pragmatic
+      - bengali-ai-reviewer-principal
+      - bengali-ai-hardener-forensic
+  data-platform-modernisation-squad:
+    number: '96'
+    title: Data Platform Modernisation Squad
+    emoji: 🏛️
+    workflow:
+    - Audit
+    - Migrate
+    - Verify
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Audit → Migrate → Verify
+      roles:
+      - cloud-native-architect-lead
+      - cloud-native-builder-pragmatic
+      - cloud-native-reviewer-principal
+      - cloud-native-hardener-forensic
+      - data-engineering-architect-lead
+      - data-engineering-builder-pragmatic
+      - data-engineering-reviewer-principal
+      - data-engineering-hardener-forensic
+      - analytics-architect-lead
+      - analytics-builder-pragmatic
+      - analytics-reviewer-principal
+      - analytics-hardener-forensic
+      - database-engineering-architect-lead
+      - database-engineering-builder-pragmatic
+      - database-engineering-reviewer-principal
+      - database-engineering-hardener-forensic
+  high-scale-api-guild-squad:
+    number: '97'
+    title: High-Scale API Guild Squad
+    emoji: 🔌
+    workflow:
+    - Contract
+    - Scale
+    - Observe
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Contract → Scale → Observe
+      roles:
+      - reliability-architect-lead
+      - reliability-builder-pragmatic
+      - reliability-reviewer-principal
+      - reliability-hardener-forensic
+      - backend-architecture-architect-lead
+      - backend-architecture-builder-pragmatic
+      - backend-architecture-reviewer-principal
+      - backend-architecture-hardener-forensic
+      - api-design-architect-lead
+      - api-design-builder-pragmatic
+      - api-design-reviewer-principal
+      - api-design-hardener-forensic
+      - performance-architect-lead
+      - performance-builder-pragmatic
+      - performance-reviewer-principal
+      - performance-hardener-forensic
+  mlops-factory-squad:
+    number: '98'
+    title: MLOps Factory Squad
+    emoji: ⚙️
+    workflow:
+    - Train
+    - Serve
+    - Monitor
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Train → Serve → Monitor
+      roles:
+      - platform-engineering-architect-lead
+      - platform-engineering-builder-pragmatic
+      - platform-engineering-reviewer-principal
+      - platform-engineering-hardener-forensic
+      - observability-architect-lead
+      - observability-builder-pragmatic
+      - observability-reviewer-principal
+      - observability-hardener-forensic
+      - ml-systems-architect-lead
+      - ml-systems-builder-pragmatic
+      - ml-systems-reviewer-principal
+      - ml-systems-hardener-forensic
+      - llm-engineering-architect-lead
+      - llm-engineering-builder-pragmatic
+      - llm-engineering-reviewer-principal
+      - llm-engineering-hardener-forensic
+  compliance-evidence-squad-squad:
+    number: '99'
+    title: Compliance Evidence Squad Squad
+    emoji: 📋
+    workflow:
+    - Map
+    - Collect
+    - Attest
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Map → Collect → Attest
+      roles:
+      - security-engineering-architect-lead
+      - security-engineering-builder-pragmatic
+      - security-engineering-reviewer-principal
+      - security-engineering-hardener-forensic
+      - identity-architect-lead
+      - identity-builder-pragmatic
+      - identity-reviewer-principal
+      - identity-hardener-forensic
+      - release-engineering-architect-lead
+      - release-engineering-builder-pragmatic
+      - release-engineering-reviewer-principal
+      - release-engineering-hardener-forensic
+  edge-fleet-operations-squad:
+    number: '100'
+    title: Edge Fleet Operations Squad
+    emoji: 📡
+    workflow:
+    - Provision
+    - Rotate
+    - Recover
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Provision → Rotate → Recover
+      roles:
+      - observability-architect-lead
+      - observability-builder-pragmatic
+      - observability-reviewer-principal
+      - observability-hardener-forensic
+      - reliability-architect-lead
+      - reliability-builder-pragmatic
+      - reliability-reviewer-principal
+      - reliability-hardener-forensic
+      - cryptography-architect-lead
+      - cryptography-builder-pragmatic
+      - cryptography-reviewer-principal
+      - cryptography-hardener-forensic
+      - edge-iot-architect-lead
+      - edge-iot-builder-pragmatic
+      - edge-iot-reviewer-principal
+      - edge-iot-hardener-forensic
+  frontend-performance-squad-squad:
+    number: '101'
+    title: Frontend Performance Squad Squad
+    emoji: 🎨
+    workflow:
+    - Profile
+    - Fix
+    - Guard
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Profile → Fix → Guard
+      roles:
+      - frontend-architecture-architect-lead
+      - frontend-architecture-builder-pragmatic
+      - frontend-architecture-reviewer-principal
+      - frontend-architecture-hardener-forensic
+      - testing-architecture-architect-lead
+      - testing-architecture-builder-pragmatic
+      - testing-architecture-reviewer-principal
+      - testing-architecture-hardener-forensic
+      - performance-architect-lead
+      - performance-builder-pragmatic
+      - performance-reviewer-principal
+      - performance-hardener-forensic
+      - developer-experience-architect-lead
+      - developer-experience-builder-pragmatic
+      - developer-experience-reviewer-principal
+      - developer-experience-hardener-forensic
+  database-rescue-team-squad:
+    number: '102'
+    title: Database Rescue Team Squad
+    emoji: 🗄️
+    workflow:
+    - Diagnose
+    - Stabilise
+    - Refactor
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Diagnose → Stabilise → Refactor
+      roles:
+      - distributed-systems-architect-lead
+      - distributed-systems-builder-pragmatic
+      - distributed-systems-reviewer-principal
+      - distributed-systems-hardener-forensic
+      - reliability-architect-lead
+      - reliability-builder-pragmatic
+      - reliability-reviewer-principal
+      - reliability-hardener-forensic
+      - database-engineering-architect-lead
+      - database-engineering-builder-pragmatic
+      - database-engineering-reviewer-principal
+      - database-engineering-hardener-forensic
+      - performance-architect-lead
+      - performance-builder-pragmatic
+      - performance-reviewer-principal
+      - performance-hardener-forensic
+  supply-chain-security-squad:
+    number: '103'
+    title: Supply-Chain Security Squad
+    emoji: 🔗
+    workflow:
+    - Inventory
+    - Sign
+    - Enforce
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Inventory → Sign → Enforce
+      roles:
+      - cloud-native-architect-lead
+      - cloud-native-builder-pragmatic
+      - cloud-native-reviewer-principal
+      - cloud-native-hardener-forensic
+      - security-engineering-architect-lead
+      - security-engineering-builder-pragmatic
+      - security-engineering-reviewer-principal
+      - security-engineering-hardener-forensic
+      - cryptography-architect-lead
+      - cryptography-builder-pragmatic
+      - cryptography-reviewer-principal
+      - cryptography-hardener-forensic
+      - release-engineering-architect-lead
+      - release-engineering-builder-pragmatic
+      - release-engineering-reviewer-principal
+      - release-engineering-hardener-forensic
+  security-incident-response-squad:
+    number: '104'
+    title: Security Incident Response Squad
+    emoji: 🚨
+    workflow:
+    - Triage
+    - Contain
+    - Postmortem
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Triage → Contain → Postmortem
+      roles:
+      - observability-architect-lead
+      - observability-builder-pragmatic
+      - observability-reviewer-principal
+      - observability-hardener-forensic
+      - reliability-architect-lead
+      - reliability-builder-pragmatic
+      - reliability-reviewer-principal
+      - reliability-hardener-forensic
+      - appsec-architect-lead
+      - appsec-builder-pragmatic
+      - appsec-reviewer-principal
+      - appsec-hardener-forensic
+      - identity-architect-lead
+      - identity-builder-pragmatic
+      - identity-reviewer-principal
+      - identity-hardener-forensic
+  developer-velocity-squad-squad:
+    number: '105'
+    title: Developer Velocity Squad Squad
+    emoji: 🚀
+    workflow:
+    - Measure
+    - Remove Toil
+    - Accelerate
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Measure → Remove Toil → Accelerate
+      roles:
+      - platform-engineering-architect-lead
+      - platform-engineering-builder-pragmatic
+      - platform-engineering-reviewer-principal
+      - platform-engineering-hardener-forensic
+      - testing-architecture-architect-lead
+      - testing-architecture-builder-pragmatic
+      - testing-architecture-reviewer-principal
+      - testing-architecture-hardener-forensic
+      - developer-experience-architect-lead
+      - developer-experience-builder-pragmatic
+      - developer-experience-reviewer-principal
+      - developer-experience-hardener-forensic
+  fintech-ledger-assurance-squad:
+    number: '106'
+    title: FinTech Ledger Assurance Squad
+    emoji: 💰
+    workflow:
+    - Reconcile
+    - Sign
+    - Audit
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Reconcile → Sign → Audit
+      roles:
+      - cryptography-architect-lead
+      - cryptography-builder-pragmatic
+      - cryptography-reviewer-principal
+      - cryptography-hardener-forensic
+      - database-engineering-architect-lead
+      - database-engineering-builder-pragmatic
+      - database-engineering-reviewer-principal
+      - database-engineering-hardener-forensic
+      - finance-ops-architect-lead
+      - finance-ops-builder-pragmatic
+      - finance-ops-reviewer-principal
+      - finance-ops-hardener-forensic
+  bangla-speech-nlp-lab-squad:
+    number: '107'
+    title: Bangla Speech & NLP Lab Squad
+    emoji: 🗣️
+    workflow:
+    - Corpus
+    - Train
+    - Evaluate
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Corpus → Train → Evaluate
+      roles:
+      - ml-systems-architect-lead
+      - ml-systems-builder-pragmatic
+      - ml-systems-reviewer-principal
+      - ml-systems-hardener-forensic
+      - llm-engineering-architect-lead
+      - llm-engineering-builder-pragmatic
+      - llm-engineering-reviewer-principal
+      - llm-engineering-hardener-forensic
+      - testing-architecture-architect-lead
+      - testing-architecture-builder-pragmatic
+      - testing-architecture-reviewer-principal
+      - testing-architecture-hardener-forensic
+      - bengali-ai-architect-lead
+      - bengali-ai-builder-pragmatic
+      - bengali-ai-reviewer-principal
+      - bengali-ai-hardener-forensic
+  next-gen-release-train-squad:
+    number: '108'
+    title: Next-Gen Release Train Squad
+    emoji: 🚂
+    workflow:
+    - Canary
+    - Observe
+    - Promote
+    handoff: ''
+    handoff_teams: []
+    stages:
+    - name: Canary → Observe → Promote
+      roles:
+      - cloud-native-architect-lead
+      - cloud-native-builder-pragmatic
+      - cloud-native-reviewer-principal
+      - cloud-native-hardener-forensic
+      - observability-architect-lead
+      - observability-builder-pragmatic
+      - observability-reviewer-principal
+      - observability-hardener-forensic
+      - testing-architecture-architect-lead
+      - testing-architecture-builder-pragmatic
+      - testing-architecture-reviewer-principal
+      - testing-architecture-hardener-forensic
+      - release-engineering-architect-lead
+      - release-engineering-builder-pragmatic
+      - release-engineering-reviewer-principal
+      - release-engineering-hardener-forensic

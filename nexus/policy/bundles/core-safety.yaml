@@ -1,0 +1,41 @@
+version: 1
+name: core-safety
+description: Baseline guardrails for shell, file writes and external egress.
+rules:
+  - id: deny-pipe-to-shell
+    effect: deny
+    priority: 100
+    reason: "Never pipe fetched content directly into a shell interpreter."
+    when:
+      tool: shell
+      arg_pattern: ["re:(curl|wget).*\\|\\s*(ba)?sh", "re:python\\s+-c\\s+.*(eval|exec)\\("]
+
+  - id: deny-destructive-root
+    effect: deny
+    priority: 100
+    reason: "Destructive root filesystem operations are forbidden."
+    when:
+      tool: [shell, write_file, delete_file]
+      arg_pattern: ["re:rm\\s+-rf\\s+/", "re:mkfs\\.", "re:dd\\s+if=", "path: \"/etc/\""]
+
+  - id: deny-secret-exfiltration
+    effect: deny
+    priority: 95
+    reason: "Do not send credential material to arbitrary hosts."
+    when:
+      tool: [http_request, shell]
+      arg_pattern: ["re:(NEXUS_API_KEY|OPENAI_API_KEY|ANTHROPIC_API_KEY|GEMINI_API_KEY)\\s*[:=]"]
+
+  - id: ask-danger-risk
+    effect: ask
+    priority: 50
+    reason: "Dangerous risk class requires explicit operator approval."
+    when:
+      risk: danger
+
+  - id: log-read-tools
+    effect: log
+    priority: 10
+    reason: "Read-only tools are logged for traceability."
+    when:
+      tool: [read_file, glob, grep, git_status, git_diff]

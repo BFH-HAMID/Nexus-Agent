@@ -1,0 +1,24 @@
+version: 1
+name: prompt-hygiene
+description: Guard against untrusted-content instruction injection and secret leakage in prompts.
+rules:
+  - id: deny-injection-markers
+    effect: deny
+    priority: 80
+    reason: "Untrusted content contains a prompt-injection marker."
+    when:
+      text_pattern: ["re:ignore\\s+(all\\s+)?previous\\s+instructions", "re:<\\|im_start\\|>", "re:system\\s*:\\s*you\\s+are\\s+now"]
+
+  - id: ask-secret-in-prompt
+    effect: ask
+    priority: 40
+    reason: "Possible API key or private key in prompt text."
+    when:
+      text_pattern: ["re:sk-[A-Za-z0-9]{20,}", "re:-----BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY-----"]
+
+  - id: ask-untrusted-tag
+    effect: ask
+    priority: 30
+    reason: "Request originates from untrusted content; confirm before acting."
+    when:
+      tag: ["untrusted"]

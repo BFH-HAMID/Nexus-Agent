@@ -1,0 +1,964 @@
+version: 1
+domain: testing-architecture
+title: "Testing Architecture golden missions"
+missions:
+  - id: "testing-architecture-architect-lead"
+    role: "testing-architecture-architect-lead"
+    task: "Act as the lead general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-architect-senior"
+    role: "testing-architecture-architect-senior"
+    task: "Act as the senior general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-architect-principal"
+    role: "testing-architecture-architect-principal"
+    task: "Act as the principal general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-architect-forensic"
+    role: "testing-architecture-architect-forensic"
+    task: "Act as the forensic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-architect-pragmatic"
+    role: "testing-architecture-architect-pragmatic"
+    task: "Act as the pragmatic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-builder-lead"
+    role: "testing-architecture-builder-lead"
+    task: "Act as the lead general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-builder-senior"
+    role: "testing-architecture-builder-senior"
+    task: "Act as the senior general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-builder-principal"
+    role: "testing-architecture-builder-principal"
+    task: "Act as the principal general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-builder-forensic"
+    role: "testing-architecture-builder-forensic"
+    task: "Act as the forensic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-builder-pragmatic"
+    role: "testing-architecture-builder-pragmatic"
+    task: "Act as the pragmatic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-reviewer-lead"
+    role: "testing-architecture-reviewer-lead"
+    task: "Act as the lead general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-reviewer-senior"
+    role: "testing-architecture-reviewer-senior"
+    task: "Act as the senior general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-reviewer-principal"
+    role: "testing-architecture-reviewer-principal"
+    task: "Act as the principal general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-reviewer-forensic"
+    role: "testing-architecture-reviewer-forensic"
+    task: "Act as the forensic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-reviewer-pragmatic"
+    role: "testing-architecture-reviewer-pragmatic"
+    task: "Act as the pragmatic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-tester-lead"
+    role: "testing-architecture-tester-lead"
+    task: "Act as the lead general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-tester-senior"
+    role: "testing-architecture-tester-senior"
+    task: "Act as the senior general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-tester-principal"
+    role: "testing-architecture-tester-principal"
+    task: "Act as the principal general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-tester-forensic"
+    role: "testing-architecture-tester-forensic"
+    task: "Act as the forensic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-tester-pragmatic"
+    role: "testing-architecture-tester-pragmatic"
+    task: "Act as the pragmatic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-debugger-lead"
+    role: "testing-architecture-debugger-lead"
+    task: "Act as the lead general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-debugger-senior"
+    role: "testing-architecture-debugger-senior"
+    task: "Act as the senior general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-debugger-principal"
+    role: "testing-architecture-debugger-principal"
+    task: "Act as the principal general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-debugger-forensic"
+    role: "testing-architecture-debugger-forensic"
+    task: "Act as the forensic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-debugger-pragmatic"
+    role: "testing-architecture-debugger-pragmatic"
+    task: "Act as the pragmatic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-optimizer-lead"
+    role: "testing-architecture-optimizer-lead"
+    task: "Act as the lead general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-optimizer-senior"
+    role: "testing-architecture-optimizer-senior"
+    task: "Act as the senior general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-optimizer-principal"
+    role: "testing-architecture-optimizer-principal"
+    task: "Act as the principal general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-optimizer-forensic"
+    role: "testing-architecture-optimizer-forensic"
+    task: "Act as the forensic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-optimizer-pragmatic"
+    role: "testing-architecture-optimizer-pragmatic"
+    task: "Act as the pragmatic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-hardener-lead"
+    role: "testing-architecture-hardener-lead"
+    task: "Act as the lead general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-hardener-senior"
+    role: "testing-architecture-hardener-senior"
+    task: "Act as the senior general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-hardener-principal"
+    role: "testing-architecture-hardener-principal"
+    task: "Act as the principal general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-hardener-forensic"
+    role: "testing-architecture-hardener-forensic"
+    task: "Act as the forensic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-hardener-pragmatic"
+    role: "testing-architecture-hardener-pragmatic"
+    task: "Act as the pragmatic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-migrator-lead"
+    role: "testing-architecture-migrator-lead"
+    task: "Act as the lead general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-migrator-senior"
+    role: "testing-architecture-migrator-senior"
+    task: "Act as the senior general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-migrator-principal"
+    role: "testing-architecture-migrator-principal"
+    task: "Act as the principal general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-migrator-forensic"
+    role: "testing-architecture-migrator-forensic"
+    task: "Act as the forensic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-migrator-pragmatic"
+    role: "testing-architecture-migrator-pragmatic"
+    task: "Act as the pragmatic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-operator-lead"
+    role: "testing-architecture-operator-lead"
+    task: "Act as the lead general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-operator-senior"
+    role: "testing-architecture-operator-senior"
+    task: "Act as the senior general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-operator-principal"
+    role: "testing-architecture-operator-principal"
+    task: "Act as the principal general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-operator-forensic"
+    role: "testing-architecture-operator-forensic"
+    task: "Act as the forensic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-operator-pragmatic"
+    role: "testing-architecture-operator-pragmatic"
+    task: "Act as the pragmatic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-auditor-lead"
+    role: "testing-architecture-auditor-lead"
+    task: "Act as the lead general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-auditor-senior"
+    role: "testing-architecture-auditor-senior"
+    task: "Act as the senior general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-auditor-principal"
+    role: "testing-architecture-auditor-principal"
+    task: "Act as the principal general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-auditor-forensic"
+    role: "testing-architecture-auditor-forensic"
+    task: "Act as the forensic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-auditor-pragmatic"
+    role: "testing-architecture-auditor-pragmatic"
+    task: "Act as the pragmatic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-automator-lead"
+    role: "testing-architecture-automator-lead"
+    task: "Act as the lead general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-automator-senior"
+    role: "testing-architecture-automator-senior"
+    task: "Act as the senior general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-automator-principal"
+    role: "testing-architecture-automator-principal"
+    task: "Act as the principal general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-automator-forensic"
+    role: "testing-architecture-automator-forensic"
+    task: "Act as the forensic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-automator-pragmatic"
+    role: "testing-architecture-automator-pragmatic"
+    task: "Act as the pragmatic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-documenter-lead"
+    role: "testing-architecture-documenter-lead"
+    task: "Act as the lead general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-documenter-senior"
+    role: "testing-architecture-documenter-senior"
+    task: "Act as the senior general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-documenter-principal"
+    role: "testing-architecture-documenter-principal"
+    task: "Act as the principal general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-documenter-forensic"
+    role: "testing-architecture-documenter-forensic"
+    task: "Act as the forensic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "testing-architecture-documenter-pragmatic"
+    role: "testing-architecture-documenter-pragmatic"
+    task: "Act as the pragmatic general for testing architecture: review test pyramid using pytest, improve property testing, and report mutation score."
+    expected_keywords:
+      - "test pyramid"
+      - "property testing"
+      - "contract tests"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports mutation score explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

@@ -1,0 +1,964 @@
+version: 1
+domain: performance
+title: "Performance Engineering golden missions"
+missions:
+  - id: "performance-architect-lead"
+    role: "performance-architect-lead"
+    task: "Act as the lead architecture for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-architect-senior"
+    role: "performance-architect-senior"
+    task: "Act as the senior architecture for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-architect-principal"
+    role: "performance-architect-principal"
+    task: "Act as the principal architecture for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-architect-forensic"
+    role: "performance-architect-forensic"
+    task: "Act as the forensic architecture for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-architect-pragmatic"
+    role: "performance-architect-pragmatic"
+    task: "Act as the pragmatic architecture for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-builder-lead"
+    role: "performance-builder-lead"
+    task: "Act as the lead implementation for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-builder-senior"
+    role: "performance-builder-senior"
+    task: "Act as the senior implementation for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-builder-principal"
+    role: "performance-builder-principal"
+    task: "Act as the principal implementation for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-builder-forensic"
+    role: "performance-builder-forensic"
+    task: "Act as the forensic implementation for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-builder-pragmatic"
+    role: "performance-builder-pragmatic"
+    task: "Act as the pragmatic implementation for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-reviewer-lead"
+    role: "performance-reviewer-lead"
+    task: "Act as the lead review for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-reviewer-senior"
+    role: "performance-reviewer-senior"
+    task: "Act as the senior review for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-reviewer-principal"
+    role: "performance-reviewer-principal"
+    task: "Act as the principal review for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-reviewer-forensic"
+    role: "performance-reviewer-forensic"
+    task: "Act as the forensic review for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-reviewer-pragmatic"
+    role: "performance-reviewer-pragmatic"
+    task: "Act as the pragmatic review for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-tester-lead"
+    role: "performance-tester-lead"
+    task: "Act as the lead test for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-tester-senior"
+    role: "performance-tester-senior"
+    task: "Act as the senior test for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-tester-principal"
+    role: "performance-tester-principal"
+    task: "Act as the principal test for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-tester-forensic"
+    role: "performance-tester-forensic"
+    task: "Act as the forensic test for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-tester-pragmatic"
+    role: "performance-tester-pragmatic"
+    task: "Act as the pragmatic test for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-debugger-lead"
+    role: "performance-debugger-lead"
+    task: "Act as the lead diagnostics for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-debugger-senior"
+    role: "performance-debugger-senior"
+    task: "Act as the senior diagnostics for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-debugger-principal"
+    role: "performance-debugger-principal"
+    task: "Act as the principal diagnostics for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-debugger-forensic"
+    role: "performance-debugger-forensic"
+    task: "Act as the forensic diagnostics for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-debugger-pragmatic"
+    role: "performance-debugger-pragmatic"
+    task: "Act as the pragmatic diagnostics for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-optimizer-lead"
+    role: "performance-optimizer-lead"
+    task: "Act as the lead performance for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-optimizer-senior"
+    role: "performance-optimizer-senior"
+    task: "Act as the senior performance for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-optimizer-principal"
+    role: "performance-optimizer-principal"
+    task: "Act as the principal performance for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-optimizer-forensic"
+    role: "performance-optimizer-forensic"
+    task: "Act as the forensic performance for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-optimizer-pragmatic"
+    role: "performance-optimizer-pragmatic"
+    task: "Act as the pragmatic performance for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-hardener-lead"
+    role: "performance-hardener-lead"
+    task: "Act as the lead hardening for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-hardener-senior"
+    role: "performance-hardener-senior"
+    task: "Act as the senior hardening for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-hardener-principal"
+    role: "performance-hardener-principal"
+    task: "Act as the principal hardening for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-hardener-forensic"
+    role: "performance-hardener-forensic"
+    task: "Act as the forensic hardening for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-hardener-pragmatic"
+    role: "performance-hardener-pragmatic"
+    task: "Act as the pragmatic hardening for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-migrator-lead"
+    role: "performance-migrator-lead"
+    task: "Act as the lead migration for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-migrator-senior"
+    role: "performance-migrator-senior"
+    task: "Act as the senior migration for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-migrator-principal"
+    role: "performance-migrator-principal"
+    task: "Act as the principal migration for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-migrator-forensic"
+    role: "performance-migrator-forensic"
+    task: "Act as the forensic migration for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-migrator-pragmatic"
+    role: "performance-migrator-pragmatic"
+    task: "Act as the pragmatic migration for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-operator-lead"
+    role: "performance-operator-lead"
+    task: "Act as the lead operations for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-operator-senior"
+    role: "performance-operator-senior"
+    task: "Act as the senior operations for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-operator-principal"
+    role: "performance-operator-principal"
+    task: "Act as the principal operations for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-operator-forensic"
+    role: "performance-operator-forensic"
+    task: "Act as the forensic operations for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-operator-pragmatic"
+    role: "performance-operator-pragmatic"
+    task: "Act as the pragmatic operations for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-auditor-lead"
+    role: "performance-auditor-lead"
+    task: "Act as the lead compliance for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-auditor-senior"
+    role: "performance-auditor-senior"
+    task: "Act as the senior compliance for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-auditor-principal"
+    role: "performance-auditor-principal"
+    task: "Act as the principal compliance for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-auditor-forensic"
+    role: "performance-auditor-forensic"
+    task: "Act as the forensic compliance for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-auditor-pragmatic"
+    role: "performance-auditor-pragmatic"
+    task: "Act as the pragmatic compliance for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-automator-lead"
+    role: "performance-automator-lead"
+    task: "Act as the lead automation for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-automator-senior"
+    role: "performance-automator-senior"
+    task: "Act as the senior automation for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-automator-principal"
+    role: "performance-automator-principal"
+    task: "Act as the principal automation for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-automator-forensic"
+    role: "performance-automator-forensic"
+    task: "Act as the forensic automation for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-automator-pragmatic"
+    role: "performance-automator-pragmatic"
+    task: "Act as the pragmatic automation for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-documenter-lead"
+    role: "performance-documenter-lead"
+    task: "Act as the lead documentation for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-documenter-senior"
+    role: "performance-documenter-senior"
+    task: "Act as the senior documentation for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-documenter-principal"
+    role: "performance-documenter-principal"
+    task: "Act as the principal documentation for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-documenter-forensic"
+    role: "performance-documenter-forensic"
+    task: "Act as the forensic documentation for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "performance-documenter-pragmatic"
+    role: "performance-documenter-pragmatic"
+    task: "Act as the pragmatic documentation for performance engineering: review profiling using py-spy, improve flame graphs, and report p99 latency."
+    expected_keywords:
+      - "profiling"
+      - "flame graphs"
+      - "allocation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

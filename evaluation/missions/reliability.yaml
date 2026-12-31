@@ -1,0 +1,964 @@
+version: 1
+domain: reliability
+title: "Site Reliability golden missions"
+missions:
+  - id: "reliability-architect-lead"
+    role: "reliability-architect-lead"
+    task: "Act as the lead architecture for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-architect-senior"
+    role: "reliability-architect-senior"
+    task: "Act as the senior architecture for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-architect-principal"
+    role: "reliability-architect-principal"
+    task: "Act as the principal architecture for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-architect-forensic"
+    role: "reliability-architect-forensic"
+    task: "Act as the forensic architecture for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-architect-pragmatic"
+    role: "reliability-architect-pragmatic"
+    task: "Act as the pragmatic architecture for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-builder-lead"
+    role: "reliability-builder-lead"
+    task: "Act as the lead implementation for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-builder-senior"
+    role: "reliability-builder-senior"
+    task: "Act as the senior implementation for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-builder-principal"
+    role: "reliability-builder-principal"
+    task: "Act as the principal implementation for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-builder-forensic"
+    role: "reliability-builder-forensic"
+    task: "Act as the forensic implementation for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-builder-pragmatic"
+    role: "reliability-builder-pragmatic"
+    task: "Act as the pragmatic implementation for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-reviewer-lead"
+    role: "reliability-reviewer-lead"
+    task: "Act as the lead review for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-reviewer-senior"
+    role: "reliability-reviewer-senior"
+    task: "Act as the senior review for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-reviewer-principal"
+    role: "reliability-reviewer-principal"
+    task: "Act as the principal review for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-reviewer-forensic"
+    role: "reliability-reviewer-forensic"
+    task: "Act as the forensic review for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-reviewer-pragmatic"
+    role: "reliability-reviewer-pragmatic"
+    task: "Act as the pragmatic review for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-tester-lead"
+    role: "reliability-tester-lead"
+    task: "Act as the lead test for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-tester-senior"
+    role: "reliability-tester-senior"
+    task: "Act as the senior test for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-tester-principal"
+    role: "reliability-tester-principal"
+    task: "Act as the principal test for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-tester-forensic"
+    role: "reliability-tester-forensic"
+    task: "Act as the forensic test for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-tester-pragmatic"
+    role: "reliability-tester-pragmatic"
+    task: "Act as the pragmatic test for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-debugger-lead"
+    role: "reliability-debugger-lead"
+    task: "Act as the lead diagnostics for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-debugger-senior"
+    role: "reliability-debugger-senior"
+    task: "Act as the senior diagnostics for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-debugger-principal"
+    role: "reliability-debugger-principal"
+    task: "Act as the principal diagnostics for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-debugger-forensic"
+    role: "reliability-debugger-forensic"
+    task: "Act as the forensic diagnostics for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-debugger-pragmatic"
+    role: "reliability-debugger-pragmatic"
+    task: "Act as the pragmatic diagnostics for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-optimizer-lead"
+    role: "reliability-optimizer-lead"
+    task: "Act as the lead performance for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-optimizer-senior"
+    role: "reliability-optimizer-senior"
+    task: "Act as the senior performance for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-optimizer-principal"
+    role: "reliability-optimizer-principal"
+    task: "Act as the principal performance for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-optimizer-forensic"
+    role: "reliability-optimizer-forensic"
+    task: "Act as the forensic performance for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-optimizer-pragmatic"
+    role: "reliability-optimizer-pragmatic"
+    task: "Act as the pragmatic performance for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-hardener-lead"
+    role: "reliability-hardener-lead"
+    task: "Act as the lead hardening for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-hardener-senior"
+    role: "reliability-hardener-senior"
+    task: "Act as the senior hardening for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-hardener-principal"
+    role: "reliability-hardener-principal"
+    task: "Act as the principal hardening for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-hardener-forensic"
+    role: "reliability-hardener-forensic"
+    task: "Act as the forensic hardening for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-hardener-pragmatic"
+    role: "reliability-hardener-pragmatic"
+    task: "Act as the pragmatic hardening for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-migrator-lead"
+    role: "reliability-migrator-lead"
+    task: "Act as the lead migration for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-migrator-senior"
+    role: "reliability-migrator-senior"
+    task: "Act as the senior migration for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-migrator-principal"
+    role: "reliability-migrator-principal"
+    task: "Act as the principal migration for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-migrator-forensic"
+    role: "reliability-migrator-forensic"
+    task: "Act as the forensic migration for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-migrator-pragmatic"
+    role: "reliability-migrator-pragmatic"
+    task: "Act as the pragmatic migration for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-operator-lead"
+    role: "reliability-operator-lead"
+    task: "Act as the lead operations for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-operator-senior"
+    role: "reliability-operator-senior"
+    task: "Act as the senior operations for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-operator-principal"
+    role: "reliability-operator-principal"
+    task: "Act as the principal operations for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-operator-forensic"
+    role: "reliability-operator-forensic"
+    task: "Act as the forensic operations for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-operator-pragmatic"
+    role: "reliability-operator-pragmatic"
+    task: "Act as the pragmatic operations for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-auditor-lead"
+    role: "reliability-auditor-lead"
+    task: "Act as the lead compliance for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-auditor-senior"
+    role: "reliability-auditor-senior"
+    task: "Act as the senior compliance for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-auditor-principal"
+    role: "reliability-auditor-principal"
+    task: "Act as the principal compliance for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-auditor-forensic"
+    role: "reliability-auditor-forensic"
+    task: "Act as the forensic compliance for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-auditor-pragmatic"
+    role: "reliability-auditor-pragmatic"
+    task: "Act as the pragmatic compliance for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-automator-lead"
+    role: "reliability-automator-lead"
+    task: "Act as the lead automation for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-automator-senior"
+    role: "reliability-automator-senior"
+    task: "Act as the senior automation for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-automator-principal"
+    role: "reliability-automator-principal"
+    task: "Act as the principal automation for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-automator-forensic"
+    role: "reliability-automator-forensic"
+    task: "Act as the forensic automation for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-automator-pragmatic"
+    role: "reliability-automator-pragmatic"
+    task: "Act as the pragmatic automation for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-documenter-lead"
+    role: "reliability-documenter-lead"
+    task: "Act as the lead documentation for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-documenter-senior"
+    role: "reliability-documenter-senior"
+    task: "Act as the senior documentation for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-documenter-principal"
+    role: "reliability-documenter-principal"
+    task: "Act as the principal documentation for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-documenter-forensic"
+    role: "reliability-documenter-forensic"
+    task: "Act as the forensic documentation for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "reliability-documenter-pragmatic"
+    role: "reliability-documenter-pragmatic"
+    task: "Act as the pragmatic documentation for site reliability: review error budgets using pagerduty, improve runbooks, and report availability."
+    expected_keywords:
+      - "error budgets"
+      - "runbooks"
+      - "chaos engineering"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports availability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

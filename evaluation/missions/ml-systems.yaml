@@ -1,0 +1,964 @@
+version: 1
+domain: ml-systems
+title: "ML Systems golden missions"
+missions:
+  - id: "ml-systems-architect-lead"
+    role: "ml-systems-architect-lead"
+    task: "Act as the lead general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-architect-senior"
+    role: "ml-systems-architect-senior"
+    task: "Act as the senior general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-architect-principal"
+    role: "ml-systems-architect-principal"
+    task: "Act as the principal general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-architect-forensic"
+    role: "ml-systems-architect-forensic"
+    task: "Act as the forensic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-architect-pragmatic"
+    role: "ml-systems-architect-pragmatic"
+    task: "Act as the pragmatic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-builder-lead"
+    role: "ml-systems-builder-lead"
+    task: "Act as the lead general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-builder-senior"
+    role: "ml-systems-builder-senior"
+    task: "Act as the senior general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-builder-principal"
+    role: "ml-systems-builder-principal"
+    task: "Act as the principal general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-builder-forensic"
+    role: "ml-systems-builder-forensic"
+    task: "Act as the forensic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-builder-pragmatic"
+    role: "ml-systems-builder-pragmatic"
+    task: "Act as the pragmatic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-reviewer-lead"
+    role: "ml-systems-reviewer-lead"
+    task: "Act as the lead general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-reviewer-senior"
+    role: "ml-systems-reviewer-senior"
+    task: "Act as the senior general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-reviewer-principal"
+    role: "ml-systems-reviewer-principal"
+    task: "Act as the principal general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-reviewer-forensic"
+    role: "ml-systems-reviewer-forensic"
+    task: "Act as the forensic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-reviewer-pragmatic"
+    role: "ml-systems-reviewer-pragmatic"
+    task: "Act as the pragmatic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-tester-lead"
+    role: "ml-systems-tester-lead"
+    task: "Act as the lead general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-tester-senior"
+    role: "ml-systems-tester-senior"
+    task: "Act as the senior general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-tester-principal"
+    role: "ml-systems-tester-principal"
+    task: "Act as the principal general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-tester-forensic"
+    role: "ml-systems-tester-forensic"
+    task: "Act as the forensic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-tester-pragmatic"
+    role: "ml-systems-tester-pragmatic"
+    task: "Act as the pragmatic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-debugger-lead"
+    role: "ml-systems-debugger-lead"
+    task: "Act as the lead general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-debugger-senior"
+    role: "ml-systems-debugger-senior"
+    task: "Act as the senior general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-debugger-principal"
+    role: "ml-systems-debugger-principal"
+    task: "Act as the principal general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-debugger-forensic"
+    role: "ml-systems-debugger-forensic"
+    task: "Act as the forensic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-debugger-pragmatic"
+    role: "ml-systems-debugger-pragmatic"
+    task: "Act as the pragmatic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-optimizer-lead"
+    role: "ml-systems-optimizer-lead"
+    task: "Act as the lead general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-optimizer-senior"
+    role: "ml-systems-optimizer-senior"
+    task: "Act as the senior general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-optimizer-principal"
+    role: "ml-systems-optimizer-principal"
+    task: "Act as the principal general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-optimizer-forensic"
+    role: "ml-systems-optimizer-forensic"
+    task: "Act as the forensic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-optimizer-pragmatic"
+    role: "ml-systems-optimizer-pragmatic"
+    task: "Act as the pragmatic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-hardener-lead"
+    role: "ml-systems-hardener-lead"
+    task: "Act as the lead general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-hardener-senior"
+    role: "ml-systems-hardener-senior"
+    task: "Act as the senior general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-hardener-principal"
+    role: "ml-systems-hardener-principal"
+    task: "Act as the principal general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-hardener-forensic"
+    role: "ml-systems-hardener-forensic"
+    task: "Act as the forensic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-hardener-pragmatic"
+    role: "ml-systems-hardener-pragmatic"
+    task: "Act as the pragmatic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-migrator-lead"
+    role: "ml-systems-migrator-lead"
+    task: "Act as the lead general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-migrator-senior"
+    role: "ml-systems-migrator-senior"
+    task: "Act as the senior general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-migrator-principal"
+    role: "ml-systems-migrator-principal"
+    task: "Act as the principal general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-migrator-forensic"
+    role: "ml-systems-migrator-forensic"
+    task: "Act as the forensic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-migrator-pragmatic"
+    role: "ml-systems-migrator-pragmatic"
+    task: "Act as the pragmatic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-operator-lead"
+    role: "ml-systems-operator-lead"
+    task: "Act as the lead general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-operator-senior"
+    role: "ml-systems-operator-senior"
+    task: "Act as the senior general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-operator-principal"
+    role: "ml-systems-operator-principal"
+    task: "Act as the principal general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-operator-forensic"
+    role: "ml-systems-operator-forensic"
+    task: "Act as the forensic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-operator-pragmatic"
+    role: "ml-systems-operator-pragmatic"
+    task: "Act as the pragmatic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-auditor-lead"
+    role: "ml-systems-auditor-lead"
+    task: "Act as the lead general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-auditor-senior"
+    role: "ml-systems-auditor-senior"
+    task: "Act as the senior general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-auditor-principal"
+    role: "ml-systems-auditor-principal"
+    task: "Act as the principal general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-auditor-forensic"
+    role: "ml-systems-auditor-forensic"
+    task: "Act as the forensic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-auditor-pragmatic"
+    role: "ml-systems-auditor-pragmatic"
+    task: "Act as the pragmatic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-automator-lead"
+    role: "ml-systems-automator-lead"
+    task: "Act as the lead general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-automator-senior"
+    role: "ml-systems-automator-senior"
+    task: "Act as the senior general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-automator-principal"
+    role: "ml-systems-automator-principal"
+    task: "Act as the principal general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-automator-forensic"
+    role: "ml-systems-automator-forensic"
+    task: "Act as the forensic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-automator-pragmatic"
+    role: "ml-systems-automator-pragmatic"
+    task: "Act as the pragmatic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-documenter-lead"
+    role: "ml-systems-documenter-lead"
+    task: "Act as the lead general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-documenter-senior"
+    role: "ml-systems-documenter-senior"
+    task: "Act as the senior general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-documenter-principal"
+    role: "ml-systems-documenter-principal"
+    task: "Act as the principal general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-documenter-forensic"
+    role: "ml-systems-documenter-forensic"
+    task: "Act as the forensic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "ml-systems-documenter-pragmatic"
+    role: "ml-systems-documenter-pragmatic"
+    task: "Act as the pragmatic general for ml systems: review feature stores using mlflow, improve model registry, and report AUC."
+    expected_keywords:
+      - "feature stores"
+      - "model registry"
+      - "drift"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports AUC explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
