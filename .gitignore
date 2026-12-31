@@ -83,3 +83,8 @@ vision-weights/
 # Operator browser download sandbox (opaque untrusted data; never commit).
 browser-downloads/
 **/nexus-backups/
+
+# ── Native defensive binaries (v0.5.0) ─────────────────────────────────────
+# Built artifacts from `sh native/build.sh`; never commit compiled output.
+native/bin/
+native/rust/nexus-sentinel/target/

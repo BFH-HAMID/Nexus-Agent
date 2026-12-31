@@ -35,6 +35,7 @@
 ## Table of Contents
 
 - [What is Nexus](#what-is-nexus)
+- [What's new in v0.5.0](#whats-new-in-v050--defensive-native-layer)
 - [What's new in v0.4.0](#whats-new-in-v040--advanced--advanced)
 - [Key Features](#key-features)
 - [Quick Start — 60 Seconds](#quick-start--60-seconds)
@@ -83,6 +84,24 @@
 Three API providers, one key each — and **no `.env` file**: paste keys once with
 `nexus keys set gemini\|deepseek\|openrouter`, they are stored in
 `~/.config/nexus/keys.json` (mode `600`, outside the repo).
+
+## What's new in v0.5.0 — Defensive native layer
+
+v0.5.0 adds read-only defensive checks written in **Nim** (`nexus guard`) and **Rust** (`nexus sentinel`). Full details: [`docs/v05-defensive-native.md`](docs/v05-defensive-native.md).
+
+```bash
+sh native/build.sh                     # optional: build native binaries (nim / cargo)
+nexus guard status                     # which engine is active
+nexus guard manifest . --out m.tsv     # integrity manifest (sha256)
+nexus guard verify . m.tsv             # detect modified / new / missing files
+nexus guard scan .                     # secret scanner; never prints the value
+nexus guard confine . ../etc/passwd    # path traversal + symlink escape guard
+nexus sentinel diff before.tsv after.tsv   # ransomware-style mass-change verdict
+```
+
+The Python reference in `nexus/guard/core.py` means `nexus guard` works without any compiler.
+
+---
 
 ## What's new in v0.4.0 — Advanced × Advanced
 

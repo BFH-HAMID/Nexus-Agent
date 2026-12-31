@@ -2781,6 +2781,8 @@ def build_parser() -> argparse.ArgumentParser:
     add_computer_parser(sub)
     from .security_assistant.cli import add_parser as add_security_parser
     add_security_parser(sub)
+    from .guard.cli import add_parser as add_guard_parser
+    add_guard_parser(sub)
     from .always_on import add_parser as add_service_parser
     add_service_parser(sub)
     from .jarvis.cli import add_parser as add_jarvis_parser
