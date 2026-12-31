@@ -1,0 +1,964 @@
+version: 1
+domain: bengali-ai
+title: "Bangla AI & Localization golden missions"
+missions:
+  - id: "bengali-ai-architect-lead"
+    role: "bengali-ai-architect-lead"
+    task: "Act as the lead general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-architect-senior"
+    role: "bengali-ai-architect-senior"
+    task: "Act as the senior general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-architect-principal"
+    role: "bengali-ai-architect-principal"
+    task: "Act as the principal general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-architect-forensic"
+    role: "bengali-ai-architect-forensic"
+    task: "Act as the forensic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-architect-pragmatic"
+    role: "bengali-ai-architect-pragmatic"
+    task: "Act as the pragmatic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-builder-lead"
+    role: "bengali-ai-builder-lead"
+    task: "Act as the lead general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-builder-senior"
+    role: "bengali-ai-builder-senior"
+    task: "Act as the senior general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-builder-principal"
+    role: "bengali-ai-builder-principal"
+    task: "Act as the principal general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-builder-forensic"
+    role: "bengali-ai-builder-forensic"
+    task: "Act as the forensic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-builder-pragmatic"
+    role: "bengali-ai-builder-pragmatic"
+    task: "Act as the pragmatic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-reviewer-lead"
+    role: "bengali-ai-reviewer-lead"
+    task: "Act as the lead general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-reviewer-senior"
+    role: "bengali-ai-reviewer-senior"
+    task: "Act as the senior general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-reviewer-principal"
+    role: "bengali-ai-reviewer-principal"
+    task: "Act as the principal general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-reviewer-forensic"
+    role: "bengali-ai-reviewer-forensic"
+    task: "Act as the forensic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-reviewer-pragmatic"
+    role: "bengali-ai-reviewer-pragmatic"
+    task: "Act as the pragmatic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-tester-lead"
+    role: "bengali-ai-tester-lead"
+    task: "Act as the lead general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-tester-senior"
+    role: "bengali-ai-tester-senior"
+    task: "Act as the senior general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-tester-principal"
+    role: "bengali-ai-tester-principal"
+    task: "Act as the principal general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-tester-forensic"
+    role: "bengali-ai-tester-forensic"
+    task: "Act as the forensic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-tester-pragmatic"
+    role: "bengali-ai-tester-pragmatic"
+    task: "Act as the pragmatic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-debugger-lead"
+    role: "bengali-ai-debugger-lead"
+    task: "Act as the lead general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-debugger-senior"
+    role: "bengali-ai-debugger-senior"
+    task: "Act as the senior general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-debugger-principal"
+    role: "bengali-ai-debugger-principal"
+    task: "Act as the principal general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-debugger-forensic"
+    role: "bengali-ai-debugger-forensic"
+    task: "Act as the forensic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-debugger-pragmatic"
+    role: "bengali-ai-debugger-pragmatic"
+    task: "Act as the pragmatic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-optimizer-lead"
+    role: "bengali-ai-optimizer-lead"
+    task: "Act as the lead general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-optimizer-senior"
+    role: "bengali-ai-optimizer-senior"
+    task: "Act as the senior general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-optimizer-principal"
+    role: "bengali-ai-optimizer-principal"
+    task: "Act as the principal general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-optimizer-forensic"
+    role: "bengali-ai-optimizer-forensic"
+    task: "Act as the forensic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-optimizer-pragmatic"
+    role: "bengali-ai-optimizer-pragmatic"
+    task: "Act as the pragmatic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-hardener-lead"
+    role: "bengali-ai-hardener-lead"
+    task: "Act as the lead general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-hardener-senior"
+    role: "bengali-ai-hardener-senior"
+    task: "Act as the senior general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-hardener-principal"
+    role: "bengali-ai-hardener-principal"
+    task: "Act as the principal general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-hardener-forensic"
+    role: "bengali-ai-hardener-forensic"
+    task: "Act as the forensic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-hardener-pragmatic"
+    role: "bengali-ai-hardener-pragmatic"
+    task: "Act as the pragmatic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-migrator-lead"
+    role: "bengali-ai-migrator-lead"
+    task: "Act as the lead general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-migrator-senior"
+    role: "bengali-ai-migrator-senior"
+    task: "Act as the senior general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-migrator-principal"
+    role: "bengali-ai-migrator-principal"
+    task: "Act as the principal general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-migrator-forensic"
+    role: "bengali-ai-migrator-forensic"
+    task: "Act as the forensic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-migrator-pragmatic"
+    role: "bengali-ai-migrator-pragmatic"
+    task: "Act as the pragmatic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-operator-lead"
+    role: "bengali-ai-operator-lead"
+    task: "Act as the lead general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-operator-senior"
+    role: "bengali-ai-operator-senior"
+    task: "Act as the senior general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-operator-principal"
+    role: "bengali-ai-operator-principal"
+    task: "Act as the principal general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-operator-forensic"
+    role: "bengali-ai-operator-forensic"
+    task: "Act as the forensic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-operator-pragmatic"
+    role: "bengali-ai-operator-pragmatic"
+    task: "Act as the pragmatic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-auditor-lead"
+    role: "bengali-ai-auditor-lead"
+    task: "Act as the lead general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-auditor-senior"
+    role: "bengali-ai-auditor-senior"
+    task: "Act as the senior general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-auditor-principal"
+    role: "bengali-ai-auditor-principal"
+    task: "Act as the principal general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-auditor-forensic"
+    role: "bengali-ai-auditor-forensic"
+    task: "Act as the forensic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-auditor-pragmatic"
+    role: "bengali-ai-auditor-pragmatic"
+    task: "Act as the pragmatic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-automator-lead"
+    role: "bengali-ai-automator-lead"
+    task: "Act as the lead general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-automator-senior"
+    role: "bengali-ai-automator-senior"
+    task: "Act as the senior general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-automator-principal"
+    role: "bengali-ai-automator-principal"
+    task: "Act as the principal general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-automator-forensic"
+    role: "bengali-ai-automator-forensic"
+    task: "Act as the forensic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-automator-pragmatic"
+    role: "bengali-ai-automator-pragmatic"
+    task: "Act as the pragmatic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-documenter-lead"
+    role: "bengali-ai-documenter-lead"
+    task: "Act as the lead general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-documenter-senior"
+    role: "bengali-ai-documenter-senior"
+    task: "Act as the senior general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-documenter-principal"
+    role: "bengali-ai-documenter-principal"
+    task: "Act as the principal general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-documenter-forensic"
+    role: "bengali-ai-documenter-forensic"
+    task: "Act as the forensic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "bengali-ai-documenter-pragmatic"
+    role: "bengali-ai-documenter-pragmatic"
+    task: "Act as the pragmatic general for bangla ai & localization: review Bangla NLP using transformers, improve tokenization, and report BLEU."
+    expected_keywords:
+      - "Bangla NLP"
+      - "tokenization"
+      - "transliteration"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports BLEU explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

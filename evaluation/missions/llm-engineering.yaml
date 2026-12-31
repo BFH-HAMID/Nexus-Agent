@@ -1,0 +1,964 @@
+version: 1
+domain: llm-engineering
+title: "LLM Engineering golden missions"
+missions:
+  - id: "llm-engineering-architect-lead"
+    role: "llm-engineering-architect-lead"
+    task: "Act as the lead general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-architect-senior"
+    role: "llm-engineering-architect-senior"
+    task: "Act as the senior general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-architect-principal"
+    role: "llm-engineering-architect-principal"
+    task: "Act as the principal general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-architect-forensic"
+    role: "llm-engineering-architect-forensic"
+    task: "Act as the forensic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-architect-pragmatic"
+    role: "llm-engineering-architect-pragmatic"
+    task: "Act as the pragmatic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-builder-lead"
+    role: "llm-engineering-builder-lead"
+    task: "Act as the lead general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-builder-senior"
+    role: "llm-engineering-builder-senior"
+    task: "Act as the senior general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-builder-principal"
+    role: "llm-engineering-builder-principal"
+    task: "Act as the principal general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-builder-forensic"
+    role: "llm-engineering-builder-forensic"
+    task: "Act as the forensic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-builder-pragmatic"
+    role: "llm-engineering-builder-pragmatic"
+    task: "Act as the pragmatic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-reviewer-lead"
+    role: "llm-engineering-reviewer-lead"
+    task: "Act as the lead general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-reviewer-senior"
+    role: "llm-engineering-reviewer-senior"
+    task: "Act as the senior general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-reviewer-principal"
+    role: "llm-engineering-reviewer-principal"
+    task: "Act as the principal general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-reviewer-forensic"
+    role: "llm-engineering-reviewer-forensic"
+    task: "Act as the forensic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-reviewer-pragmatic"
+    role: "llm-engineering-reviewer-pragmatic"
+    task: "Act as the pragmatic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-tester-lead"
+    role: "llm-engineering-tester-lead"
+    task: "Act as the lead general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-tester-senior"
+    role: "llm-engineering-tester-senior"
+    task: "Act as the senior general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-tester-principal"
+    role: "llm-engineering-tester-principal"
+    task: "Act as the principal general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-tester-forensic"
+    role: "llm-engineering-tester-forensic"
+    task: "Act as the forensic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-tester-pragmatic"
+    role: "llm-engineering-tester-pragmatic"
+    task: "Act as the pragmatic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-debugger-lead"
+    role: "llm-engineering-debugger-lead"
+    task: "Act as the lead general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-debugger-senior"
+    role: "llm-engineering-debugger-senior"
+    task: "Act as the senior general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-debugger-principal"
+    role: "llm-engineering-debugger-principal"
+    task: "Act as the principal general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-debugger-forensic"
+    role: "llm-engineering-debugger-forensic"
+    task: "Act as the forensic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-debugger-pragmatic"
+    role: "llm-engineering-debugger-pragmatic"
+    task: "Act as the pragmatic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-optimizer-lead"
+    role: "llm-engineering-optimizer-lead"
+    task: "Act as the lead general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-optimizer-senior"
+    role: "llm-engineering-optimizer-senior"
+    task: "Act as the senior general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-optimizer-principal"
+    role: "llm-engineering-optimizer-principal"
+    task: "Act as the principal general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-optimizer-forensic"
+    role: "llm-engineering-optimizer-forensic"
+    task: "Act as the forensic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-optimizer-pragmatic"
+    role: "llm-engineering-optimizer-pragmatic"
+    task: "Act as the pragmatic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-hardener-lead"
+    role: "llm-engineering-hardener-lead"
+    task: "Act as the lead general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-hardener-senior"
+    role: "llm-engineering-hardener-senior"
+    task: "Act as the senior general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-hardener-principal"
+    role: "llm-engineering-hardener-principal"
+    task: "Act as the principal general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-hardener-forensic"
+    role: "llm-engineering-hardener-forensic"
+    task: "Act as the forensic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-hardener-pragmatic"
+    role: "llm-engineering-hardener-pragmatic"
+    task: "Act as the pragmatic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-migrator-lead"
+    role: "llm-engineering-migrator-lead"
+    task: "Act as the lead general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-migrator-senior"
+    role: "llm-engineering-migrator-senior"
+    task: "Act as the senior general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-migrator-principal"
+    role: "llm-engineering-migrator-principal"
+    task: "Act as the principal general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-migrator-forensic"
+    role: "llm-engineering-migrator-forensic"
+    task: "Act as the forensic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-migrator-pragmatic"
+    role: "llm-engineering-migrator-pragmatic"
+    task: "Act as the pragmatic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-operator-lead"
+    role: "llm-engineering-operator-lead"
+    task: "Act as the lead general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-operator-senior"
+    role: "llm-engineering-operator-senior"
+    task: "Act as the senior general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-operator-principal"
+    role: "llm-engineering-operator-principal"
+    task: "Act as the principal general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-operator-forensic"
+    role: "llm-engineering-operator-forensic"
+    task: "Act as the forensic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-operator-pragmatic"
+    role: "llm-engineering-operator-pragmatic"
+    task: "Act as the pragmatic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-auditor-lead"
+    role: "llm-engineering-auditor-lead"
+    task: "Act as the lead general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-auditor-senior"
+    role: "llm-engineering-auditor-senior"
+    task: "Act as the senior general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-auditor-principal"
+    role: "llm-engineering-auditor-principal"
+    task: "Act as the principal general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-auditor-forensic"
+    role: "llm-engineering-auditor-forensic"
+    task: "Act as the forensic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-auditor-pragmatic"
+    role: "llm-engineering-auditor-pragmatic"
+    task: "Act as the pragmatic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-automator-lead"
+    role: "llm-engineering-automator-lead"
+    task: "Act as the lead general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-automator-senior"
+    role: "llm-engineering-automator-senior"
+    task: "Act as the senior general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-automator-principal"
+    role: "llm-engineering-automator-principal"
+    task: "Act as the principal general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-automator-forensic"
+    role: "llm-engineering-automator-forensic"
+    task: "Act as the forensic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-automator-pragmatic"
+    role: "llm-engineering-automator-pragmatic"
+    task: "Act as the pragmatic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-documenter-lead"
+    role: "llm-engineering-documenter-lead"
+    task: "Act as the lead general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-documenter-senior"
+    role: "llm-engineering-documenter-senior"
+    task: "Act as the senior general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-documenter-principal"
+    role: "llm-engineering-documenter-principal"
+    task: "Act as the principal general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-documenter-forensic"
+    role: "llm-engineering-documenter-forensic"
+    task: "Act as the forensic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "llm-engineering-documenter-pragmatic"
+    role: "llm-engineering-documenter-pragmatic"
+    task: "Act as the pragmatic general for llm engineering: review prompt design using langchain, improve RAG, and report task success."
+    expected_keywords:
+      - "prompt design"
+      - "RAG"
+      - "evaluation harness"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports task success explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

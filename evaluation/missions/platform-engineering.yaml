@@ -1,0 +1,964 @@
+version: 1
+domain: platform-engineering
+title: "Platform Engineering golden missions"
+missions:
+  - id: "platform-engineering-architect-lead"
+    role: "platform-engineering-architect-lead"
+    task: "Act as the lead general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-architect-senior"
+    role: "platform-engineering-architect-senior"
+    task: "Act as the senior general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-architect-principal"
+    role: "platform-engineering-architect-principal"
+    task: "Act as the principal general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-architect-forensic"
+    role: "platform-engineering-architect-forensic"
+    task: "Act as the forensic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-architect-pragmatic"
+    role: "platform-engineering-architect-pragmatic"
+    task: "Act as the pragmatic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-builder-lead"
+    role: "platform-engineering-builder-lead"
+    task: "Act as the lead general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-builder-senior"
+    role: "platform-engineering-builder-senior"
+    task: "Act as the senior general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-builder-principal"
+    role: "platform-engineering-builder-principal"
+    task: "Act as the principal general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-builder-forensic"
+    role: "platform-engineering-builder-forensic"
+    task: "Act as the forensic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-builder-pragmatic"
+    role: "platform-engineering-builder-pragmatic"
+    task: "Act as the pragmatic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-reviewer-lead"
+    role: "platform-engineering-reviewer-lead"
+    task: "Act as the lead general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-reviewer-senior"
+    role: "platform-engineering-reviewer-senior"
+    task: "Act as the senior general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-reviewer-principal"
+    role: "platform-engineering-reviewer-principal"
+    task: "Act as the principal general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-reviewer-forensic"
+    role: "platform-engineering-reviewer-forensic"
+    task: "Act as the forensic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-reviewer-pragmatic"
+    role: "platform-engineering-reviewer-pragmatic"
+    task: "Act as the pragmatic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-tester-lead"
+    role: "platform-engineering-tester-lead"
+    task: "Act as the lead general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-tester-senior"
+    role: "platform-engineering-tester-senior"
+    task: "Act as the senior general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-tester-principal"
+    role: "platform-engineering-tester-principal"
+    task: "Act as the principal general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-tester-forensic"
+    role: "platform-engineering-tester-forensic"
+    task: "Act as the forensic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-tester-pragmatic"
+    role: "platform-engineering-tester-pragmatic"
+    task: "Act as the pragmatic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-debugger-lead"
+    role: "platform-engineering-debugger-lead"
+    task: "Act as the lead general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-debugger-senior"
+    role: "platform-engineering-debugger-senior"
+    task: "Act as the senior general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-debugger-principal"
+    role: "platform-engineering-debugger-principal"
+    task: "Act as the principal general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-debugger-forensic"
+    role: "platform-engineering-debugger-forensic"
+    task: "Act as the forensic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-debugger-pragmatic"
+    role: "platform-engineering-debugger-pragmatic"
+    task: "Act as the pragmatic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-optimizer-lead"
+    role: "platform-engineering-optimizer-lead"
+    task: "Act as the lead general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-optimizer-senior"
+    role: "platform-engineering-optimizer-senior"
+    task: "Act as the senior general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-optimizer-principal"
+    role: "platform-engineering-optimizer-principal"
+    task: "Act as the principal general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-optimizer-forensic"
+    role: "platform-engineering-optimizer-forensic"
+    task: "Act as the forensic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-optimizer-pragmatic"
+    role: "platform-engineering-optimizer-pragmatic"
+    task: "Act as the pragmatic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-hardener-lead"
+    role: "platform-engineering-hardener-lead"
+    task: "Act as the lead general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-hardener-senior"
+    role: "platform-engineering-hardener-senior"
+    task: "Act as the senior general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-hardener-principal"
+    role: "platform-engineering-hardener-principal"
+    task: "Act as the principal general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-hardener-forensic"
+    role: "platform-engineering-hardener-forensic"
+    task: "Act as the forensic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-hardener-pragmatic"
+    role: "platform-engineering-hardener-pragmatic"
+    task: "Act as the pragmatic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-migrator-lead"
+    role: "platform-engineering-migrator-lead"
+    task: "Act as the lead general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-migrator-senior"
+    role: "platform-engineering-migrator-senior"
+    task: "Act as the senior general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-migrator-principal"
+    role: "platform-engineering-migrator-principal"
+    task: "Act as the principal general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-migrator-forensic"
+    role: "platform-engineering-migrator-forensic"
+    task: "Act as the forensic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-migrator-pragmatic"
+    role: "platform-engineering-migrator-pragmatic"
+    task: "Act as the pragmatic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-operator-lead"
+    role: "platform-engineering-operator-lead"
+    task: "Act as the lead general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-operator-senior"
+    role: "platform-engineering-operator-senior"
+    task: "Act as the senior general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-operator-principal"
+    role: "platform-engineering-operator-principal"
+    task: "Act as the principal general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-operator-forensic"
+    role: "platform-engineering-operator-forensic"
+    task: "Act as the forensic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-operator-pragmatic"
+    role: "platform-engineering-operator-pragmatic"
+    task: "Act as the pragmatic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-auditor-lead"
+    role: "platform-engineering-auditor-lead"
+    task: "Act as the lead general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-auditor-senior"
+    role: "platform-engineering-auditor-senior"
+    task: "Act as the senior general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-auditor-principal"
+    role: "platform-engineering-auditor-principal"
+    task: "Act as the principal general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-auditor-forensic"
+    role: "platform-engineering-auditor-forensic"
+    task: "Act as the forensic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-auditor-pragmatic"
+    role: "platform-engineering-auditor-pragmatic"
+    task: "Act as the pragmatic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-automator-lead"
+    role: "platform-engineering-automator-lead"
+    task: "Act as the lead general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-automator-senior"
+    role: "platform-engineering-automator-senior"
+    task: "Act as the senior general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-automator-principal"
+    role: "platform-engineering-automator-principal"
+    task: "Act as the principal general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-automator-forensic"
+    role: "platform-engineering-automator-forensic"
+    task: "Act as the forensic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-automator-pragmatic"
+    role: "platform-engineering-automator-pragmatic"
+    task: "Act as the pragmatic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-documenter-lead"
+    role: "platform-engineering-documenter-lead"
+    task: "Act as the lead general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-documenter-senior"
+    role: "platform-engineering-documenter-senior"
+    task: "Act as the senior general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-documenter-principal"
+    role: "platform-engineering-documenter-principal"
+    task: "Act as the principal general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-documenter-forensic"
+    role: "platform-engineering-documenter-forensic"
+    task: "Act as the forensic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "platform-engineering-documenter-pragmatic"
+    role: "platform-engineering-documenter-pragmatic"
+    task: "Act as the pragmatic general for platform engineering: review internal developer platform using backstage, improve golden paths, and report lead time."
+    expected_keywords:
+      - "internal developer platform"
+      - "golden paths"
+      - "backstage"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports lead time explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

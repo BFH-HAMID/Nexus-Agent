@@ -1,0 +1,964 @@
+version: 1
+domain: api-design
+title: "API Design golden missions"
+missions:
+  - id: "api-design-architect-lead"
+    role: "api-design-architect-lead"
+    task: "Act as the lead general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-architect-senior"
+    role: "api-design-architect-senior"
+    task: "Act as the senior general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-architect-principal"
+    role: "api-design-architect-principal"
+    task: "Act as the principal general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-architect-forensic"
+    role: "api-design-architect-forensic"
+    task: "Act as the forensic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-architect-pragmatic"
+    role: "api-design-architect-pragmatic"
+    task: "Act as the pragmatic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-builder-lead"
+    role: "api-design-builder-lead"
+    task: "Act as the lead general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-builder-senior"
+    role: "api-design-builder-senior"
+    task: "Act as the senior general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-builder-principal"
+    role: "api-design-builder-principal"
+    task: "Act as the principal general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-builder-forensic"
+    role: "api-design-builder-forensic"
+    task: "Act as the forensic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-builder-pragmatic"
+    role: "api-design-builder-pragmatic"
+    task: "Act as the pragmatic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-reviewer-lead"
+    role: "api-design-reviewer-lead"
+    task: "Act as the lead general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-reviewer-senior"
+    role: "api-design-reviewer-senior"
+    task: "Act as the senior general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-reviewer-principal"
+    role: "api-design-reviewer-principal"
+    task: "Act as the principal general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-reviewer-forensic"
+    role: "api-design-reviewer-forensic"
+    task: "Act as the forensic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-reviewer-pragmatic"
+    role: "api-design-reviewer-pragmatic"
+    task: "Act as the pragmatic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-tester-lead"
+    role: "api-design-tester-lead"
+    task: "Act as the lead general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-tester-senior"
+    role: "api-design-tester-senior"
+    task: "Act as the senior general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-tester-principal"
+    role: "api-design-tester-principal"
+    task: "Act as the principal general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-tester-forensic"
+    role: "api-design-tester-forensic"
+    task: "Act as the forensic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-tester-pragmatic"
+    role: "api-design-tester-pragmatic"
+    task: "Act as the pragmatic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-debugger-lead"
+    role: "api-design-debugger-lead"
+    task: "Act as the lead general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-debugger-senior"
+    role: "api-design-debugger-senior"
+    task: "Act as the senior general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-debugger-principal"
+    role: "api-design-debugger-principal"
+    task: "Act as the principal general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-debugger-forensic"
+    role: "api-design-debugger-forensic"
+    task: "Act as the forensic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-debugger-pragmatic"
+    role: "api-design-debugger-pragmatic"
+    task: "Act as the pragmatic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-optimizer-lead"
+    role: "api-design-optimizer-lead"
+    task: "Act as the lead general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-optimizer-senior"
+    role: "api-design-optimizer-senior"
+    task: "Act as the senior general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-optimizer-principal"
+    role: "api-design-optimizer-principal"
+    task: "Act as the principal general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-optimizer-forensic"
+    role: "api-design-optimizer-forensic"
+    task: "Act as the forensic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-optimizer-pragmatic"
+    role: "api-design-optimizer-pragmatic"
+    task: "Act as the pragmatic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-hardener-lead"
+    role: "api-design-hardener-lead"
+    task: "Act as the lead general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-hardener-senior"
+    role: "api-design-hardener-senior"
+    task: "Act as the senior general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-hardener-principal"
+    role: "api-design-hardener-principal"
+    task: "Act as the principal general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-hardener-forensic"
+    role: "api-design-hardener-forensic"
+    task: "Act as the forensic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-hardener-pragmatic"
+    role: "api-design-hardener-pragmatic"
+    task: "Act as the pragmatic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-migrator-lead"
+    role: "api-design-migrator-lead"
+    task: "Act as the lead general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-migrator-senior"
+    role: "api-design-migrator-senior"
+    task: "Act as the senior general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-migrator-principal"
+    role: "api-design-migrator-principal"
+    task: "Act as the principal general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-migrator-forensic"
+    role: "api-design-migrator-forensic"
+    task: "Act as the forensic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-migrator-pragmatic"
+    role: "api-design-migrator-pragmatic"
+    task: "Act as the pragmatic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-operator-lead"
+    role: "api-design-operator-lead"
+    task: "Act as the lead general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-operator-senior"
+    role: "api-design-operator-senior"
+    task: "Act as the senior general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-operator-principal"
+    role: "api-design-operator-principal"
+    task: "Act as the principal general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-operator-forensic"
+    role: "api-design-operator-forensic"
+    task: "Act as the forensic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-operator-pragmatic"
+    role: "api-design-operator-pragmatic"
+    task: "Act as the pragmatic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-auditor-lead"
+    role: "api-design-auditor-lead"
+    task: "Act as the lead general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-auditor-senior"
+    role: "api-design-auditor-senior"
+    task: "Act as the senior general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-auditor-principal"
+    role: "api-design-auditor-principal"
+    task: "Act as the principal general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-auditor-forensic"
+    role: "api-design-auditor-forensic"
+    task: "Act as the forensic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-auditor-pragmatic"
+    role: "api-design-auditor-pragmatic"
+    task: "Act as the pragmatic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-automator-lead"
+    role: "api-design-automator-lead"
+    task: "Act as the lead general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-automator-senior"
+    role: "api-design-automator-senior"
+    task: "Act as the senior general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-automator-principal"
+    role: "api-design-automator-principal"
+    task: "Act as the principal general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-automator-forensic"
+    role: "api-design-automator-forensic"
+    task: "Act as the forensic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-automator-pragmatic"
+    role: "api-design-automator-pragmatic"
+    task: "Act as the pragmatic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-documenter-lead"
+    role: "api-design-documenter-lead"
+    task: "Act as the lead general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-documenter-senior"
+    role: "api-design-documenter-senior"
+    task: "Act as the senior general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-documenter-principal"
+    role: "api-design-documenter-principal"
+    task: "Act as the principal general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-documenter-forensic"
+    role: "api-design-documenter-forensic"
+    task: "Act as the forensic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "api-design-documenter-pragmatic"
+    role: "api-design-documenter-pragmatic"
+    task: "Act as the pragmatic general for api design: review REST using openapi, improve GraphQL, and report contract stability."
+    expected_keywords:
+      - "REST"
+      - "GraphQL"
+      - "idempotency keys"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports contract stability explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

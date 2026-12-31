@@ -1,0 +1,964 @@
+version: 1
+domain: observability
+title: "Observability Engineering golden missions"
+missions:
+  - id: "observability-architect-lead"
+    role: "observability-architect-lead"
+    task: "Act as the lead architecture for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-architect-senior"
+    role: "observability-architect-senior"
+    task: "Act as the senior architecture for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-architect-principal"
+    role: "observability-architect-principal"
+    task: "Act as the principal architecture for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-architect-forensic"
+    role: "observability-architect-forensic"
+    task: "Act as the forensic architecture for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-architect-pragmatic"
+    role: "observability-architect-pragmatic"
+    task: "Act as the pragmatic architecture for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-builder-lead"
+    role: "observability-builder-lead"
+    task: "Act as the lead implementation for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-builder-senior"
+    role: "observability-builder-senior"
+    task: "Act as the senior implementation for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-builder-principal"
+    role: "observability-builder-principal"
+    task: "Act as the principal implementation for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-builder-forensic"
+    role: "observability-builder-forensic"
+    task: "Act as the forensic implementation for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-builder-pragmatic"
+    role: "observability-builder-pragmatic"
+    task: "Act as the pragmatic implementation for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-reviewer-lead"
+    role: "observability-reviewer-lead"
+    task: "Act as the lead review for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-reviewer-senior"
+    role: "observability-reviewer-senior"
+    task: "Act as the senior review for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-reviewer-principal"
+    role: "observability-reviewer-principal"
+    task: "Act as the principal review for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-reviewer-forensic"
+    role: "observability-reviewer-forensic"
+    task: "Act as the forensic review for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-reviewer-pragmatic"
+    role: "observability-reviewer-pragmatic"
+    task: "Act as the pragmatic review for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-tester-lead"
+    role: "observability-tester-lead"
+    task: "Act as the lead test for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-tester-senior"
+    role: "observability-tester-senior"
+    task: "Act as the senior test for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-tester-principal"
+    role: "observability-tester-principal"
+    task: "Act as the principal test for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-tester-forensic"
+    role: "observability-tester-forensic"
+    task: "Act as the forensic test for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-tester-pragmatic"
+    role: "observability-tester-pragmatic"
+    task: "Act as the pragmatic test for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-debugger-lead"
+    role: "observability-debugger-lead"
+    task: "Act as the lead diagnostics for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-debugger-senior"
+    role: "observability-debugger-senior"
+    task: "Act as the senior diagnostics for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-debugger-principal"
+    role: "observability-debugger-principal"
+    task: "Act as the principal diagnostics for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-debugger-forensic"
+    role: "observability-debugger-forensic"
+    task: "Act as the forensic diagnostics for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-debugger-pragmatic"
+    role: "observability-debugger-pragmatic"
+    task: "Act as the pragmatic diagnostics for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-optimizer-lead"
+    role: "observability-optimizer-lead"
+    task: "Act as the lead performance for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-optimizer-senior"
+    role: "observability-optimizer-senior"
+    task: "Act as the senior performance for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-optimizer-principal"
+    role: "observability-optimizer-principal"
+    task: "Act as the principal performance for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-optimizer-forensic"
+    role: "observability-optimizer-forensic"
+    task: "Act as the forensic performance for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-optimizer-pragmatic"
+    role: "observability-optimizer-pragmatic"
+    task: "Act as the pragmatic performance for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-hardener-lead"
+    role: "observability-hardener-lead"
+    task: "Act as the lead hardening for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-hardener-senior"
+    role: "observability-hardener-senior"
+    task: "Act as the senior hardening for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-hardener-principal"
+    role: "observability-hardener-principal"
+    task: "Act as the principal hardening for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-hardener-forensic"
+    role: "observability-hardener-forensic"
+    task: "Act as the forensic hardening for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-hardener-pragmatic"
+    role: "observability-hardener-pragmatic"
+    task: "Act as the pragmatic hardening for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-migrator-lead"
+    role: "observability-migrator-lead"
+    task: "Act as the lead migration for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-migrator-senior"
+    role: "observability-migrator-senior"
+    task: "Act as the senior migration for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-migrator-principal"
+    role: "observability-migrator-principal"
+    task: "Act as the principal migration for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-migrator-forensic"
+    role: "observability-migrator-forensic"
+    task: "Act as the forensic migration for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-migrator-pragmatic"
+    role: "observability-migrator-pragmatic"
+    task: "Act as the pragmatic migration for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-operator-lead"
+    role: "observability-operator-lead"
+    task: "Act as the lead operations for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-operator-senior"
+    role: "observability-operator-senior"
+    task: "Act as the senior operations for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-operator-principal"
+    role: "observability-operator-principal"
+    task: "Act as the principal operations for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-operator-forensic"
+    role: "observability-operator-forensic"
+    task: "Act as the forensic operations for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-operator-pragmatic"
+    role: "observability-operator-pragmatic"
+    task: "Act as the pragmatic operations for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-auditor-lead"
+    role: "observability-auditor-lead"
+    task: "Act as the lead compliance for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-auditor-senior"
+    role: "observability-auditor-senior"
+    task: "Act as the senior compliance for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-auditor-principal"
+    role: "observability-auditor-principal"
+    task: "Act as the principal compliance for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-auditor-forensic"
+    role: "observability-auditor-forensic"
+    task: "Act as the forensic compliance for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-auditor-pragmatic"
+    role: "observability-auditor-pragmatic"
+    task: "Act as the pragmatic compliance for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-automator-lead"
+    role: "observability-automator-lead"
+    task: "Act as the lead automation for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-automator-senior"
+    role: "observability-automator-senior"
+    task: "Act as the senior automation for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-automator-principal"
+    role: "observability-automator-principal"
+    task: "Act as the principal automation for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-automator-forensic"
+    role: "observability-automator-forensic"
+    task: "Act as the forensic automation for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-automator-pragmatic"
+    role: "observability-automator-pragmatic"
+    task: "Act as the pragmatic automation for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-documenter-lead"
+    role: "observability-documenter-lead"
+    task: "Act as the lead documentation for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-documenter-senior"
+    role: "observability-documenter-senior"
+    task: "Act as the senior documentation for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-documenter-principal"
+    role: "observability-documenter-principal"
+    task: "Act as the principal documentation for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-documenter-forensic"
+    role: "observability-documenter-forensic"
+    task: "Act as the forensic documentation for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "observability-documenter-pragmatic"
+    role: "observability-documenter-pragmatic"
+    task: "Act as the pragmatic documentation for observability engineering: review traces using opentelemetry, improve metrics, and report MTTD."
+    expected_keywords:
+      - "traces"
+      - "metrics"
+      - "structured logs"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports MTTD explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

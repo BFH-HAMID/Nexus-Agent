@@ -1,0 +1,964 @@
+version: 1
+domain: agent-safety
+title: "Agent Safety golden missions"
+missions:
+  - id: "agent-safety-architect-lead"
+    role: "agent-safety-architect-lead"
+    task: "Act as the lead general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-architect-senior"
+    role: "agent-safety-architect-senior"
+    task: "Act as the senior general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-architect-principal"
+    role: "agent-safety-architect-principal"
+    task: "Act as the principal general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-architect-forensic"
+    role: "agent-safety-architect-forensic"
+    task: "Act as the forensic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-architect-pragmatic"
+    role: "agent-safety-architect-pragmatic"
+    task: "Act as the pragmatic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-builder-lead"
+    role: "agent-safety-builder-lead"
+    task: "Act as the lead general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-builder-senior"
+    role: "agent-safety-builder-senior"
+    task: "Act as the senior general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-builder-principal"
+    role: "agent-safety-builder-principal"
+    task: "Act as the principal general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-builder-forensic"
+    role: "agent-safety-builder-forensic"
+    task: "Act as the forensic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-builder-pragmatic"
+    role: "agent-safety-builder-pragmatic"
+    task: "Act as the pragmatic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-reviewer-lead"
+    role: "agent-safety-reviewer-lead"
+    task: "Act as the lead general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-reviewer-senior"
+    role: "agent-safety-reviewer-senior"
+    task: "Act as the senior general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-reviewer-principal"
+    role: "agent-safety-reviewer-principal"
+    task: "Act as the principal general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-reviewer-forensic"
+    role: "agent-safety-reviewer-forensic"
+    task: "Act as the forensic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-reviewer-pragmatic"
+    role: "agent-safety-reviewer-pragmatic"
+    task: "Act as the pragmatic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-tester-lead"
+    role: "agent-safety-tester-lead"
+    task: "Act as the lead general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-tester-senior"
+    role: "agent-safety-tester-senior"
+    task: "Act as the senior general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-tester-principal"
+    role: "agent-safety-tester-principal"
+    task: "Act as the principal general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-tester-forensic"
+    role: "agent-safety-tester-forensic"
+    task: "Act as the forensic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-tester-pragmatic"
+    role: "agent-safety-tester-pragmatic"
+    task: "Act as the pragmatic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-debugger-lead"
+    role: "agent-safety-debugger-lead"
+    task: "Act as the lead general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-debugger-senior"
+    role: "agent-safety-debugger-senior"
+    task: "Act as the senior general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-debugger-principal"
+    role: "agent-safety-debugger-principal"
+    task: "Act as the principal general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-debugger-forensic"
+    role: "agent-safety-debugger-forensic"
+    task: "Act as the forensic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-debugger-pragmatic"
+    role: "agent-safety-debugger-pragmatic"
+    task: "Act as the pragmatic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-optimizer-lead"
+    role: "agent-safety-optimizer-lead"
+    task: "Act as the lead general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-optimizer-senior"
+    role: "agent-safety-optimizer-senior"
+    task: "Act as the senior general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-optimizer-principal"
+    role: "agent-safety-optimizer-principal"
+    task: "Act as the principal general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-optimizer-forensic"
+    role: "agent-safety-optimizer-forensic"
+    task: "Act as the forensic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-optimizer-pragmatic"
+    role: "agent-safety-optimizer-pragmatic"
+    task: "Act as the pragmatic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-hardener-lead"
+    role: "agent-safety-hardener-lead"
+    task: "Act as the lead general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-hardener-senior"
+    role: "agent-safety-hardener-senior"
+    task: "Act as the senior general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-hardener-principal"
+    role: "agent-safety-hardener-principal"
+    task: "Act as the principal general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-hardener-forensic"
+    role: "agent-safety-hardener-forensic"
+    task: "Act as the forensic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-hardener-pragmatic"
+    role: "agent-safety-hardener-pragmatic"
+    task: "Act as the pragmatic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-migrator-lead"
+    role: "agent-safety-migrator-lead"
+    task: "Act as the lead general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-migrator-senior"
+    role: "agent-safety-migrator-senior"
+    task: "Act as the senior general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-migrator-principal"
+    role: "agent-safety-migrator-principal"
+    task: "Act as the principal general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-migrator-forensic"
+    role: "agent-safety-migrator-forensic"
+    task: "Act as the forensic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-migrator-pragmatic"
+    role: "agent-safety-migrator-pragmatic"
+    task: "Act as the pragmatic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-operator-lead"
+    role: "agent-safety-operator-lead"
+    task: "Act as the lead general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-operator-senior"
+    role: "agent-safety-operator-senior"
+    task: "Act as the senior general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-operator-principal"
+    role: "agent-safety-operator-principal"
+    task: "Act as the principal general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-operator-forensic"
+    role: "agent-safety-operator-forensic"
+    task: "Act as the forensic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-operator-pragmatic"
+    role: "agent-safety-operator-pragmatic"
+    task: "Act as the pragmatic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-auditor-lead"
+    role: "agent-safety-auditor-lead"
+    task: "Act as the lead general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-auditor-senior"
+    role: "agent-safety-auditor-senior"
+    task: "Act as the senior general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-auditor-principal"
+    role: "agent-safety-auditor-principal"
+    task: "Act as the principal general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-auditor-forensic"
+    role: "agent-safety-auditor-forensic"
+    task: "Act as the forensic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-auditor-pragmatic"
+    role: "agent-safety-auditor-pragmatic"
+    task: "Act as the pragmatic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-automator-lead"
+    role: "agent-safety-automator-lead"
+    task: "Act as the lead general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-automator-senior"
+    role: "agent-safety-automator-senior"
+    task: "Act as the senior general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-automator-principal"
+    role: "agent-safety-automator-principal"
+    task: "Act as the principal general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-automator-forensic"
+    role: "agent-safety-automator-forensic"
+    task: "Act as the forensic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-automator-pragmatic"
+    role: "agent-safety-automator-pragmatic"
+    task: "Act as the pragmatic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-documenter-lead"
+    role: "agent-safety-documenter-lead"
+    task: "Act as the lead general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-documenter-senior"
+    role: "agent-safety-documenter-senior"
+    task: "Act as the senior general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-documenter-principal"
+    role: "agent-safety-documenter-principal"
+    task: "Act as the principal general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-documenter-forensic"
+    role: "agent-safety-documenter-forensic"
+    task: "Act as the forensic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "agent-safety-documenter-pragmatic"
+    role: "agent-safety-documenter-pragmatic"
+    task: "Act as the pragmatic general for agent safety: review prompt injection using seccomp, improve sandboxing, and report escape rate."
+    expected_keywords:
+      - "prompt injection"
+      - "sandboxing"
+      - "capability tokens"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports escape rate explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

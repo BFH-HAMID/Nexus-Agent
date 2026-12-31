@@ -1,0 +1,964 @@
+version: 1
+domain: finance-ops
+title: "FinTech & Finance Ops golden missions"
+missions:
+  - id: "finance-ops-architect-lead"
+    role: "finance-ops-architect-lead"
+    task: "Act as the lead general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-architect-senior"
+    role: "finance-ops-architect-senior"
+    task: "Act as the senior general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-architect-principal"
+    role: "finance-ops-architect-principal"
+    task: "Act as the principal general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-architect-forensic"
+    role: "finance-ops-architect-forensic"
+    task: "Act as the forensic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-architect-pragmatic"
+    role: "finance-ops-architect-pragmatic"
+    task: "Act as the pragmatic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-builder-lead"
+    role: "finance-ops-builder-lead"
+    task: "Act as the lead general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-builder-senior"
+    role: "finance-ops-builder-senior"
+    task: "Act as the senior general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-builder-principal"
+    role: "finance-ops-builder-principal"
+    task: "Act as the principal general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-builder-forensic"
+    role: "finance-ops-builder-forensic"
+    task: "Act as the forensic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-builder-pragmatic"
+    role: "finance-ops-builder-pragmatic"
+    task: "Act as the pragmatic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-reviewer-lead"
+    role: "finance-ops-reviewer-lead"
+    task: "Act as the lead general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-reviewer-senior"
+    role: "finance-ops-reviewer-senior"
+    task: "Act as the senior general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-reviewer-principal"
+    role: "finance-ops-reviewer-principal"
+    task: "Act as the principal general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-reviewer-forensic"
+    role: "finance-ops-reviewer-forensic"
+    task: "Act as the forensic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-reviewer-pragmatic"
+    role: "finance-ops-reviewer-pragmatic"
+    task: "Act as the pragmatic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-tester-lead"
+    role: "finance-ops-tester-lead"
+    task: "Act as the lead general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-tester-senior"
+    role: "finance-ops-tester-senior"
+    task: "Act as the senior general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-tester-principal"
+    role: "finance-ops-tester-principal"
+    task: "Act as the principal general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-tester-forensic"
+    role: "finance-ops-tester-forensic"
+    task: "Act as the forensic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-tester-pragmatic"
+    role: "finance-ops-tester-pragmatic"
+    task: "Act as the pragmatic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-debugger-lead"
+    role: "finance-ops-debugger-lead"
+    task: "Act as the lead general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-debugger-senior"
+    role: "finance-ops-debugger-senior"
+    task: "Act as the senior general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-debugger-principal"
+    role: "finance-ops-debugger-principal"
+    task: "Act as the principal general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-debugger-forensic"
+    role: "finance-ops-debugger-forensic"
+    task: "Act as the forensic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-debugger-pragmatic"
+    role: "finance-ops-debugger-pragmatic"
+    task: "Act as the pragmatic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-optimizer-lead"
+    role: "finance-ops-optimizer-lead"
+    task: "Act as the lead general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-optimizer-senior"
+    role: "finance-ops-optimizer-senior"
+    task: "Act as the senior general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-optimizer-principal"
+    role: "finance-ops-optimizer-principal"
+    task: "Act as the principal general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-optimizer-forensic"
+    role: "finance-ops-optimizer-forensic"
+    task: "Act as the forensic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-optimizer-pragmatic"
+    role: "finance-ops-optimizer-pragmatic"
+    task: "Act as the pragmatic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-hardener-lead"
+    role: "finance-ops-hardener-lead"
+    task: "Act as the lead general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-hardener-senior"
+    role: "finance-ops-hardener-senior"
+    task: "Act as the senior general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-hardener-principal"
+    role: "finance-ops-hardener-principal"
+    task: "Act as the principal general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-hardener-forensic"
+    role: "finance-ops-hardener-forensic"
+    task: "Act as the forensic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-hardener-pragmatic"
+    role: "finance-ops-hardener-pragmatic"
+    task: "Act as the pragmatic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-migrator-lead"
+    role: "finance-ops-migrator-lead"
+    task: "Act as the lead general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-migrator-senior"
+    role: "finance-ops-migrator-senior"
+    task: "Act as the senior general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-migrator-principal"
+    role: "finance-ops-migrator-principal"
+    task: "Act as the principal general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-migrator-forensic"
+    role: "finance-ops-migrator-forensic"
+    task: "Act as the forensic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-migrator-pragmatic"
+    role: "finance-ops-migrator-pragmatic"
+    task: "Act as the pragmatic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-operator-lead"
+    role: "finance-ops-operator-lead"
+    task: "Act as the lead general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-operator-senior"
+    role: "finance-ops-operator-senior"
+    task: "Act as the senior general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-operator-principal"
+    role: "finance-ops-operator-principal"
+    task: "Act as the principal general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-operator-forensic"
+    role: "finance-ops-operator-forensic"
+    task: "Act as the forensic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-operator-pragmatic"
+    role: "finance-ops-operator-pragmatic"
+    task: "Act as the pragmatic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-auditor-lead"
+    role: "finance-ops-auditor-lead"
+    task: "Act as the lead general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-auditor-senior"
+    role: "finance-ops-auditor-senior"
+    task: "Act as the senior general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-auditor-principal"
+    role: "finance-ops-auditor-principal"
+    task: "Act as the principal general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-auditor-forensic"
+    role: "finance-ops-auditor-forensic"
+    task: "Act as the forensic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-auditor-pragmatic"
+    role: "finance-ops-auditor-pragmatic"
+    task: "Act as the pragmatic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-automator-lead"
+    role: "finance-ops-automator-lead"
+    task: "Act as the lead general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-automator-senior"
+    role: "finance-ops-automator-senior"
+    task: "Act as the senior general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-automator-principal"
+    role: "finance-ops-automator-principal"
+    task: "Act as the principal general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-automator-forensic"
+    role: "finance-ops-automator-forensic"
+    task: "Act as the forensic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-automator-pragmatic"
+    role: "finance-ops-automator-pragmatic"
+    task: "Act as the pragmatic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-documenter-lead"
+    role: "finance-ops-documenter-lead"
+    task: "Act as the lead general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-documenter-senior"
+    role: "finance-ops-documenter-senior"
+    task: "Act as the senior general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-documenter-principal"
+    role: "finance-ops-documenter-principal"
+    task: "Act as the principal general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-documenter-forensic"
+    role: "finance-ops-documenter-forensic"
+    task: "Act as the forensic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "finance-ops-documenter-pragmatic"
+    role: "finance-ops-documenter-pragmatic"
+    task: "Act as the pragmatic general for fintech & finance ops: review ledgers using python, improve double entry, and report reconciliation delta."
+    expected_keywords:
+      - "ledgers"
+      - "double entry"
+      - "reconciliation"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports reconciliation delta explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

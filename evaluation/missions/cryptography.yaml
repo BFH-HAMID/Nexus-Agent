@@ -1,0 +1,964 @@
+version: 1
+domain: cryptography
+title: "Cryptographic Engineering golden missions"
+missions:
+  - id: "cryptography-architect-lead"
+    role: "cryptography-architect-lead"
+    task: "Act as the lead architecture for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-architect-senior"
+    role: "cryptography-architect-senior"
+    task: "Act as the senior architecture for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-architect-principal"
+    role: "cryptography-architect-principal"
+    task: "Act as the principal architecture for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-architect-forensic"
+    role: "cryptography-architect-forensic"
+    task: "Act as the forensic architecture for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-architect-pragmatic"
+    role: "cryptography-architect-pragmatic"
+    task: "Act as the pragmatic architecture for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-builder-lead"
+    role: "cryptography-builder-lead"
+    task: "Act as the lead implementation for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-builder-senior"
+    role: "cryptography-builder-senior"
+    task: "Act as the senior implementation for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-builder-principal"
+    role: "cryptography-builder-principal"
+    task: "Act as the principal implementation for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-builder-forensic"
+    role: "cryptography-builder-forensic"
+    task: "Act as the forensic implementation for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-builder-pragmatic"
+    role: "cryptography-builder-pragmatic"
+    task: "Act as the pragmatic implementation for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-reviewer-lead"
+    role: "cryptography-reviewer-lead"
+    task: "Act as the lead review for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-reviewer-senior"
+    role: "cryptography-reviewer-senior"
+    task: "Act as the senior review for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-reviewer-principal"
+    role: "cryptography-reviewer-principal"
+    task: "Act as the principal review for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-reviewer-forensic"
+    role: "cryptography-reviewer-forensic"
+    task: "Act as the forensic review for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-reviewer-pragmatic"
+    role: "cryptography-reviewer-pragmatic"
+    task: "Act as the pragmatic review for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-tester-lead"
+    role: "cryptography-tester-lead"
+    task: "Act as the lead test for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-tester-senior"
+    role: "cryptography-tester-senior"
+    task: "Act as the senior test for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-tester-principal"
+    role: "cryptography-tester-principal"
+    task: "Act as the principal test for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-tester-forensic"
+    role: "cryptography-tester-forensic"
+    task: "Act as the forensic test for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-tester-pragmatic"
+    role: "cryptography-tester-pragmatic"
+    task: "Act as the pragmatic test for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-debugger-lead"
+    role: "cryptography-debugger-lead"
+    task: "Act as the lead diagnostics for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-debugger-senior"
+    role: "cryptography-debugger-senior"
+    task: "Act as the senior diagnostics for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-debugger-principal"
+    role: "cryptography-debugger-principal"
+    task: "Act as the principal diagnostics for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-debugger-forensic"
+    role: "cryptography-debugger-forensic"
+    task: "Act as the forensic diagnostics for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-debugger-pragmatic"
+    role: "cryptography-debugger-pragmatic"
+    task: "Act as the pragmatic diagnostics for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-optimizer-lead"
+    role: "cryptography-optimizer-lead"
+    task: "Act as the lead performance for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-optimizer-senior"
+    role: "cryptography-optimizer-senior"
+    task: "Act as the senior performance for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-optimizer-principal"
+    role: "cryptography-optimizer-principal"
+    task: "Act as the principal performance for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-optimizer-forensic"
+    role: "cryptography-optimizer-forensic"
+    task: "Act as the forensic performance for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-optimizer-pragmatic"
+    role: "cryptography-optimizer-pragmatic"
+    task: "Act as the pragmatic performance for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-hardener-lead"
+    role: "cryptography-hardener-lead"
+    task: "Act as the lead hardening for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-hardener-senior"
+    role: "cryptography-hardener-senior"
+    task: "Act as the senior hardening for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-hardener-principal"
+    role: "cryptography-hardener-principal"
+    task: "Act as the principal hardening for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-hardener-forensic"
+    role: "cryptography-hardener-forensic"
+    task: "Act as the forensic hardening for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-hardener-pragmatic"
+    role: "cryptography-hardener-pragmatic"
+    task: "Act as the pragmatic hardening for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-migrator-lead"
+    role: "cryptography-migrator-lead"
+    task: "Act as the lead migration for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-migrator-senior"
+    role: "cryptography-migrator-senior"
+    task: "Act as the senior migration for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-migrator-principal"
+    role: "cryptography-migrator-principal"
+    task: "Act as the principal migration for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-migrator-forensic"
+    role: "cryptography-migrator-forensic"
+    task: "Act as the forensic migration for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-migrator-pragmatic"
+    role: "cryptography-migrator-pragmatic"
+    task: "Act as the pragmatic migration for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-operator-lead"
+    role: "cryptography-operator-lead"
+    task: "Act as the lead operations for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-operator-senior"
+    role: "cryptography-operator-senior"
+    task: "Act as the senior operations for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-operator-principal"
+    role: "cryptography-operator-principal"
+    task: "Act as the principal operations for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-operator-forensic"
+    role: "cryptography-operator-forensic"
+    task: "Act as the forensic operations for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-operator-pragmatic"
+    role: "cryptography-operator-pragmatic"
+    task: "Act as the pragmatic operations for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-auditor-lead"
+    role: "cryptography-auditor-lead"
+    task: "Act as the lead compliance for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-auditor-senior"
+    role: "cryptography-auditor-senior"
+    task: "Act as the senior compliance for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-auditor-principal"
+    role: "cryptography-auditor-principal"
+    task: "Act as the principal compliance for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-auditor-forensic"
+    role: "cryptography-auditor-forensic"
+    task: "Act as the forensic compliance for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-auditor-pragmatic"
+    role: "cryptography-auditor-pragmatic"
+    task: "Act as the pragmatic compliance for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-automator-lead"
+    role: "cryptography-automator-lead"
+    task: "Act as the lead automation for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-automator-senior"
+    role: "cryptography-automator-senior"
+    task: "Act as the senior automation for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-automator-principal"
+    role: "cryptography-automator-principal"
+    task: "Act as the principal automation for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-automator-forensic"
+    role: "cryptography-automator-forensic"
+    task: "Act as the forensic automation for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-automator-pragmatic"
+    role: "cryptography-automator-pragmatic"
+    task: "Act as the pragmatic automation for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-documenter-lead"
+    role: "cryptography-documenter-lead"
+    task: "Act as the lead documentation for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-documenter-senior"
+    role: "cryptography-documenter-senior"
+    task: "Act as the senior documentation for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-documenter-principal"
+    role: "cryptography-documenter-principal"
+    task: "Act as the principal documentation for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-documenter-forensic"
+    role: "cryptography-documenter-forensic"
+    task: "Act as the forensic documentation for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cryptography-documenter-pragmatic"
+    role: "cryptography-documenter-pragmatic"
+    task: "Act as the pragmatic documentation for cryptographic engineering: review key rotation using openssl, improve AEAD, and report key age."
+    expected_keywords:
+      - "key rotation"
+      - "AEAD"
+      - "TLS"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports key age explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

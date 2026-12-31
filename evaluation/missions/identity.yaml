@@ -1,0 +1,964 @@
+version: 1
+domain: identity
+title: "Identity & Access golden missions"
+missions:
+  - id: "identity-architect-lead"
+    role: "identity-architect-lead"
+    task: "Act as the lead architecture for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-architect-senior"
+    role: "identity-architect-senior"
+    task: "Act as the senior architecture for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-architect-principal"
+    role: "identity-architect-principal"
+    task: "Act as the principal architecture for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-architect-forensic"
+    role: "identity-architect-forensic"
+    task: "Act as the forensic architecture for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-architect-pragmatic"
+    role: "identity-architect-pragmatic"
+    task: "Act as the pragmatic architecture for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-builder-lead"
+    role: "identity-builder-lead"
+    task: "Act as the lead implementation for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-builder-senior"
+    role: "identity-builder-senior"
+    task: "Act as the senior implementation for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-builder-principal"
+    role: "identity-builder-principal"
+    task: "Act as the principal implementation for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-builder-forensic"
+    role: "identity-builder-forensic"
+    task: "Act as the forensic implementation for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-builder-pragmatic"
+    role: "identity-builder-pragmatic"
+    task: "Act as the pragmatic implementation for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-reviewer-lead"
+    role: "identity-reviewer-lead"
+    task: "Act as the lead review for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-reviewer-senior"
+    role: "identity-reviewer-senior"
+    task: "Act as the senior review for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-reviewer-principal"
+    role: "identity-reviewer-principal"
+    task: "Act as the principal review for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-reviewer-forensic"
+    role: "identity-reviewer-forensic"
+    task: "Act as the forensic review for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-reviewer-pragmatic"
+    role: "identity-reviewer-pragmatic"
+    task: "Act as the pragmatic review for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-tester-lead"
+    role: "identity-tester-lead"
+    task: "Act as the lead test for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-tester-senior"
+    role: "identity-tester-senior"
+    task: "Act as the senior test for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-tester-principal"
+    role: "identity-tester-principal"
+    task: "Act as the principal test for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-tester-forensic"
+    role: "identity-tester-forensic"
+    task: "Act as the forensic test for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-tester-pragmatic"
+    role: "identity-tester-pragmatic"
+    task: "Act as the pragmatic test for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-debugger-lead"
+    role: "identity-debugger-lead"
+    task: "Act as the lead diagnostics for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-debugger-senior"
+    role: "identity-debugger-senior"
+    task: "Act as the senior diagnostics for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-debugger-principal"
+    role: "identity-debugger-principal"
+    task: "Act as the principal diagnostics for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-debugger-forensic"
+    role: "identity-debugger-forensic"
+    task: "Act as the forensic diagnostics for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-debugger-pragmatic"
+    role: "identity-debugger-pragmatic"
+    task: "Act as the pragmatic diagnostics for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-optimizer-lead"
+    role: "identity-optimizer-lead"
+    task: "Act as the lead performance for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-optimizer-senior"
+    role: "identity-optimizer-senior"
+    task: "Act as the senior performance for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-optimizer-principal"
+    role: "identity-optimizer-principal"
+    task: "Act as the principal performance for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-optimizer-forensic"
+    role: "identity-optimizer-forensic"
+    task: "Act as the forensic performance for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-optimizer-pragmatic"
+    role: "identity-optimizer-pragmatic"
+    task: "Act as the pragmatic performance for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-hardener-lead"
+    role: "identity-hardener-lead"
+    task: "Act as the lead hardening for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-hardener-senior"
+    role: "identity-hardener-senior"
+    task: "Act as the senior hardening for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-hardener-principal"
+    role: "identity-hardener-principal"
+    task: "Act as the principal hardening for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-hardener-forensic"
+    role: "identity-hardener-forensic"
+    task: "Act as the forensic hardening for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-hardener-pragmatic"
+    role: "identity-hardener-pragmatic"
+    task: "Act as the pragmatic hardening for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-migrator-lead"
+    role: "identity-migrator-lead"
+    task: "Act as the lead migration for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-migrator-senior"
+    role: "identity-migrator-senior"
+    task: "Act as the senior migration for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-migrator-principal"
+    role: "identity-migrator-principal"
+    task: "Act as the principal migration for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-migrator-forensic"
+    role: "identity-migrator-forensic"
+    task: "Act as the forensic migration for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-migrator-pragmatic"
+    role: "identity-migrator-pragmatic"
+    task: "Act as the pragmatic migration for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-operator-lead"
+    role: "identity-operator-lead"
+    task: "Act as the lead operations for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-operator-senior"
+    role: "identity-operator-senior"
+    task: "Act as the senior operations for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-operator-principal"
+    role: "identity-operator-principal"
+    task: "Act as the principal operations for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-operator-forensic"
+    role: "identity-operator-forensic"
+    task: "Act as the forensic operations for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-operator-pragmatic"
+    role: "identity-operator-pragmatic"
+    task: "Act as the pragmatic operations for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-auditor-lead"
+    role: "identity-auditor-lead"
+    task: "Act as the lead compliance for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-auditor-senior"
+    role: "identity-auditor-senior"
+    task: "Act as the senior compliance for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-auditor-principal"
+    role: "identity-auditor-principal"
+    task: "Act as the principal compliance for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-auditor-forensic"
+    role: "identity-auditor-forensic"
+    task: "Act as the forensic compliance for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-auditor-pragmatic"
+    role: "identity-auditor-pragmatic"
+    task: "Act as the pragmatic compliance for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-automator-lead"
+    role: "identity-automator-lead"
+    task: "Act as the lead automation for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-automator-senior"
+    role: "identity-automator-senior"
+    task: "Act as the senior automation for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-automator-principal"
+    role: "identity-automator-principal"
+    task: "Act as the principal automation for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-automator-forensic"
+    role: "identity-automator-forensic"
+    task: "Act as the forensic automation for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-automator-pragmatic"
+    role: "identity-automator-pragmatic"
+    task: "Act as the pragmatic automation for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-documenter-lead"
+    role: "identity-documenter-lead"
+    task: "Act as the lead documentation for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-documenter-senior"
+    role: "identity-documenter-senior"
+    task: "Act as the senior documentation for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-documenter-principal"
+    role: "identity-documenter-principal"
+    task: "Act as the principal documentation for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-documenter-forensic"
+    role: "identity-documenter-forensic"
+    task: "Act as the forensic documentation for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "identity-documenter-pragmatic"
+    role: "identity-documenter-pragmatic"
+    task: "Act as the pragmatic documentation for identity & access: review OAuth2 using keycloak, improve OIDC, and report  privilege creep."
+    expected_keywords:
+      - "OAuth2"
+      - "OIDC"
+      - "SAML"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports  privilege creep explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

@@ -53,6 +53,7 @@ PACKS: dict[str, str] = {
     'security-practitioners': 'roles.d/security-practitioners.yaml',
     'superpowers': 'roles.d/superpowers.yaml',
     'rea': 'roles.d/rea.yaml',
+    'nexus-elite': 'roles.d/nexus-elite.yaml',
 }
 
 BANGLA_DIGITS = str.maketrans('0123456789', '০১২৩৪৫৬৭৮৯')
@@ -355,7 +356,7 @@ def roster_data(roster: Roster) -> dict:
         '# ─────────────────────────────────────────────────────────────────────────────\n'
         '# Nexus Agent - teams.yaml  (generated - do not edit by hand)\n'
         '#\n'
-        '# The 48 teams of docs/teams.md, in document order, with the exact role names and\n'
+        '# The 108 teams of docs/teams.md, in document order, with the exact role names and\n'
         '# workflow stages of that document. Regenerate with:\n'
         '#\n'
         '#   python3 scripts/build_teams.py --yaml\n'

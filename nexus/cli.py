@@ -2789,6 +2789,42 @@ def build_parser() -> argparse.ArgumentParser:
     from .featurepacks import add_parsers as add_feature_parsers
     add_feature_parsers(sub)
 
+    # v0.4.0 Advanced×Advanced: 12 new capability packages.
+    from .budget.cli import add_parser as add_budget_parser
+    from .mcp.cli import add_parser as add_mcp_parser
+    from .timeline.cli import add_parser as add_timeline_parser
+    from .plans.cli import add_parser as add_plans_parser
+    from .routelearn.cli import add_parser as add_routelearn_parser
+    from .swarm.cli import add_parser as add_swarm_parser
+    from .atlas.cli import add_parser as add_atlas_parser
+    from .lab.cli import add_parser as add_lab_parser
+    from .policy.cli import add_parser as add_policy_parser
+    from .vault.cli import add_parser as add_vault_parser
+    from .observability.cli import add_parser as add_spans_parser
+    from .wizard.cli import add_guide_parser, add_setup_parser
+    _v04_adders = (add_budget_parser, add_mcp_parser, add_timeline_parser,
+                   add_plans_parser, add_routelearn_parser, add_swarm_parser,
+                   add_atlas_parser, add_lab_parser, add_policy_parser,
+                   add_vault_parser, add_spans_parser, add_setup_parser,
+                   add_guide_parser)
+    for _add in _v04_adders:
+        _add(sub)
+    # Accept --json / -C after the sub-action too (not only before it).
+    for _name in ("budget", "mcp", "timeline", "plan", "routelearn", "swarm",
+                  "atlas", "lab", "policy", "vault", "spans"):
+        _group = sub.choices[_name]
+        _nested = getattr(_group, "_subparsers", None)
+        if not _nested or not _nested._group_actions:
+            continue
+        for _child in _nested._group_actions[0].choices.values():
+            _existing = {opt for a in _child._actions for opt in a.option_strings}
+            if "--json" not in _existing:
+                _child.add_argument("--json", action="store_true", default=argparse.SUPPRESS,
+                                    help=argparse.SUPPRESS)
+            if "-C" not in _existing and "--workspace" not in _existing:
+                _child.add_argument("-C", "--workspace", default=argparse.SUPPRESS,
+                                    help=argparse.SUPPRESS)
+
     p = sub.add_parser("roles", help="list / search / inspect roles")
     p.add_argument("--workspace", "-C")
     p.add_argument("--search", "-s")
@@ -2831,7 +2867,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--json", action="store_true")
     p.set_defaults(func=cmd_addagent)
 
-    p = sub.add_parser("teams", help="the 48-team roster: list / show / role / check")
+    p = sub.add_parser("teams", help="the 108-team roster: list / show / role / check")
     p.add_argument("action", nargs="?", default="list", choices=["list", "show", "role", "check"])
     p.add_argument("target", nargs="?", help="team id/number (show) or role name (role)")
     p.add_argument("--stage", help="only this stage when showing a team")

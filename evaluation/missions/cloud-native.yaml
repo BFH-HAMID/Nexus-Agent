@@ -1,0 +1,964 @@
+version: 1
+domain: cloud-native
+title: "Cloud Native golden missions"
+missions:
+  - id: "cloud-native-architect-lead"
+    role: "cloud-native-architect-lead"
+    task: "Act as the lead general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-architect-senior"
+    role: "cloud-native-architect-senior"
+    task: "Act as the senior general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-architect-principal"
+    role: "cloud-native-architect-principal"
+    task: "Act as the principal general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-architect-forensic"
+    role: "cloud-native-architect-forensic"
+    task: "Act as the forensic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-architect-pragmatic"
+    role: "cloud-native-architect-pragmatic"
+    task: "Act as the pragmatic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-builder-lead"
+    role: "cloud-native-builder-lead"
+    task: "Act as the lead general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-builder-senior"
+    role: "cloud-native-builder-senior"
+    task: "Act as the senior general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-builder-principal"
+    role: "cloud-native-builder-principal"
+    task: "Act as the principal general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-builder-forensic"
+    role: "cloud-native-builder-forensic"
+    task: "Act as the forensic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-builder-pragmatic"
+    role: "cloud-native-builder-pragmatic"
+    task: "Act as the pragmatic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-reviewer-lead"
+    role: "cloud-native-reviewer-lead"
+    task: "Act as the lead general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-reviewer-senior"
+    role: "cloud-native-reviewer-senior"
+    task: "Act as the senior general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-reviewer-principal"
+    role: "cloud-native-reviewer-principal"
+    task: "Act as the principal general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-reviewer-forensic"
+    role: "cloud-native-reviewer-forensic"
+    task: "Act as the forensic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-reviewer-pragmatic"
+    role: "cloud-native-reviewer-pragmatic"
+    task: "Act as the pragmatic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-tester-lead"
+    role: "cloud-native-tester-lead"
+    task: "Act as the lead general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-tester-senior"
+    role: "cloud-native-tester-senior"
+    task: "Act as the senior general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-tester-principal"
+    role: "cloud-native-tester-principal"
+    task: "Act as the principal general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-tester-forensic"
+    role: "cloud-native-tester-forensic"
+    task: "Act as the forensic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-tester-pragmatic"
+    role: "cloud-native-tester-pragmatic"
+    task: "Act as the pragmatic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-debugger-lead"
+    role: "cloud-native-debugger-lead"
+    task: "Act as the lead general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-debugger-senior"
+    role: "cloud-native-debugger-senior"
+    task: "Act as the senior general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-debugger-principal"
+    role: "cloud-native-debugger-principal"
+    task: "Act as the principal general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-debugger-forensic"
+    role: "cloud-native-debugger-forensic"
+    task: "Act as the forensic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-debugger-pragmatic"
+    role: "cloud-native-debugger-pragmatic"
+    task: "Act as the pragmatic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-optimizer-lead"
+    role: "cloud-native-optimizer-lead"
+    task: "Act as the lead general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-optimizer-senior"
+    role: "cloud-native-optimizer-senior"
+    task: "Act as the senior general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-optimizer-principal"
+    role: "cloud-native-optimizer-principal"
+    task: "Act as the principal general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-optimizer-forensic"
+    role: "cloud-native-optimizer-forensic"
+    task: "Act as the forensic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-optimizer-pragmatic"
+    role: "cloud-native-optimizer-pragmatic"
+    task: "Act as the pragmatic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-hardener-lead"
+    role: "cloud-native-hardener-lead"
+    task: "Act as the lead general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-hardener-senior"
+    role: "cloud-native-hardener-senior"
+    task: "Act as the senior general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-hardener-principal"
+    role: "cloud-native-hardener-principal"
+    task: "Act as the principal general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-hardener-forensic"
+    role: "cloud-native-hardener-forensic"
+    task: "Act as the forensic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-hardener-pragmatic"
+    role: "cloud-native-hardener-pragmatic"
+    task: "Act as the pragmatic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-migrator-lead"
+    role: "cloud-native-migrator-lead"
+    task: "Act as the lead general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-migrator-senior"
+    role: "cloud-native-migrator-senior"
+    task: "Act as the senior general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-migrator-principal"
+    role: "cloud-native-migrator-principal"
+    task: "Act as the principal general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-migrator-forensic"
+    role: "cloud-native-migrator-forensic"
+    task: "Act as the forensic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-migrator-pragmatic"
+    role: "cloud-native-migrator-pragmatic"
+    task: "Act as the pragmatic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-operator-lead"
+    role: "cloud-native-operator-lead"
+    task: "Act as the lead general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-operator-senior"
+    role: "cloud-native-operator-senior"
+    task: "Act as the senior general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-operator-principal"
+    role: "cloud-native-operator-principal"
+    task: "Act as the principal general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-operator-forensic"
+    role: "cloud-native-operator-forensic"
+    task: "Act as the forensic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-operator-pragmatic"
+    role: "cloud-native-operator-pragmatic"
+    task: "Act as the pragmatic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-auditor-lead"
+    role: "cloud-native-auditor-lead"
+    task: "Act as the lead general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-auditor-senior"
+    role: "cloud-native-auditor-senior"
+    task: "Act as the senior general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-auditor-principal"
+    role: "cloud-native-auditor-principal"
+    task: "Act as the principal general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-auditor-forensic"
+    role: "cloud-native-auditor-forensic"
+    task: "Act as the forensic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-auditor-pragmatic"
+    role: "cloud-native-auditor-pragmatic"
+    task: "Act as the pragmatic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-automator-lead"
+    role: "cloud-native-automator-lead"
+    task: "Act as the lead general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-automator-senior"
+    role: "cloud-native-automator-senior"
+    task: "Act as the senior general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-automator-principal"
+    role: "cloud-native-automator-principal"
+    task: "Act as the principal general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-automator-forensic"
+    role: "cloud-native-automator-forensic"
+    task: "Act as the forensic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-automator-pragmatic"
+    role: "cloud-native-automator-pragmatic"
+    task: "Act as the pragmatic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-documenter-lead"
+    role: "cloud-native-documenter-lead"
+    task: "Act as the lead general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-documenter-senior"
+    role: "cloud-native-documenter-senior"
+    task: "Act as the senior general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-documenter-principal"
+    role: "cloud-native-documenter-principal"
+    task: "Act as the principal general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-documenter-forensic"
+    role: "cloud-native-documenter-forensic"
+    task: "Act as the forensic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "cloud-native-documenter-pragmatic"
+    role: "cloud-native-documenter-pragmatic"
+    task: "Act as the pragmatic general for cloud native: review kubernetes using kubectl, improve helm, and report p99 latency."
+    expected_keywords:
+      - "kubernetes"
+      - "helm"
+      - "service mesh"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports p99 latency explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

@@ -1,0 +1,964 @@
+version: 1
+domain: data-engineering
+title: "Data Engineering golden missions"
+missions:
+  - id: "data-engineering-architect-lead"
+    role: "data-engineering-architect-lead"
+    task: "Act as the lead general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-architect-senior"
+    role: "data-engineering-architect-senior"
+    task: "Act as the senior general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-architect-principal"
+    role: "data-engineering-architect-principal"
+    task: "Act as the principal general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-architect-forensic"
+    role: "data-engineering-architect-forensic"
+    task: "Act as the forensic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-architect-pragmatic"
+    role: "data-engineering-architect-pragmatic"
+    task: "Act as the pragmatic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-builder-lead"
+    role: "data-engineering-builder-lead"
+    task: "Act as the lead general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-builder-senior"
+    role: "data-engineering-builder-senior"
+    task: "Act as the senior general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-builder-principal"
+    role: "data-engineering-builder-principal"
+    task: "Act as the principal general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-builder-forensic"
+    role: "data-engineering-builder-forensic"
+    task: "Act as the forensic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-builder-pragmatic"
+    role: "data-engineering-builder-pragmatic"
+    task: "Act as the pragmatic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-reviewer-lead"
+    role: "data-engineering-reviewer-lead"
+    task: "Act as the lead general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-reviewer-senior"
+    role: "data-engineering-reviewer-senior"
+    task: "Act as the senior general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-reviewer-principal"
+    role: "data-engineering-reviewer-principal"
+    task: "Act as the principal general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-reviewer-forensic"
+    role: "data-engineering-reviewer-forensic"
+    task: "Act as the forensic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-reviewer-pragmatic"
+    role: "data-engineering-reviewer-pragmatic"
+    task: "Act as the pragmatic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-tester-lead"
+    role: "data-engineering-tester-lead"
+    task: "Act as the lead general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-tester-senior"
+    role: "data-engineering-tester-senior"
+    task: "Act as the senior general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-tester-principal"
+    role: "data-engineering-tester-principal"
+    task: "Act as the principal general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-tester-forensic"
+    role: "data-engineering-tester-forensic"
+    task: "Act as the forensic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-tester-pragmatic"
+    role: "data-engineering-tester-pragmatic"
+    task: "Act as the pragmatic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-debugger-lead"
+    role: "data-engineering-debugger-lead"
+    task: "Act as the lead general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-debugger-senior"
+    role: "data-engineering-debugger-senior"
+    task: "Act as the senior general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-debugger-principal"
+    role: "data-engineering-debugger-principal"
+    task: "Act as the principal general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-debugger-forensic"
+    role: "data-engineering-debugger-forensic"
+    task: "Act as the forensic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-debugger-pragmatic"
+    role: "data-engineering-debugger-pragmatic"
+    task: "Act as the pragmatic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-optimizer-lead"
+    role: "data-engineering-optimizer-lead"
+    task: "Act as the lead general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-optimizer-senior"
+    role: "data-engineering-optimizer-senior"
+    task: "Act as the senior general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-optimizer-principal"
+    role: "data-engineering-optimizer-principal"
+    task: "Act as the principal general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-optimizer-forensic"
+    role: "data-engineering-optimizer-forensic"
+    task: "Act as the forensic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-optimizer-pragmatic"
+    role: "data-engineering-optimizer-pragmatic"
+    task: "Act as the pragmatic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-hardener-lead"
+    role: "data-engineering-hardener-lead"
+    task: "Act as the lead general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-hardener-senior"
+    role: "data-engineering-hardener-senior"
+    task: "Act as the senior general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-hardener-principal"
+    role: "data-engineering-hardener-principal"
+    task: "Act as the principal general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-hardener-forensic"
+    role: "data-engineering-hardener-forensic"
+    task: "Act as the forensic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-hardener-pragmatic"
+    role: "data-engineering-hardener-pragmatic"
+    task: "Act as the pragmatic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-migrator-lead"
+    role: "data-engineering-migrator-lead"
+    task: "Act as the lead general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-migrator-senior"
+    role: "data-engineering-migrator-senior"
+    task: "Act as the senior general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-migrator-principal"
+    role: "data-engineering-migrator-principal"
+    task: "Act as the principal general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-migrator-forensic"
+    role: "data-engineering-migrator-forensic"
+    task: "Act as the forensic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-migrator-pragmatic"
+    role: "data-engineering-migrator-pragmatic"
+    task: "Act as the pragmatic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-operator-lead"
+    role: "data-engineering-operator-lead"
+    task: "Act as the lead general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-operator-senior"
+    role: "data-engineering-operator-senior"
+    task: "Act as the senior general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-operator-principal"
+    role: "data-engineering-operator-principal"
+    task: "Act as the principal general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-operator-forensic"
+    role: "data-engineering-operator-forensic"
+    task: "Act as the forensic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-operator-pragmatic"
+    role: "data-engineering-operator-pragmatic"
+    task: "Act as the pragmatic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-auditor-lead"
+    role: "data-engineering-auditor-lead"
+    task: "Act as the lead general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-auditor-senior"
+    role: "data-engineering-auditor-senior"
+    task: "Act as the senior general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-auditor-principal"
+    role: "data-engineering-auditor-principal"
+    task: "Act as the principal general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-auditor-forensic"
+    role: "data-engineering-auditor-forensic"
+    task: "Act as the forensic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-auditor-pragmatic"
+    role: "data-engineering-auditor-pragmatic"
+    task: "Act as the pragmatic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-automator-lead"
+    role: "data-engineering-automator-lead"
+    task: "Act as the lead general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-automator-senior"
+    role: "data-engineering-automator-senior"
+    task: "Act as the senior general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-automator-principal"
+    role: "data-engineering-automator-principal"
+    task: "Act as the principal general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-automator-forensic"
+    role: "data-engineering-automator-forensic"
+    task: "Act as the forensic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-automator-pragmatic"
+    role: "data-engineering-automator-pragmatic"
+    task: "Act as the pragmatic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-documenter-lead"
+    role: "data-engineering-documenter-lead"
+    task: "Act as the lead general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-documenter-senior"
+    role: "data-engineering-documenter-senior"
+    task: "Act as the senior general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-documenter-principal"
+    role: "data-engineering-documenter-principal"
+    task: "Act as the principal general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-documenter-forensic"
+    role: "data-engineering-documenter-forensic"
+    task: "Act as the forensic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "data-engineering-documenter-pragmatic"
+    role: "data-engineering-documenter-pragmatic"
+    task: "Act as the pragmatic general for data engineering: review ETL using airflow, improve ELT, and report freshness."
+    expected_keywords:
+      - "ETL"
+      - "ELT"
+      - "lakehouse"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports freshness explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

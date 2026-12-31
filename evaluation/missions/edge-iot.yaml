@@ -1,0 +1,964 @@
+version: 1
+domain: edge-iot
+title: "Edge & IoT golden missions"
+missions:
+  - id: "edge-iot-architect-lead"
+    role: "edge-iot-architect-lead"
+    task: "Act as the lead general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-architect-senior"
+    role: "edge-iot-architect-senior"
+    task: "Act as the senior general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-architect-principal"
+    role: "edge-iot-architect-principal"
+    task: "Act as the principal general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-architect-forensic"
+    role: "edge-iot-architect-forensic"
+    task: "Act as the forensic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-architect-pragmatic"
+    role: "edge-iot-architect-pragmatic"
+    task: "Act as the pragmatic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-builder-lead"
+    role: "edge-iot-builder-lead"
+    task: "Act as the lead general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-builder-senior"
+    role: "edge-iot-builder-senior"
+    task: "Act as the senior general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-builder-principal"
+    role: "edge-iot-builder-principal"
+    task: "Act as the principal general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-builder-forensic"
+    role: "edge-iot-builder-forensic"
+    task: "Act as the forensic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-builder-pragmatic"
+    role: "edge-iot-builder-pragmatic"
+    task: "Act as the pragmatic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-reviewer-lead"
+    role: "edge-iot-reviewer-lead"
+    task: "Act as the lead general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-reviewer-senior"
+    role: "edge-iot-reviewer-senior"
+    task: "Act as the senior general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-reviewer-principal"
+    role: "edge-iot-reviewer-principal"
+    task: "Act as the principal general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-reviewer-forensic"
+    role: "edge-iot-reviewer-forensic"
+    task: "Act as the forensic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-reviewer-pragmatic"
+    role: "edge-iot-reviewer-pragmatic"
+    task: "Act as the pragmatic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-tester-lead"
+    role: "edge-iot-tester-lead"
+    task: "Act as the lead general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-tester-senior"
+    role: "edge-iot-tester-senior"
+    task: "Act as the senior general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-tester-principal"
+    role: "edge-iot-tester-principal"
+    task: "Act as the principal general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-tester-forensic"
+    role: "edge-iot-tester-forensic"
+    task: "Act as the forensic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-tester-pragmatic"
+    role: "edge-iot-tester-pragmatic"
+    task: "Act as the pragmatic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-debugger-lead"
+    role: "edge-iot-debugger-lead"
+    task: "Act as the lead general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-debugger-senior"
+    role: "edge-iot-debugger-senior"
+    task: "Act as the senior general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-debugger-principal"
+    role: "edge-iot-debugger-principal"
+    task: "Act as the principal general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-debugger-forensic"
+    role: "edge-iot-debugger-forensic"
+    task: "Act as the forensic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-debugger-pragmatic"
+    role: "edge-iot-debugger-pragmatic"
+    task: "Act as the pragmatic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-optimizer-lead"
+    role: "edge-iot-optimizer-lead"
+    task: "Act as the lead general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-optimizer-senior"
+    role: "edge-iot-optimizer-senior"
+    task: "Act as the senior general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-optimizer-principal"
+    role: "edge-iot-optimizer-principal"
+    task: "Act as the principal general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-optimizer-forensic"
+    role: "edge-iot-optimizer-forensic"
+    task: "Act as the forensic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-optimizer-pragmatic"
+    role: "edge-iot-optimizer-pragmatic"
+    task: "Act as the pragmatic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-hardener-lead"
+    role: "edge-iot-hardener-lead"
+    task: "Act as the lead general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-hardener-senior"
+    role: "edge-iot-hardener-senior"
+    task: "Act as the senior general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-hardener-principal"
+    role: "edge-iot-hardener-principal"
+    task: "Act as the principal general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-hardener-forensic"
+    role: "edge-iot-hardener-forensic"
+    task: "Act as the forensic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-hardener-pragmatic"
+    role: "edge-iot-hardener-pragmatic"
+    task: "Act as the pragmatic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-migrator-lead"
+    role: "edge-iot-migrator-lead"
+    task: "Act as the lead general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-migrator-senior"
+    role: "edge-iot-migrator-senior"
+    task: "Act as the senior general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-migrator-principal"
+    role: "edge-iot-migrator-principal"
+    task: "Act as the principal general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-migrator-forensic"
+    role: "edge-iot-migrator-forensic"
+    task: "Act as the forensic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-migrator-pragmatic"
+    role: "edge-iot-migrator-pragmatic"
+    task: "Act as the pragmatic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-operator-lead"
+    role: "edge-iot-operator-lead"
+    task: "Act as the lead general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-operator-senior"
+    role: "edge-iot-operator-senior"
+    task: "Act as the senior general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-operator-principal"
+    role: "edge-iot-operator-principal"
+    task: "Act as the principal general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-operator-forensic"
+    role: "edge-iot-operator-forensic"
+    task: "Act as the forensic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-operator-pragmatic"
+    role: "edge-iot-operator-pragmatic"
+    task: "Act as the pragmatic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-auditor-lead"
+    role: "edge-iot-auditor-lead"
+    task: "Act as the lead general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-auditor-senior"
+    role: "edge-iot-auditor-senior"
+    task: "Act as the senior general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-auditor-principal"
+    role: "edge-iot-auditor-principal"
+    task: "Act as the principal general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-auditor-forensic"
+    role: "edge-iot-auditor-forensic"
+    task: "Act as the forensic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-auditor-pragmatic"
+    role: "edge-iot-auditor-pragmatic"
+    task: "Act as the pragmatic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-automator-lead"
+    role: "edge-iot-automator-lead"
+    task: "Act as the lead general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-automator-senior"
+    role: "edge-iot-automator-senior"
+    task: "Act as the senior general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-automator-principal"
+    role: "edge-iot-automator-principal"
+    task: "Act as the principal general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-automator-forensic"
+    role: "edge-iot-automator-forensic"
+    task: "Act as the forensic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-automator-pragmatic"
+    role: "edge-iot-automator-pragmatic"
+    task: "Act as the pragmatic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-documenter-lead"
+    role: "edge-iot-documenter-lead"
+    task: "Act as the lead general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-documenter-senior"
+    role: "edge-iot-documenter-senior"
+    task: "Act as the senior general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-documenter-principal"
+    role: "edge-iot-documenter-principal"
+    task: "Act as the principal general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-documenter-forensic"
+    role: "edge-iot-documenter-forensic"
+    task: "Act as the forensic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "edge-iot-documenter-pragmatic"
+    role: "edge-iot-documenter-pragmatic"
+    task: "Act as the pragmatic general for edge & iot: review firmware using mqtt, improve OTA updates, and report battery life."
+    expected_keywords:
+      - "firmware"
+      - "OTA updates"
+      - "MQTT"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports battery life explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

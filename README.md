@@ -35,6 +35,7 @@
 ## Table of Contents
 
 - [What is Nexus](#what-is-nexus)
+- [What's new in v0.4.0](#whats-new-in-v040--advanced--advanced)
 - [Key Features](#key-features)
 - [Quick Start — 60 Seconds](#quick-start--60-seconds)
 - [System Architecture](#system-architecture)
@@ -82,6 +83,38 @@
 Three API providers, one key each — and **no `.env` file**: paste keys once with
 `nexus keys set gemini\|deepseek\|openrouter`, they are stored in
 `~/.config/nexus/keys.json` (mode `600`, outside the repo).
+
+## What's new in v0.4.0 — Advanced × Advanced
+
+v0.4.0 adds 12 offline-first capability packages, a 2,500-role roster (25 domains × 12 disciplines × 5 postures) and 108 teams. The full feature list is in [`docs/v04/advanced-features.md`](docs/v04/advanced-features.md).
+
+| Command | What it does |
+|---|---|
+| `nexus budget` | Cost accounting, spend caps, cheapest lane per task |
+| `nexus policy` | Policy-as-code with 11 shipped rules (deny pipe-to-shell, egress, prompt hygiene) |
+| `nexus atlas` | AST symbol / import / impact graph of the repo |
+| `nexus vault` | Offline BM25 retrieval over docs and handbooks |
+| `nexus mcp` | Opt-in MCP stdio tool bridge |
+| `nexus timeline` | Branchable run checkpoints and diffs |
+| `nexus plan` | Structured approval checklist before execution |
+| `nexus routelearn` | Learns route overrides from your corrections |
+| `nexus swarm` | Parallel DAG execution with quorum voting |
+| `nexus lab` | Property, fuzz and mutation test harness |
+| `nexus spans` | Trace waterfall and anomaly detection |
+| `nexus setup` / `nexus guide` | Bilingual onboarding and command discovery (English / বাংলা) |
+
+Quick start in Bangla or English:
+
+```bash
+nexus setup            # guided first-run checklist
+nexus guide নিরাপত্তা    # command discovery (add --lang bn for Bangla headings)
+nexus roles --search kubernetes
+nexus teams check      # 108 teams, every roster role placed
+```
+
+Developers can import the typed roster directly: `from nexus.roster import get, search`.
+
+---
 
 ## Key Features
 

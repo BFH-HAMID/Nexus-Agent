@@ -1,0 +1,964 @@
+version: 1
+domain: database-engineering
+title: "Database Engineering golden missions"
+missions:
+  - id: "database-engineering-architect-lead"
+    role: "database-engineering-architect-lead"
+    task: "Act as the lead general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-architect-senior"
+    role: "database-engineering-architect-senior"
+    task: "Act as the senior general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-architect-principal"
+    role: "database-engineering-architect-principal"
+    task: "Act as the principal general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-architect-forensic"
+    role: "database-engineering-architect-forensic"
+    task: "Act as the forensic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-architect-pragmatic"
+    role: "database-engineering-architect-pragmatic"
+    task: "Act as the pragmatic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-builder-lead"
+    role: "database-engineering-builder-lead"
+    task: "Act as the lead general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-builder-senior"
+    role: "database-engineering-builder-senior"
+    task: "Act as the senior general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-builder-principal"
+    role: "database-engineering-builder-principal"
+    task: "Act as the principal general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-builder-forensic"
+    role: "database-engineering-builder-forensic"
+    task: "Act as the forensic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-builder-pragmatic"
+    role: "database-engineering-builder-pragmatic"
+    task: "Act as the pragmatic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-reviewer-lead"
+    role: "database-engineering-reviewer-lead"
+    task: "Act as the lead general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-reviewer-senior"
+    role: "database-engineering-reviewer-senior"
+    task: "Act as the senior general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-reviewer-principal"
+    role: "database-engineering-reviewer-principal"
+    task: "Act as the principal general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-reviewer-forensic"
+    role: "database-engineering-reviewer-forensic"
+    task: "Act as the forensic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-reviewer-pragmatic"
+    role: "database-engineering-reviewer-pragmatic"
+    task: "Act as the pragmatic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-tester-lead"
+    role: "database-engineering-tester-lead"
+    task: "Act as the lead general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-tester-senior"
+    role: "database-engineering-tester-senior"
+    task: "Act as the senior general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-tester-principal"
+    role: "database-engineering-tester-principal"
+    task: "Act as the principal general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-tester-forensic"
+    role: "database-engineering-tester-forensic"
+    task: "Act as the forensic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-tester-pragmatic"
+    role: "database-engineering-tester-pragmatic"
+    task: "Act as the pragmatic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-debugger-lead"
+    role: "database-engineering-debugger-lead"
+    task: "Act as the lead general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-debugger-senior"
+    role: "database-engineering-debugger-senior"
+    task: "Act as the senior general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-debugger-principal"
+    role: "database-engineering-debugger-principal"
+    task: "Act as the principal general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-debugger-forensic"
+    role: "database-engineering-debugger-forensic"
+    task: "Act as the forensic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-debugger-pragmatic"
+    role: "database-engineering-debugger-pragmatic"
+    task: "Act as the pragmatic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-optimizer-lead"
+    role: "database-engineering-optimizer-lead"
+    task: "Act as the lead general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-optimizer-senior"
+    role: "database-engineering-optimizer-senior"
+    task: "Act as the senior general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-optimizer-principal"
+    role: "database-engineering-optimizer-principal"
+    task: "Act as the principal general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-optimizer-forensic"
+    role: "database-engineering-optimizer-forensic"
+    task: "Act as the forensic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-optimizer-pragmatic"
+    role: "database-engineering-optimizer-pragmatic"
+    task: "Act as the pragmatic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-hardener-lead"
+    role: "database-engineering-hardener-lead"
+    task: "Act as the lead general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-hardener-senior"
+    role: "database-engineering-hardener-senior"
+    task: "Act as the senior general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-hardener-principal"
+    role: "database-engineering-hardener-principal"
+    task: "Act as the principal general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-hardener-forensic"
+    role: "database-engineering-hardener-forensic"
+    task: "Act as the forensic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-hardener-pragmatic"
+    role: "database-engineering-hardener-pragmatic"
+    task: "Act as the pragmatic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-migrator-lead"
+    role: "database-engineering-migrator-lead"
+    task: "Act as the lead general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-migrator-senior"
+    role: "database-engineering-migrator-senior"
+    task: "Act as the senior general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-migrator-principal"
+    role: "database-engineering-migrator-principal"
+    task: "Act as the principal general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-migrator-forensic"
+    role: "database-engineering-migrator-forensic"
+    task: "Act as the forensic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-migrator-pragmatic"
+    role: "database-engineering-migrator-pragmatic"
+    task: "Act as the pragmatic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-operator-lead"
+    role: "database-engineering-operator-lead"
+    task: "Act as the lead general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-operator-senior"
+    role: "database-engineering-operator-senior"
+    task: "Act as the senior general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-operator-principal"
+    role: "database-engineering-operator-principal"
+    task: "Act as the principal general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-operator-forensic"
+    role: "database-engineering-operator-forensic"
+    task: "Act as the forensic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-operator-pragmatic"
+    role: "database-engineering-operator-pragmatic"
+    task: "Act as the pragmatic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-auditor-lead"
+    role: "database-engineering-auditor-lead"
+    task: "Act as the lead general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-auditor-senior"
+    role: "database-engineering-auditor-senior"
+    task: "Act as the senior general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-auditor-principal"
+    role: "database-engineering-auditor-principal"
+    task: "Act as the principal general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-auditor-forensic"
+    role: "database-engineering-auditor-forensic"
+    task: "Act as the forensic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-auditor-pragmatic"
+    role: "database-engineering-auditor-pragmatic"
+    task: "Act as the pragmatic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-automator-lead"
+    role: "database-engineering-automator-lead"
+    task: "Act as the lead general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-automator-senior"
+    role: "database-engineering-automator-senior"
+    task: "Act as the senior general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-automator-principal"
+    role: "database-engineering-automator-principal"
+    task: "Act as the principal general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-automator-forensic"
+    role: "database-engineering-automator-forensic"
+    task: "Act as the forensic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-automator-pragmatic"
+    role: "database-engineering-automator-pragmatic"
+    task: "Act as the pragmatic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-documenter-lead"
+    role: "database-engineering-documenter-lead"
+    task: "Act as the lead general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-documenter-senior"
+    role: "database-engineering-documenter-senior"
+    task: "Act as the senior general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-documenter-principal"
+    role: "database-engineering-documenter-principal"
+    task: "Act as the principal general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-documenter-forensic"
+    role: "database-engineering-documenter-forensic"
+    task: "Act as the forensic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "database-engineering-documenter-pragmatic"
+    role: "database-engineering-documenter-pragmatic"
+    task: "Act as the pragmatic general for database engineering: review query plans using postgres, improve indexes, and report slow queries."
+    expected_keywords:
+      - "query plans"
+      - "indexes"
+      - "migrations"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports slow queries explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+

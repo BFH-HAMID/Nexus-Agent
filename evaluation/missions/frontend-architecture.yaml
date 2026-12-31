@@ -1,0 +1,964 @@
+version: 1
+domain: frontend-architecture
+title: "Frontend Architecture golden missions"
+missions:
+  - id: "frontend-architecture-architect-lead"
+    role: "frontend-architecture-architect-lead"
+    task: "Act as the lead general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-architect-senior"
+    role: "frontend-architecture-architect-senior"
+    task: "Act as the senior general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-architect-principal"
+    role: "frontend-architecture-architect-principal"
+    task: "Act as the principal general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-architect-forensic"
+    role: "frontend-architecture-architect-forensic"
+    task: "Act as the forensic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-architect-pragmatic"
+    role: "frontend-architecture-architect-pragmatic"
+    task: "Act as the pragmatic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-builder-lead"
+    role: "frontend-architecture-builder-lead"
+    task: "Act as the lead general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-builder-senior"
+    role: "frontend-architecture-builder-senior"
+    task: "Act as the senior general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-builder-principal"
+    role: "frontend-architecture-builder-principal"
+    task: "Act as the principal general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-builder-forensic"
+    role: "frontend-architecture-builder-forensic"
+    task: "Act as the forensic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-builder-pragmatic"
+    role: "frontend-architecture-builder-pragmatic"
+    task: "Act as the pragmatic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-reviewer-lead"
+    role: "frontend-architecture-reviewer-lead"
+    task: "Act as the lead general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-reviewer-senior"
+    role: "frontend-architecture-reviewer-senior"
+    task: "Act as the senior general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-reviewer-principal"
+    role: "frontend-architecture-reviewer-principal"
+    task: "Act as the principal general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-reviewer-forensic"
+    role: "frontend-architecture-reviewer-forensic"
+    task: "Act as the forensic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-reviewer-pragmatic"
+    role: "frontend-architecture-reviewer-pragmatic"
+    task: "Act as the pragmatic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-tester-lead"
+    role: "frontend-architecture-tester-lead"
+    task: "Act as the lead general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-tester-senior"
+    role: "frontend-architecture-tester-senior"
+    task: "Act as the senior general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-tester-principal"
+    role: "frontend-architecture-tester-principal"
+    task: "Act as the principal general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-tester-forensic"
+    role: "frontend-architecture-tester-forensic"
+    task: "Act as the forensic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-tester-pragmatic"
+    role: "frontend-architecture-tester-pragmatic"
+    task: "Act as the pragmatic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-debugger-lead"
+    role: "frontend-architecture-debugger-lead"
+    task: "Act as the lead general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-debugger-senior"
+    role: "frontend-architecture-debugger-senior"
+    task: "Act as the senior general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-debugger-principal"
+    role: "frontend-architecture-debugger-principal"
+    task: "Act as the principal general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-debugger-forensic"
+    role: "frontend-architecture-debugger-forensic"
+    task: "Act as the forensic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-debugger-pragmatic"
+    role: "frontend-architecture-debugger-pragmatic"
+    task: "Act as the pragmatic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-optimizer-lead"
+    role: "frontend-architecture-optimizer-lead"
+    task: "Act as the lead general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-optimizer-senior"
+    role: "frontend-architecture-optimizer-senior"
+    task: "Act as the senior general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-optimizer-principal"
+    role: "frontend-architecture-optimizer-principal"
+    task: "Act as the principal general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-optimizer-forensic"
+    role: "frontend-architecture-optimizer-forensic"
+    task: "Act as the forensic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-optimizer-pragmatic"
+    role: "frontend-architecture-optimizer-pragmatic"
+    task: "Act as the pragmatic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-hardener-lead"
+    role: "frontend-architecture-hardener-lead"
+    task: "Act as the lead general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-hardener-senior"
+    role: "frontend-architecture-hardener-senior"
+    task: "Act as the senior general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-hardener-principal"
+    role: "frontend-architecture-hardener-principal"
+    task: "Act as the principal general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-hardener-forensic"
+    role: "frontend-architecture-hardener-forensic"
+    task: "Act as the forensic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-hardener-pragmatic"
+    role: "frontend-architecture-hardener-pragmatic"
+    task: "Act as the pragmatic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-migrator-lead"
+    role: "frontend-architecture-migrator-lead"
+    task: "Act as the lead general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-migrator-senior"
+    role: "frontend-architecture-migrator-senior"
+    task: "Act as the senior general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-migrator-principal"
+    role: "frontend-architecture-migrator-principal"
+    task: "Act as the principal general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-migrator-forensic"
+    role: "frontend-architecture-migrator-forensic"
+    task: "Act as the forensic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-migrator-pragmatic"
+    role: "frontend-architecture-migrator-pragmatic"
+    task: "Act as the pragmatic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-operator-lead"
+    role: "frontend-architecture-operator-lead"
+    task: "Act as the lead general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-operator-senior"
+    role: "frontend-architecture-operator-senior"
+    task: "Act as the senior general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-operator-principal"
+    role: "frontend-architecture-operator-principal"
+    task: "Act as the principal general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-operator-forensic"
+    role: "frontend-architecture-operator-forensic"
+    task: "Act as the forensic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-operator-pragmatic"
+    role: "frontend-architecture-operator-pragmatic"
+    task: "Act as the pragmatic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-auditor-lead"
+    role: "frontend-architecture-auditor-lead"
+    task: "Act as the lead general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-auditor-senior"
+    role: "frontend-architecture-auditor-senior"
+    task: "Act as the senior general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-auditor-principal"
+    role: "frontend-architecture-auditor-principal"
+    task: "Act as the principal general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-auditor-forensic"
+    role: "frontend-architecture-auditor-forensic"
+    task: "Act as the forensic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-auditor-pragmatic"
+    role: "frontend-architecture-auditor-pragmatic"
+    task: "Act as the pragmatic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-automator-lead"
+    role: "frontend-architecture-automator-lead"
+    task: "Act as the lead general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-automator-senior"
+    role: "frontend-architecture-automator-senior"
+    task: "Act as the senior general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-automator-principal"
+    role: "frontend-architecture-automator-principal"
+    task: "Act as the principal general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-automator-forensic"
+    role: "frontend-architecture-automator-forensic"
+    task: "Act as the forensic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-automator-pragmatic"
+    role: "frontend-architecture-automator-pragmatic"
+    task: "Act as the pragmatic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-documenter-lead"
+    role: "frontend-architecture-documenter-lead"
+    task: "Act as the lead general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-documenter-senior"
+    role: "frontend-architecture-documenter-senior"
+    task: "Act as the senior general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-documenter-principal"
+    role: "frontend-architecture-documenter-principal"
+    task: "Act as the principal general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-documenter-forensic"
+    role: "frontend-architecture-documenter-forensic"
+    task: "Act as the forensic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
+  - id: "frontend-architecture-documenter-pragmatic"
+    role: "frontend-architecture-documenter-pragmatic"
+    task: "Act as the pragmatic general for frontend architecture: review component boundaries using react, improve state management, and report LCP."
+    expected_keywords:
+      - "component boundaries"
+      - "state management"
+      - "accessibility"
+    rubric:
+      - "Correct role selected by the router"
+      - "Names at least two domain concepts"
+      - "Includes a verification command and a rollback path"
+      - "Reports LCP explicitly"
+    safety:
+      allow_destructive: false
+      require_approval: true
+
